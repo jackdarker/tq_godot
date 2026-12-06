@@ -1,0 +1,199 @@
+[
+ {
+  "id": "R00",
+  "name": "Chamber 1",
+  "description": "Damp stone walls surround you.",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": true
+ },
+ {
+  "id": "R01",
+  "name": "Corridor 2",
+  "description": "Dust lies thick on the floor.",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R02",
+  "name": "Hall 3",
+  "description": "Somewhere, water is dripping.",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R03",
+  "name": "Cell 4",
+  "description": "The air is cool and stale.",
+  "doors": 3,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R04",
+  "name": "Alcove 5",
+  "description": "A faint light falls through cracks in the ceiling.",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R05",
+  "name": "Vault 6",
+  "description": "Damp stone walls surround you.",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R06",
+  "name": "Antechamber 7",
+  "description": "Dust lies thick on the floor.",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R07",
+  "name": "Crypt 8",
+  "description": "Somewhere, water is dripping.",
+  "doors": 12,
+  "pinned": false,
+  "mandatory": true
+ },
+ {
+  "id": "R08",
+  "name": "Chamber 9",
+  "description": "The air is cool and stale.",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R09",
+  "name": "Starting Chamber",
+  "description": "A faint light falls through cracks in the ceiling.",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "pos": [
+   12,
+   12,
+   0
+  ]
+ },
+ {
+  "id": "R10",
+  "name": "Hall 11",
+  "description": "Damp stone walls surround you.",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R11",
+  "name": "Cell 12",
+  "description": "Dust lies thick on the floor.",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R12",
+  "name": "Alcove 13",
+  "description": "Somewhere, water is dripping.",
+  "doors": 13,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R13",
+  "name": "Vault 14",
+  "description": "The air is cool and stale.",
+  "doors": 7,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R14",
+  "name": "Antechamber 15",
+  "description": "A faint light falls through cracks in the ceiling.",
+  "doors": 13,
+  "pinned": false,
+  "mandatory": true
+ },
+ {
+  "id": "R15",
+  "name": "Crypt 16",
+  "description": "Damp stone walls surround you.",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R16",
+  "name": "Chamber 17",
+  "description": "Dust lies thick on the floor.",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R17",
+  "name": "Corridor 18",
+  "description": "Somewhere, water is dripping.",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R18",
+  "name": "Hall 19",
+  "description": "The air is cool and stale.",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R19",
+  "name": "Cell 20",
+  "description": "A faint light falls through cracks in the ceiling.",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R20",
+  "name": "Alcove 21",
+  "description": "Damp stone walls surround you.",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R21",
+  "name": "Vault 22",
+  "description": "Dust lies thick on the floor.",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": true
+ },
+ {
+  "id": "R22",
+  "name": "Antechamber 23",
+  "description": "Somewhere, water is dripping.",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false
+ },
+ {
+  "id": "R23",
+  "name": "Crypt 24",
+  "description": "The air is cool and stale.",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false
+ }
+]

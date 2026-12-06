@@ -1,0 +1,62 @@
+[
+ {
+  "id": "Start",
+  "name": "Start",
+  "description": "",
+  "doors": 0,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "static",
+  "region": "Static",
+  "flags": [],
+  "tags": [
+   "meta"
+  ]
+ },
+ {
+  "id": "Loading",
+  "name": "Loading",
+  "description": "",
+  "doors": 0,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "static",
+  "region": "Static",
+  "flags": [],
+  "tags": [
+   "meta"
+  ]
+ },
+ {
+  "id": "Capsule",
+  "name": "Virtual Reality Machine",
+  "description": "",
+  "doors": 0,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "static",
+  "region": "Static",
+  "flags": [],
+  "tags": [
+   "intro"
+  ]
+ },
+ {
+  "id": "HoldingPen",
+  "name": "Holding Pen",
+  "description": "",
+  "doors": 0,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "static",
+  "region": "Static",
+  "flags": [],
+  "tags": [
+   "stasis"
+  ]
+ }
+]

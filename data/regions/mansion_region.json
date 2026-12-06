@@ -1,0 +1,695 @@
+[
+ {
+  "id": "Mansion00",
+  "name": "White Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion01",
+  "name": "[one of]Grand Foyer[or]Entrance Hall[sticky random]",
+  "description": "",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   12,
+   12,
+   4
+  ]
+ },
+ {
+  "id": "Mansion02",
+  "name": "Guest Room",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "garlic",
+   "untrappable"
+  ],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion03",
+  "name": "[one of]Lounge[or]Sitting Room[or]Living Room[sticky random]",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion04",
+  "name": "Breakfast [one of]Nook[or]Room[sticky random]",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion06",
+  "name": "Kitchen",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky",
+   "foody"
+  ]
+ },
+ {
+  "id": "Mansion07",
+  "name": "Dining Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky",
+   "foody"
+  ]
+ },
+ {
+  "id": "Mansion08",
+  "name": "Dog House",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion11",
+  "name": "Trophy Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion13",
+  "name": "[one of]Washroom[or]Bathroom[sticky random]",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "toilets"
+  ]
+ },
+ {
+  "id": "Mansion14",
+  "name": "Mannequin Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion15",
+  "name": "[one of]Ballroom[or][if diaper quest is 1]Bottle[otherwise]Sperm[end if] Room[or]Ballroom[sticky random]",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion16",
+  "name": "[one of]Red Room[or]Master Bedroom[or]Blood Room[or]Bloody Bedroom[sticky random]",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "bossed",
+   "important"
+  ],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion17",
+  "name": "Terrace",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion19",
+  "name": "[one of]Lab[or]Workshop[at random]",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion21",
+  "name": "[one of]Storm Cellar[or]Basement[sticky random]",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion23",
+  "name": "Hidden Altar",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "garlic",
+   "no-roof"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Mansion25",
+  "name": "Tranquil Glade",
+  "description": "",
+  "doors": 7,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "garlic",
+   "no-roof"
+  ],
+  "tags": [
+   "water-bodied"
+  ]
+ },
+ {
+  "id": "Mansion26",
+  "name": "Courtyard",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion28",
+  "name": "Private Library",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "garlic"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Mansion30",
+  "name": "Loud Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion31",
+  "name": "Quiet Room",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion32",
+  "name": "Mansion Portal Room",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion33",
+  "name": "Old Library",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion34",
+  "name": "Occult Room",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion35",
+  "name": "Singed Room.",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion36",
+  "name": "Statue Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion37",
+  "name": "Sewing Room",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion38",
+  "name": "Statue Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion39",
+  "name": "Furnace Room",
+  "description": "",
+  "doors": 7,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion40",
+  "name": "Broom Closet",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion41",
+  "name": "Atrium",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion42",
+  "name": "Soundproofed Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion43",
+  "name": "Graveyard",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Mansion44",
+  "name": "Collapsed Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Mansion12",
+  "name": "Pink [one of]Hallway[or]Corridor[or]Passage[sticky random]",
+  "description": "",
+  "doors": 6,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion24",
+  "name": "Boarded Hallway",
+  "description": "",
+  "doors": 3,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion05",
+  "name": "[one of]Rear[or]Aft[sticky random] [one of]Hallway[or]Corridor[or]Hall[sticky random]",
+  "description": "",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion20",
+  "name": "Garden",
+  "description": "",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": [
+   "creaky"
+  ]
+ },
+ {
+  "id": "Mansion18",
+  "name": "Mansion18",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion29",
+  "name": "Slanted Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion22",
+  "name": "Secret Passage",
+  "description": "",
+  "doors": 9,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion10",
+  "name": "Peeling Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion27",
+  "name": "Back Walk",
+  "description": "",
+  "doors": 12,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Mansion09",
+  "name": "Dark Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Mansion45",
+  "name": "Slimy Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "haunted",
+  "region": "Mansion",
+  "flags": [],
+  "tags": []
+ }
+]

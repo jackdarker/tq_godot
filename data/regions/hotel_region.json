@@ -1,0 +1,666 @@
+[
+ {
+  "id": "Hotel01",
+  "name": "Hotel Rear Exit",
+  "description": "",
+  "doors": 13,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "unspawnable",
+   "untrappable"
+  ],
+  "tags": [],
+  "forbidden": [
+   "east"
+  ],
+  "pos": [
+   12,
+   12,
+   3
+  ]
+ },
+ {
+  "id": "Hotel02",
+  "name": "Room 101",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel03",
+  "name": "Room 102",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel04",
+  "name": "Room 103",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel05",
+  "name": "Room 104",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel06",
+  "name": "[if diaper quest is 1]Pretty Princess[otherwise]Kama Sutra[end if] Penthouse Suite",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel07",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 13,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel08",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel09",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 7,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel10",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel11",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel12",
+  "name": "[if diaper quest is 1]Padd[otherwise]Whor[end if]ington Room",
+  "description": "",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "corporate"
+  ]
+ },
+ {
+  "id": "Hotel13",
+  "name": "LoveLace Room",
+  "description": "",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "corporate"
+  ]
+ },
+ {
+  "id": "Hotel14",
+  "name": "Shirley [if pregnancy fetish is 1]Pregnant[otherwise if diaper quest is 1]Soggy[otherwise]Braindead[end if] Room",
+  "description": "",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "corporate"
+  ]
+ },
+ {
+  "id": "Hotel15",
+  "name": "Ioanna [if diaper quest is 1]Tinkle[otherwise]Feelum[end if] Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "corporate"
+  ]
+ },
+ {
+  "id": "Hotel16",
+  "name": "Inspiration Room",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important",
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel17",
+  "name": "Lounge Area",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel18",
+  "name": "Feeding Area",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": [
+   "foody"
+  ]
+ },
+ {
+  "id": "Hotel19",
+  "name": "Kitchen",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": [
+   "foody"
+  ]
+ },
+ {
+  "id": "Hotel20",
+  "name": "Laundry Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel21",
+  "name": "Staff Room",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel22",
+  "name": "[if diaper lover >= 1]Adult Nursery[otherwise]Empty Room[end if]",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important",
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel23",
+  "name": "Gymnasium",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel24",
+  "name": "Lecture Hall",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "corporate"
+  ]
+ },
+ {
+  "id": "Hotel25",
+  "name": "Library",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel26",
+  "name": "Ballroom",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel27",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel28",
+  "name": "Hotel Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel29",
+  "name": "[if the room up from Hotel29 is School01]Stairway Upwards[otherwise]Hotel Hallway[end if]",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel30",
+  "name": "Security Room",
+  "description": "",
+  "doors": 13,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel31",
+  "name": "Hotel Bathroom",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": [
+   "urinals"
+  ]
+ },
+ {
+  "id": "Hotel32",
+  "name": "Room 105",
+  "description": "",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel33",
+  "name": "Room 106",
+  "description": "",
+  "doors": 3,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel34",
+  "name": "Room 107",
+  "description": "",
+  "doors": 12,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "guest"
+  ]
+ },
+ {
+  "id": "Hotel35",
+  "name": "Office",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel37",
+  "name": "[if diaper quest is 0]Sex [end if]Dungeon",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "important",
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Hotel38",
+  "name": "[if watersports fetish is 1 and diaper quest is 0 and the human-toilet-scene of woman-player > 1 and a2m fetish >= 2][NameDesc of woman-player] the Permanent[otherwise if watersports fetish is 1 and diaper quest is 0 and the human-toilet-scene of woman-player is not 1 and a2m fetish >= 2]Human[otherwise]Hotel[end if] Toilet",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": [
+   "toilets"
+  ]
+ },
+ {
+  "id": "Hotel39",
+  "name": "Private Dining Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": [
+   "foody"
+  ]
+ },
+ {
+  "id": "Hotel40",
+  "name": "[if there is a warp portal in Hotel40]Hotel Portal Room[otherwise]Empty Room[end if]",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel41",
+  "name": "Maintenance Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel42",
+  "name": "Theatre",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel43",
+  "name": "Donator Hall",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel44",
+  "name": "Pedestal Hall",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Hotel45",
+  "name": "Basin Room",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "modern",
+  "region": "Hotel",
+  "flags": [],
+  "tags": []
+ }
+]

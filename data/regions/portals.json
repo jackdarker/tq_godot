@@ -1,0 +1,26 @@
+[
+ {
+  "id": "dungeon",
+  "room": "Dungeon10",
+  "region": "Dungeon",
+  "covered": "north"
+ },
+ {
+  "id": "hotel",
+  "room": "Hotel40",
+  "region": "Hotel",
+  "covered": "north"
+ },
+ {
+  "id": "mansion",
+  "room": "Mansion32",
+  "region": "Mansion",
+  "covered": "north"
+ },
+ {
+  "id": "school",
+  "room": "School01",
+  "region": "School",
+  "covered": "north"
+ }
+]

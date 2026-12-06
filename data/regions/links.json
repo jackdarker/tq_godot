@@ -1,0 +1,81 @@
+[
+ {
+  "from": "Woods01",
+  "dir": "down",
+  "to": "Stairwell01"
+ },
+ {
+  "from": "Stairwell01",
+  "dir": "up",
+  "to": "Woods01"
+ },
+ {
+  "from": "WoodsBoss01",
+  "dir": "up",
+  "to": "Woods16"
+ },
+ {
+  "from": "Woods16",
+  "dir": "down",
+  "to": "WoodsBoss01"
+ },
+ {
+  "from": "Stairwell02",
+  "dir": "up",
+  "to": "Hotel01"
+ },
+ {
+  "from": "Hotel01",
+  "dir": "down",
+  "to": "Stairwell02"
+ },
+ {
+  "from": "Stairwell03",
+  "dir": "up",
+  "to": "Mansion01"
+ },
+ {
+  "from": "Mansion01",
+  "dir": "down",
+  "to": "Stairwell03"
+ },
+ {
+  "from": "Toilet01",
+  "dir": "up",
+  "to": "Park02"
+ },
+ {
+  "from": "Park02",
+  "dir": "down",
+  "to": "Toilet01"
+ },
+ {
+  "from": "Toilet02",
+  "dir": "down",
+  "to": "Park02"
+ },
+ {
+  "from": "Park02",
+  "dir": "up",
+  "to": "Toilet02"
+ },
+ {
+  "from": "School33",
+  "dir": "west",
+  "to": "School07",
+  "note": "Region Building School.i7x: one-way so the player does not get stuck"
+ },
+ {
+  "from": "School07",
+  "dir": "east",
+  "to": "School33",
+  "reveal_on_enter": "School33",
+  "note": "School.i7x: appears as soon as the player enters School33"
+ },
+ {
+  "from": "Predicament20",
+  "dir": "north",
+  "to": "School01",
+  "note": "Predicament World.i7x, game universe initialisation rule: one-way back to the school"
+ }
+]

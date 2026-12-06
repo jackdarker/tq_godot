@@ -1,0 +1,538 @@
+[
+ {
+  "id": "Woods01",
+  "name": "Dungeon Entrance",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "unspawnable",
+   "untrappable"
+  ],
+  "tags": [],
+  "pos": [
+   12,
+   12,
+   2
+  ]
+ },
+ {
+  "id": "Woods02",
+  "name": "Winding Pathway",
+  "description": "",
+  "doors": 5,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods03",
+  "name": "Dead End",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Woods04",
+  "name": "Twisting Pathway",
+  "description": "",
+  "doors": 3,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods05",
+  "name": "Waterfall Clearing",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "important"
+  ],
+  "tags": [
+   "water-bodied"
+  ],
+  "forbidden": [
+   "west"
+  ]
+ },
+ {
+  "id": "Woods06",
+  "name": "Grassy Clearing",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods07",
+  "name": "Empty Clearing",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Woods08",
+  "name": "Muddy Clearing",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods09",
+  "name": "Stone Clearing",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods10",
+  "name": "Statue Clearing",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods11",
+  "name": "Creepy Pathway",
+  "description": "",
+  "doors": 6,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods12",
+  "name": "Deep Woods",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods13",
+  "name": "Deep Woods",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods14",
+  "name": "Deep Woods",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods15",
+  "name": "Deep Woods",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods16",
+  "name": "Hole in the Ground",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Woods17",
+  "name": "Dark Area",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Woods18",
+  "name": "Pine Clearing",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods19",
+  "name": "Oak Clearing",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods20",
+  "name": "Witch's Shack",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Woods21",
+  "name": "Mysterious White Wall",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "important"
+  ],
+  "tags": [],
+  "forbidden": [
+   "south"
+  ]
+ },
+ {
+  "id": "Woods22",
+  "name": "Shallow Woods",
+  "description": "",
+  "doors": 14,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods23",
+  "name": "Shallow Woods",
+  "description": "",
+  "doors": 13,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods24",
+  "name": "Shallow Woods",
+  "description": "",
+  "doors": 11,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods25",
+  "name": "Shallow Woods",
+  "description": "",
+  "doors": 7,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods26",
+  "name": "Sword in the Stone",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Woods27",
+  "name": "The Well",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods28",
+  "name": "Abandoned Nest",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods29",
+  "name": "Pumpkin Patch",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": []
+ },
+ {
+  "id": "Woods30",
+  "name": "Giant Statue",
+  "description": "",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Woods31",
+  "name": "Cave of Divination",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [],
+  "tags": [
+   "dodgy"
+  ]
+ },
+ {
+  "id": "Stairwell03",
+  "name": "Spooky Mansion",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Stairwell02",
+  "name": "Hotel Rear Entrance",
+  "description": "",
+  "doors": 2,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "jungle",
+  "region": "Woods",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": [],
+  "forbidden": [
+   "west"
+  ]
+ },
+ {
+  "id": "WoodsBoss01",
+  "name": "Underground Chamber",
+  "description": "",
+  "doors": 0,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "room",
+  "region": "Woods",
+  "flags": [
+   "bossed"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Sky01",
+  "name": "Up in the Sky",
+  "description": "",
+  "doors": 0,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "room",
+  "region": "Woods",
+  "flags": [
+   "no-roof"
+  ],
+  "tags": []
+ }
+]

@@ -1,0 +1,656 @@
+[
+ {
+  "id": "School01",
+  "name": "Reception",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   12,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School02",
+  "name": "Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   12,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School03",
+  "name": "Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   11,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School04",
+  "name": "Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   10,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School05",
+  "name": "Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School06",
+  "name": "Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School07",
+  "name": "Hallway",
+  "description": "",
+  "doors": 13,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School08",
+  "name": "Head Office",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [
+   "important"
+  ],
+  "tags": [],
+  "pos": [
+   10,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School09",
+  "name": "Sewing Room",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   11,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School10",
+  "name": "Toilets",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "toilets"
+  ],
+  "pos": [
+   13,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School11",
+  "name": "Nurse's Office",
+  "description": "",
+  "doors": 5,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School12",
+  "name": "Med Bay",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "School13",
+  "name": "Detention Room",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School14",
+  "name": "Sapphire Classroom",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "lecture"
+  ],
+  "pos": [
+   15,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School15",
+  "name": "Junk Room",
+  "description": "",
+  "doors": 5,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School16",
+  "name": "Assembly Hall",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School17",
+  "name": "Food Hall",
+  "description": "",
+  "doors": 5,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "foody"
+  ],
+  "pos": [
+   12,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School18",
+  "name": "Emerald Classroom",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "lecture"
+  ],
+  "pos": [
+   11,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School19",
+  "name": "Changing Rooms",
+  "description": "",
+  "doors": 12,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [
+   "itemstatic"
+  ],
+  "tags": [],
+  "pos": [
+   10,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School20",
+  "name": "Swimming Pool",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "water-bodied"
+  ],
+  "pos": [
+   9,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School21",
+  "name": "Hot Tub",
+  "description": "",
+  "doors": 2,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "water-bodied"
+  ],
+  "pos": [
+   8,
+   7,
+   5
+  ]
+ },
+ {
+  "id": "School22",
+  "name": "Spectator Stands",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   9,
+   8,
+   5
+  ]
+ },
+ {
+  "id": "School23",
+  "name": "Gym",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [
+   "itemstatic"
+  ],
+  "tags": [],
+  "pos": [
+   9,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School24",
+  "name": "Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   12,
+   8,
+   5
+  ]
+ },
+ {
+  "id": "School25",
+  "name": "Hallway",
+  "description": "",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   8,
+   5
+  ]
+ },
+ {
+  "id": "School26",
+  "name": "Hallway",
+  "description": "",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   11,
+   8,
+   5
+  ]
+ },
+ {
+  "id": "School27",
+  "name": "Staff Room",
+  "description": "",
+  "doors": 2,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   10,
+   8,
+   5
+  ]
+ },
+ {
+  "id": "School28",
+  "name": "Science Lab",
+  "description": "",
+  "doors": 12,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   8,
+   5
+  ]
+ },
+ {
+  "id": "School29",
+  "name": "Ruby Classroom",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "lecture"
+  ],
+  "pos": [
+   11,
+   9,
+   5
+  ]
+ },
+ {
+  "id": "School30",
+  "name": "Pink Diamond Classroom",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "lecture"
+  ],
+  "pos": [
+   13,
+   9,
+   5
+  ]
+ },
+ {
+  "id": "School31",
+  "name": "Trophy Hall",
+  "description": "",
+  "doors": 5,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   12,
+   9,
+   5
+  ]
+ },
+ {
+  "id": "School32",
+  "name": "Diamond Classroom",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [
+   "lecture"
+  ],
+  "pos": [
+   12,
+   10,
+   5
+  ]
+ },
+ {
+  "id": "School33",
+  "name": "Dungeon Hall",
+  "description": "",
+  "doors": 13,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   6,
+   5
+  ]
+ },
+ {
+  "id": "School34",
+  "name": "Dungeon Cell",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   5,
+   5
+  ]
+ },
+ {
+  "id": "School35",
+  "name": "Dungeon Cell",
+  "description": "",
+  "doors": 4,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "academic",
+  "region": "School",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   7,
+   5
+  ]
+ }
+]

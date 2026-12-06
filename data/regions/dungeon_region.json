@@ -1,0 +1,655 @@
+[
+ {
+  "id": "Dungeon01",
+  "name": "Small Stone Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon02",
+  "name": "Large Stone Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon03",
+  "name": "Stone Cell",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon04",
+  "name": "Stone Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon05",
+  "name": "Storage Room",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon06",
+  "name": "Prison Guard's Bedroom",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon07",
+  "name": "Poker Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon08",
+  "name": "Training Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon09",
+  "name": "Arena",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon10",
+  "name": "Statue Hall",
+  "description": "",
+  "doors": 10,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important",
+   "untrappable"
+  ],
+  "tags": [],
+  "pos": [
+   13,
+   12,
+   1
+  ]
+ },
+ {
+  "id": "Dungeon11",
+  "name": "Throne Room",
+  "description": "",
+  "doors": 10,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important",
+   "seen",
+   "untrappable"
+  ],
+  "tags": [],
+  "pos": [
+   12,
+   12,
+   1
+  ]
+ },
+ {
+  "id": "Dungeon12",
+  "name": "Royal Chambers",
+  "description": "",
+  "doors": 2,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "bossed",
+   "discovered",
+   "important",
+   "untrappable"
+  ],
+  "tags": [],
+  "pos": [
+   11,
+   12,
+   1
+  ]
+ },
+ {
+  "id": "Dungeon13",
+  "name": "Armoury",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon14",
+  "name": "Changing Rooms",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon15",
+  "name": "Swimming Pool",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon16",
+  "name": "Mess Hall",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": [
+   "foody"
+  ]
+ },
+ {
+  "id": "Dungeon17",
+  "name": "Kitchen",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy",
+   "foody"
+  ]
+ },
+ {
+  "id": "Dungeon18",
+  "name": "Pantry",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important"
+  ],
+  "tags": [
+   "foody"
+  ]
+ },
+ {
+  "id": "Dungeon19",
+  "name": "Toilets",
+  "description": "",
+  "doors": 12,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy",
+   "toilets"
+  ]
+ },
+ {
+  "id": "Dungeon20",
+  "name": "Stone Corridor",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon21",
+  "name": "Stone Corridor",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon22",
+  "name": "Bunk Room",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon23",
+  "name": "Bunk Room",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon24",
+  "name": "Bunk Room",
+  "description": "",
+  "doors": 8,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon25",
+  "name": "Bunk Room",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon27",
+  "name": "Library",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon28",
+  "name": "Altar Room",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon29",
+  "name": "Tool Room",
+  "description": "",
+  "doors": 1,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon30",
+  "name": "Chambermaid's Room",
+  "description": "",
+  "doors": 3,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon31",
+  "name": "[if diaper quest is 1]Theatre[otherwise]Brothel[end if]",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon32",
+  "name": "Stone Hallway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": [],
+  "pos": [
+   14,
+   12,
+   1
+  ]
+ },
+ {
+  "id": "Dungeon33",
+  "name": "Ritual room",
+  "description": "",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon34",
+  "name": "[if diaper quest is 1]Toy room[otherwise]Catacombs[end if]",
+  "description": "",
+  "doors": 10,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "important"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Dungeon35",
+  "name": "Underground Lake",
+  "description": "",
+  "doors": 12,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "water-bodied"
+  ],
+  "forbidden": [
+   "north",
+   "east"
+  ]
+ },
+ {
+  "id": "Dungeon36",
+  "name": "Cage Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon37",
+  "name": "Apothecary",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon38",
+  "name": "Chapel",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon39",
+  "name": "Healer's Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon40",
+  "name": "Circular Stone Room",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [
+   "sandy"
+  ]
+ },
+ {
+  "id": "Dungeon41",
+  "name": "Dungeon Shop",
+  "description": "",
+  "doors": 4,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [
+   "untrappable"
+  ],
+  "tags": []
+ },
+ {
+  "id": "Stairwell01",
+  "name": "Stone Stairwell",
+  "description": "",
+  "doors": 15,
+  "pinned": false,
+  "mandatory": true,
+  "puzzle": true,
+  "kind": "labyrinth",
+  "region": "Dungeon",
+  "flags": [],
+  "tags": [],
+  "vertical": {
+   "up": true,
+   "down": false
+  }
+ }
+]

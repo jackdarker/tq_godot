@@ -1,0 +1,1631 @@
+[
+ {
+  "id": "Predicament01",
+  "name": "Abandoned Warehouse",
+  "description": "",
+  "doors": 1,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [
+   "bossed",
+   "discovered"
+  ],
+  "tags": [],
+  "pos": [
+   12,
+   5,
+   8
+  ],
+  "exits": {
+   "north": "Predicament02"
+  }
+ },
+ {
+  "id": "Predicament02",
+  "name": "Alleyway",
+  "description": "",
+  "doors": 6,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [
+   "bossed"
+  ],
+  "tags": [],
+  "pos": [
+   12,
+   6,
+   8
+  ],
+  "exits": {
+   "south": "Predicament01",
+   "east": "Predicament03"
+  }
+ },
+ {
+  "id": "Predicament03",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Predicament02",
+   "north": "Predicament04",
+   "south": "Predicament32",
+   "east": "Park07"
+  }
+ },
+ {
+  "id": "Predicament04",
+  "name": "Main Road",
+  "description": "",
+  "doors": 6,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   7,
+   8
+  ],
+  "exits": {
+   "south": "Predicament03",
+   "east": "Predicament05"
+  }
+ },
+ {
+  "id": "Predicament05",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Predicament04",
+   "north": "Predicament06",
+   "east": "Park03",
+   "south": "Park07"
+  }
+ },
+ {
+  "id": "Predicament06",
+  "name": "Main Road",
+  "description": "",
+  "doors": 6,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   8,
+   8
+  ],
+  "exits": {
+   "south": "Predicament05",
+   "east": "Predicament07"
+  }
+ },
+ {
+  "id": "Predicament07",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   8,
+   8
+  ],
+  "exits": {
+   "west": "Predicament06",
+   "north": "Predicament08",
+   "east": "Park01",
+   "south": "Park03"
+  }
+ },
+ {
+  "id": "Predicament08",
+  "name": "Main Road",
+  "description": "",
+  "doors": 6,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   9,
+   8
+  ],
+  "exits": {
+   "south": "Predicament07",
+   "east": "Predicament09"
+  }
+ },
+ {
+  "id": "Predicament09",
+  "name": "Main Road",
+  "description": "",
+  "doors": 14,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   9,
+   8
+  ],
+  "exits": {
+   "west": "Predicament08",
+   "east": "Predicament10",
+   "south": "Park01"
+  }
+ },
+ {
+  "id": "Predicament10",
+  "name": "Main Road",
+  "description": "",
+  "doors": 14,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   9,
+   8
+  ],
+  "exits": {
+   "west": "Predicament09",
+   "east": "Predicament11",
+   "south": "Park02"
+  }
+ },
+ {
+  "id": "Predicament11",
+  "name": "Main Road",
+  "description": "",
+  "doors": 12,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   9,
+   8
+  ],
+  "exits": {
+   "west": "Predicament10",
+   "south": "Predicament12"
+  }
+ },
+ {
+  "id": "Predicament12",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   8,
+   8
+  ],
+  "exits": {
+   "north": "Predicament11",
+   "east": "Predicament13",
+   "west": "Park02",
+   "south": "Park06"
+  }
+ },
+ {
+  "id": "Predicament13",
+  "name": "Main Road",
+  "description": "",
+  "doors": 12,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   19,
+   8,
+   8
+  ],
+  "exits": {
+   "west": "Predicament12",
+   "south": "Predicament14"
+  }
+ },
+ {
+  "id": "Predicament14",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   19,
+   7,
+   8
+  ],
+  "exits": {
+   "north": "Predicament13",
+   "east": "Predicament15",
+   "west": "Park06",
+   "south": "Park12"
+  }
+ },
+ {
+  "id": "Predicament15",
+  "name": "Main Road",
+  "description": "",
+  "doors": 14,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   20,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Predicament14",
+   "south": "Predicament16",
+   "east": "Predicament33"
+  }
+ },
+ {
+  "id": "Predicament16",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   20,
+   6,
+   8
+  ],
+  "exits": {
+   "north": "Predicament15",
+   "south": "Predicament17",
+   "east": "Predicament34",
+   "west": "Park12"
+  }
+ },
+ {
+  "id": "Predicament17",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   20,
+   5,
+   8
+  ],
+  "exits": {
+   "north": "Predicament16",
+   "south": "Predicament18",
+   "east": "Predicament19",
+   "west": "Park18"
+  }
+ },
+ {
+  "id": "Predicament18",
+  "name": "Main Road",
+  "description": "",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   20,
+   4,
+   8
+  ],
+  "exits": {
+   "north": "Predicament17",
+   "west": "Predicament21",
+   "east": "Predicament35"
+  }
+ },
+ {
+  "id": "Predicament19",
+  "name": "Driveway",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   21,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Predicament17",
+   "east": "Predicament20",
+   "north": "Predicament34",
+   "south": "Predicament35"
+  }
+ },
+ {
+  "id": "Predicament20",
+  "name": "Portal Room",
+  "description": "",
+  "doors": 8,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [
+   "bossed"
+  ],
+  "tags": [],
+  "pos": [
+   22,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Predicament19"
+  }
+ },
+ {
+  "id": "Predicament21",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   19,
+   4,
+   8
+  ],
+  "exits": {
+   "east": "Predicament18",
+   "south": "Predicament22",
+   "north": "Park18",
+   "west": "Park22"
+  }
+ },
+ {
+  "id": "Predicament22",
+  "name": "Main Road",
+  "description": "",
+  "doors": 9,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   19,
+   3,
+   8
+  ],
+  "exits": {
+   "north": "Predicament21",
+   "west": "Predicament23"
+  }
+ },
+ {
+  "id": "Predicament23",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   3,
+   8
+  ],
+  "exits": {
+   "east": "Predicament22",
+   "south": "Predicament24",
+   "north": "Park22",
+   "west": "Park24"
+  }
+ },
+ {
+  "id": "Predicament24",
+  "name": "Main Road",
+  "description": "",
+  "doors": 9,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   2,
+   8
+  ],
+  "exits": {
+   "north": "Predicament23",
+   "west": "Predicament25"
+  }
+ },
+ {
+  "id": "Predicament25",
+  "name": "Main Road",
+  "description": "",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   2,
+   8
+  ],
+  "exits": {
+   "east": "Predicament24",
+   "west": "Predicament26",
+   "north": "Park24"
+  }
+ },
+ {
+  "id": "Predicament26",
+  "name": "Main Road",
+  "description": "",
+  "doors": 11,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   2,
+   8
+  ],
+  "exits": {
+   "east": "Predicament25",
+   "west": "Predicament27",
+   "north": "Park23"
+  }
+ },
+ {
+  "id": "Predicament27",
+  "name": "Main Road",
+  "description": "",
+  "doors": 9,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   2,
+   8
+  ],
+  "exits": {
+   "east": "Predicament26",
+   "north": "Predicament28"
+  }
+ },
+ {
+  "id": "Predicament28",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   3,
+   8
+  ],
+  "exits": {
+   "south": "Predicament27",
+   "west": "Predicament29",
+   "north": "Park19",
+   "east": "Park23"
+  }
+ },
+ {
+  "id": "Predicament29",
+  "name": "Main Road",
+  "description": "",
+  "doors": 9,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   3,
+   8
+  ],
+  "exits": {
+   "east": "Predicament28",
+   "north": "Predicament30"
+  }
+ },
+ {
+  "id": "Predicament30",
+  "name": "Main Road",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   4,
+   8
+  ],
+  "exits": {
+   "south": "Predicament29",
+   "west": "Predicament31",
+   "north": "Park13",
+   "east": "Park19"
+  }
+ },
+ {
+  "id": "Predicament31",
+  "name": "Main Road",
+  "description": "",
+  "doors": 9,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   4,
+   8
+  ],
+  "exits": {
+   "east": "Predicament30",
+   "north": "Predicament32"
+  }
+ },
+ {
+  "id": "Predicament32",
+  "name": "Main Road",
+  "description": "",
+  "doors": 7,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "road",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   13,
+   5,
+   8
+  ],
+  "exits": {
+   "south": "Predicament31",
+   "north": "Predicament03",
+   "east": "Park13"
+  }
+ },
+ {
+  "id": "Predicament33",
+  "name": "Path",
+  "description": "",
+  "doors": 12,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   21,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Predicament15",
+   "south": "Predicament34"
+  }
+ },
+ {
+  "id": "Predicament34",
+  "name": "Path",
+  "description": "",
+  "doors": 13,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   21,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Predicament16",
+   "north": "Predicament33",
+   "south": "Predicament19"
+  }
+ },
+ {
+  "id": "Predicament35",
+  "name": "Path",
+  "description": "",
+  "doors": 9,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   21,
+   4,
+   8
+  ],
+  "exits": {
+   "west": "Predicament18",
+   "north": "Predicament19"
+  }
+ },
+ {
+  "id": "Park01",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   8,
+   8
+  ],
+  "exits": {
+   "west": "Predicament07",
+   "north": "Predicament09",
+   "east": "Park02",
+   "south": "Park04"
+  }
+ },
+ {
+  "id": "Park02",
+  "name": "Public Toilets",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   8,
+   8
+  ],
+  "exits": {
+   "west": "Park01",
+   "north": "Predicament10",
+   "east": "Predicament12",
+   "south": "Park05"
+  }
+ },
+ {
+  "id": "Park03",
+  "name": "Trees",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Predicament05",
+   "north": "Predicament07",
+   "east": "Park04",
+   "south": "Park08"
+  }
+ },
+ {
+  "id": "Park04",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Park03",
+   "north": "Park01",
+   "east": "Park05",
+   "south": "Park09"
+  }
+ },
+ {
+  "id": "Park05",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Park04",
+   "north": "Park02",
+   "east": "Park06",
+   "south": "Park10"
+  }
+ },
+ {
+  "id": "Park06",
+  "name": "Trees",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   7,
+   8
+  ],
+  "exits": {
+   "west": "Park05",
+   "north": "Predicament12",
+   "east": "Predicament14",
+   "south": "Park11"
+  }
+ },
+ {
+  "id": "Park07",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Predicament03",
+   "north": "Predicament05",
+   "east": "Park08",
+   "south": "Park13"
+  }
+ },
+ {
+  "id": "Park08",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Park07",
+   "north": "Park03",
+   "east": "Park09",
+   "south": "Park14"
+  }
+ },
+ {
+  "id": "Park09",
+  "name": "Tree",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Park08",
+   "north": "Park04",
+   "east": "Park10",
+   "south": "Park15"
+  }
+ },
+ {
+  "id": "Park10",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Park09",
+   "north": "Park05",
+   "east": "Park11",
+   "south": "Park16"
+  }
+ },
+ {
+  "id": "Park11",
+  "name": "Upper Lake",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [
+   "water-bodied"
+  ],
+  "pos": [
+   18,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Park10",
+   "north": "Park06",
+   "east": "Park12",
+   "south": "Park17"
+  }
+ },
+ {
+  "id": "Park12",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   19,
+   6,
+   8
+  ],
+  "exits": {
+   "west": "Park11",
+   "north": "Predicament14",
+   "east": "Predicament16",
+   "south": "Park18"
+  }
+ },
+ {
+  "id": "Park13",
+  "name": "Tree",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   14,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Predicament32",
+   "north": "Park07",
+   "south": "Predicament30",
+   "east": "Park14"
+  }
+ },
+ {
+  "id": "Park14",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Park13",
+   "north": "Park08",
+   "east": "Park15",
+   "south": "Park19"
+  }
+ },
+ {
+  "id": "Park15",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Park14",
+   "north": "Park09",
+   "east": "Park16",
+   "south": "Park20"
+  }
+ },
+ {
+  "id": "Park16",
+  "name": "Picnic Spot",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Park15",
+   "north": "Park10",
+   "east": "Park17",
+   "south": "Park21"
+  }
+ },
+ {
+  "id": "Park17",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Park16",
+   "north": "Park11",
+   "east": "Park18",
+   "south": "Park22"
+  }
+ },
+ {
+  "id": "Park18",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   19,
+   5,
+   8
+  ],
+  "exits": {
+   "west": "Park17",
+   "north": "Park12",
+   "east": "Predicament17",
+   "south": "Predicament21"
+  }
+ },
+ {
+  "id": "Park19",
+  "name": "Trees",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   15,
+   4,
+   8
+  ],
+  "exits": {
+   "west": "Predicament30",
+   "north": "Park14",
+   "south": "Predicament28",
+   "east": "Park20"
+  }
+ },
+ {
+  "id": "Park20",
+  "name": "Tree",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   4,
+   8
+  ],
+  "exits": {
+   "west": "Park19",
+   "north": "Park15",
+   "east": "Park21",
+   "south": "Park23"
+  }
+ },
+ {
+  "id": "Park21",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   4,
+   8
+  ],
+  "exits": {
+   "west": "Park20",
+   "north": "Park16",
+   "east": "Park22",
+   "south": "Park24"
+  }
+ },
+ {
+  "id": "Park22",
+  "name": "Trees",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   4,
+   8
+  ],
+  "exits": {
+   "west": "Park21",
+   "north": "Park17",
+   "east": "Predicament21",
+   "south": "Predicament23"
+  }
+ },
+ {
+  "id": "Park23",
+  "name": "Park",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   3,
+   8
+  ],
+  "exits": {
+   "west": "Predicament28",
+   "north": "Park20",
+   "south": "Predicament26",
+   "east": "Park24"
+  }
+ },
+ {
+  "id": "Park24",
+  "name": "Statue",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "park",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   3,
+   8
+  ],
+  "exits": {
+   "west": "Park23",
+   "north": "Park21",
+   "south": "Predicament25",
+   "east": "Predicament23"
+  }
+ },
+ {
+  "id": "Toilet01",
+  "name": "Men's Toilets",
+  "description": "",
+  "doors": 0,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [
+   "toilets"
+  ],
+  "pos": [
+   17,
+   8,
+   7
+  ]
+ },
+ {
+  "id": "Toilet02",
+  "name": "Women's Toilets",
+  "description": "",
+  "doors": 0,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": false,
+  "kind": "predicament",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [
+   "toilets"
+  ],
+  "pos": [
+   17,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "Arena01",
+  "name": "the north-west of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   8,
+   6
+  ],
+  "exits": {
+   "east": "Arena02",
+   "south": "Arena04"
+  }
+ },
+ {
+  "id": "Arena02",
+  "name": "the north of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   8,
+   6
+  ],
+  "exits": {
+   "west": "Arena01",
+   "east": "Arena03",
+   "south": "Arena05"
+  }
+ },
+ {
+  "id": "Arena03",
+  "name": "the north-east of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   8,
+   6
+  ],
+  "exits": {
+   "west": "Arena02",
+   "south": "Arena06"
+  }
+ },
+ {
+  "id": "Arena04",
+  "name": "the west of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   7,
+   6
+  ],
+  "exits": {
+   "north": "Arena01",
+   "east": "Arena05",
+   "south": "Arena07"
+  }
+ },
+ {
+  "id": "Arena05",
+  "name": "the centre of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   7,
+   6
+  ],
+  "exits": {
+   "west": "Arena04",
+   "north": "Arena02",
+   "east": "Arena06",
+   "south": "Arena08"
+  }
+ },
+ {
+  "id": "Arena06",
+  "name": "the east of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   7,
+   6
+  ],
+  "exits": {
+   "west": "Arena05",
+   "north": "Arena03",
+   "south": "Arena09"
+  }
+ },
+ {
+  "id": "Arena07",
+  "name": "the south-west of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   16,
+   6,
+   6
+  ],
+  "exits": {
+   "north": "Arena04",
+   "east": "Arena08"
+  }
+ },
+ {
+  "id": "Arena08",
+  "name": "the south of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   17,
+   6,
+   6
+  ],
+  "exits": {
+   "west": "Arena07",
+   "north": "Arena05",
+   "east": "Arena09"
+  }
+ },
+ {
+  "id": "Arena09",
+  "name": "the south-east of the arena",
+  "description": "",
+  "doors": 15,
+  "pinned": true,
+  "mandatory": false,
+  "puzzle": true,
+  "kind": "arena",
+  "region": "Predicament",
+  "flags": [],
+  "tags": [],
+  "pos": [
+   18,
+   6,
+   6
+  ],
+  "exits": {
+   "west": "Arena08",
+   "north": "Arena06"
+  }
+ }
+]
