@@ -1,0 +1,247 @@
+{
+ "group": "Stockings",
+ "files": [
+  "All Stockings"
+ ],
+ "kinds": [
+  {
+   "id": "black_rubber_stockings",
+   "name": "black rubber stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "latex",
+    "dense"
+   ],
+   "flags": {
+    "black themed": true
+   },
+   "shortcut": "bls",
+   "print_name": "pair of black stockings",
+   "short_name": "latex stockings"
+  },
+  {
+   "id": "black_and_yellow_striped_stockings",
+   "name": "black-and-yellow striped stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+    "biological",
+    "dense"
+   ],
+   "flags": {
+    "yellow themed": true,
+    "black themed": true,
+    "usually at least partially thigh covering": false,
+    "ankle covering": false
+   },
+   "count": 1,
+   "aliases": [
+    "black",
+    "black and yellow",
+    "yellow"
+   ],
+   "print_name": "black and yellow striped stockings",
+   "shortcut": "bys",
+   "image": "Items/Clothes/Lower/Legs/stripedstockings1.png",
+   "short_name": "pair of striped stockings"
+  },
+  {
+   "id": "deer_socks",
+   "name": "deer socks",
+   "parent": "socks",
+   "file": "All Stockings",
+   "numbers": {
+    "initial cringe": 4
+   },
+   "flags": {
+    "brown themed": true,
+    "christmas themed": true
+   },
+   "count": 1,
+   "shortcut": "dso",
+   "image": "Items/Clothes/Lower/Legs/socks1.png",
+   "short_name": "pair of deer socks"
+  },
+  {
+   "id": "frilly_green_socks",
+   "name": "frilly green socks",
+   "parent": "socks",
+   "file": "All Stockings",
+   "numbers": {
+    "initial cringe": 4
+   },
+   "flags": {
+    "green themed": true,
+    "christmas themed": true
+   },
+   "count": 1,
+   "shortcut": "fgs",
+   "image": "Items/Clothes/Lower/Legs/socks2.png",
+   "short_name": "pair of green socks"
+  },
+  {
+   "id": "heart_stockings",
+   "name": "heart stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "mesh"
+   ],
+   "flags": {
+    "heart themed": true,
+    "black themed": true,
+    "gem themed": true,
+    "bow themed": true
+   },
+   "aliases": [
+    "bow",
+    "fishnet"
+   ],
+   "shortcut": "hbs",
+   "print_name": "pair of heart bow stockings",
+   "short_name": "pair of fishnet stockings"
+  },
+  {
+   "id": "lacy_stockings",
+   "name": "lacy stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "nylon"
+   ],
+   "flags": {
+    "brown themed": true
+   },
+   "count": 1,
+   "shortcut": "nst",
+   "print_name": "pair of lacy stockings",
+   "short_name": "pair of nylon stockings"
+  },
+  {
+   "id": "red_rubber_stockings",
+   "name": "red rubber stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "latex",
+    "dense"
+   ],
+   "flags": {
+    "red themed": true
+   },
+   "shortcut": "rls",
+   "print_name": "pair of red stockings",
+   "short_name": "latex stockings"
+  },
+  {
+   "id": "red_and_white_striped_stockings",
+   "name": "red-and-white striped stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "biological",
+    "dense"
+   ],
+   "flags": {
+    "red themed": true,
+    "white themed": true,
+    "christmas themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "red",
+    "red and white",
+    "white"
+   ],
+   "print_name": "red and white striped stockings",
+   "shortcut": "rws",
+   "image": "Items/Clothes/Lower/Legs/stripedstockings2.png",
+   "short_name": "pair of striped stockings"
+  },
+  {
+   "id": "socks",
+   "name": "socks",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "dense",
+    "unique"
+   ],
+   "numbers": {
+    "default-soak-limit": 6,
+    "knee-modifier": 0
+   },
+   "flags": {
+    "usually at least partially thigh covering": false
+   },
+   "print_name": "pair of socks",
+   "short_name": "knee high socks"
+  },
+  {
+   "id": "stockings",
+   "name": "stockings",
+   "parent": "clothing",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "sheer"
+   ],
+   "numbers": {
+    "crafting key": 53
+   },
+   "flags": {
+    "calf covering": true,
+    "ankle covering": true,
+    "usually at least partially thigh covering": true,
+    "ingredient": true
+   },
+   "aliases": [
+    "pair",
+    "pair of"
+   ],
+   "print_name": "pair of stockings",
+   "short_name": "pair of stockings"
+  },
+  {
+   "id": "suspender_stockings",
+   "name": "suspender stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "nylon"
+   ],
+   "flags": {
+    "white themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "laced"
+   ],
+   "shortcut": "lns",
+   "print_name": "pair of laced stockings",
+   "short_name": "pair of nylon stockings"
+  },
+  {
+   "id": "woven_stockings",
+   "name": "woven stockings",
+   "parent": "stockings",
+   "file": "All Stockings",
+   "adjectives_usually": [
+    "wool",
+    "dense"
+   ],
+   "numbers": {
+    "initial cringe": 5
+   },
+   "flags": {
+    "bow themed": true,
+    "pink themed": true
+   },
+   "shortcut": "wlst",
+   "short_name": "pair of pink wool stockings"
+  }
+ ]
+}

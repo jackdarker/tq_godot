@@ -1,0 +1,40 @@
+{
+ "group": "Corsets",
+ "files": [
+  "All Corsets",
+  "Corsets Framework"
+ ],
+ "kinds": [
+  {
+   "id": "bat_corset",
+   "name": "bat corset",
+   "parent": "corset",
+   "file": "All Corsets",
+   "adjectives": [
+    "leather",
+    "unique",
+    "very low cut"
+   ],
+   "flags": {
+    "fluid immune": true
+   },
+   "short_name": "bat corset",
+   "shortcut": "bco",
+   "image": "Items/Clothes/Upper/Corsets/batcorset1.png"
+  },
+  {
+   "id": "corset",
+   "name": "corset",
+   "parent": "clothing",
+   "file": "Corsets Framework",
+   "adjectives": [
+    "belly covering"
+   ],
+   "numbers": {
+    "initial outrage": 2
+   },
+   "shortcut": "co",
+   "short_name": "corset"
+  }
+ ]
+}

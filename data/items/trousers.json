@@ -1,0 +1,170 @@
+{
+ "group": "Trousers",
+ "files": [
+  "All Trousers",
+  "Trousers Framework"
+ ],
+ "kinds": [
+  {
+   "id": "exercise_shorts",
+   "name": "exercise shorts",
+   "parent": "trousers",
+   "file": "All Trousers",
+   "adjectives": [
+    "manly"
+   ],
+   "flags": {
+    "usually at least partially thigh covering": true,
+    "exercise themed": true
+   },
+   "aliases": [
+    "exercise",
+    "shorts"
+   ],
+   "short_name": "pair of exercise shorts"
+  },
+  {
+   "id": "jeans",
+   "name": "jeans",
+   "parent": "trousers",
+   "file": "All Trousers",
+   "adjectives": [
+    "denim"
+   ],
+   "adjectives_usually": [
+    "manly"
+   ],
+   "flags": {
+    "usually calf covering": true,
+    "blue themed": true
+   },
+   "aliases": [
+    "jeans"
+   ],
+   "short_name": "jeans",
+   "image": "Items/Clothes/Lower/Pants/jeans1.png"
+  },
+  {
+   "id": "kitty_cat_pyjama_bottoms",
+   "name": "kitty cat pyjama bottoms",
+   "parent": "pyjama bottoms",
+   "file": "All Trousers",
+   "numbers": {
+    "initial cringe": 5
+   },
+   "flags": {
+    "strut enabling": false,
+    "cat themed": true,
+    "white themed": true
+   },
+   "print_name": "kitty cat pyjama bottoms",
+   "shortcut": "kpj",
+   "image": "Items/Clothes/Lower/Pants/Yoga/yogapants2.png",
+   "short_name": "pair of kitty cat pyjama bottoms"
+  },
+  {
+   "id": "leggings",
+   "name": "leggings",
+   "parent": "trousers",
+   "file": "All Trousers",
+   "adjectives_usually": [
+    "nylon"
+   ],
+   "numbers": {
+    "initial armour": 2
+   },
+   "flags": {
+    "usually calf covering": true,
+    "unskirted themed": false
+   },
+   "aliases": [
+    "leggings"
+   ]
+  },
+  {
+   "id": "pyjama_bottoms",
+   "name": "pyjama bottoms",
+   "parent": "yoga pants",
+   "file": "All Trousers",
+   "flags": {
+    "blue themed": false
+   }
+  },
+  {
+   "id": "rubber_trousers",
+   "name": "rubber trousers",
+   "parent": "trousers",
+   "file": "All Trousers",
+   "adjectives": [
+    "manly"
+   ],
+   "flags": {
+    "usually calf covering": true,
+    "purple themed": true
+   },
+   "aliases": [
+    "pants"
+   ],
+   "print_name": "pants",
+   "shortcut": "lp",
+   "image": "Items/Clothes/Lower/Pants/latexpants1.png",
+   "short_name": "pair of zip up latex pants"
+  },
+  {
+   "id": "teddy_bear_pantyhose",
+   "name": "teddy bear pantyhose",
+   "parent": "trousers",
+   "file": "All Trousers",
+   "numbers": {
+    "initial cringe": 10,
+    "initial armour": 6
+   },
+   "flags": {
+    "usually ankle covering": true,
+    "end of transformation chain": true,
+    "bear themed": true,
+    "red themed": true
+   },
+   "print_name": "teddy bear pantyhose",
+   "shortcut": "tph",
+   "image": "Items/Clothes/Lower/Pants/pantyhose1.png",
+   "short_name": "teddy bear pantyhose"
+  },
+  {
+   "id": "yoga_pants",
+   "name": "yoga pants",
+   "parent": "trousers",
+   "file": "All Trousers",
+   "fields": {
+    "yoga-charge": "number"
+   },
+   "flags": {
+    "usually calf covering": true,
+    "unskirted themed": false,
+    "exercise themed": true,
+    "blue themed": true
+   },
+   "print_name": "yoga pants",
+   "shortcut": "yp",
+   "image": "Items/Clothes/Lower/Pants/Yoga/yogapants1.png",
+   "short_name": "pair of yoga pants"
+  },
+  {
+   "id": "trousers",
+   "name": "trousers",
+   "parent": "clothing",
+   "file": "Trousers Framework",
+   "adjectives": [
+    "leg covering"
+   ],
+   "adjectives_usually": [
+    "manly"
+   ],
+   "flags": {
+    "displacable": true,
+    "overshoe": true
+   },
+   "short_name": "pair of trousers"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "group": "Consumables",
+ "files": [
+  "Bandage",
+  "Christmas Gift",
+  "Dark Scroll",
+  "Electric Fan",
+  "Make Up Kit",
+  "Pink Pill",
+  "Skeleton Key",
+  "Squeezy Bottle",
+  "Wipes"
+ ],
+ "kinds": [
+  {
+   "id": "bandage",
+   "name": "bandage",
+   "parent": "thing",
+   "file": "Bandage",
+   "numbers": {
+    "inventoryfocuspriority": -20
+   },
+   "flags": {
+    "shop-eligible": true,
+    "container-eligible": true
+   },
+   "count": 5,
+   "print_name": "bandage",
+   "shortcut": "bdg",
+   "image": "Items/Collectibles/bandage1.png",
+   "short_name": "bandage"
+  },
+  {
+   "id": "christmas_gift",
+   "name": "christmas gift",
+   "parent": "thing",
+   "file": "Christmas Gift",
+   "numbers": {
+    "inventoryfocuspriority": -21
+   },
+   "flags": {
+    "never-in-bag": true,
+    "christmas themed": true
+   },
+   "count": 25,
+   "aliases": [
+    "present",
+    "wrapping"
+   ],
+   "print_name": "Christmas gift",
+   "shortcut": "chg",
+   "image": "Items/Collectibles/gift1.png"
+  },
+  {
+   "id": "christmas_gift_event",
+   "name": "christmas-gift-event",
+   "parent": "thing",
+   "file": "Christmas Gift"
+  },
+  {
+   "id": "dark_scroll",
+   "name": "dark scroll",
+   "parent": "thing",
+   "file": "Dark Scroll",
+   "numbers": {
+    "inventoryfocuspriority": -20
+   },
+   "flags": {
+    "magic themed": true
+   },
+   "count": 1,
+   "print_name": "dark scroll",
+   "shortcut": "dks"
+  },
+  {
+   "id": "electric_fan",
+   "name": "electric fan",
+   "parent": "thing",
+   "file": "Electric Fan",
+   "adjectives_usually": [
+    "bland",
+    "unsure"
+   ],
+   "numbers": {
+    "inventoryfocuspriority": -20,
+    "alchemy key": 21,
+    "girth": 10,
+    "original price": 2
+   },
+   "flags": {
+    "product": true,
+    "cursable": true,
+    "inflation themed": true,
+    "shop-eligible": true
+   },
+   "count": 4,
+   "print_name": "blessed cursed electric fan",
+   "shortcut": "ef"
+  },
+  {
+   "id": "make_up_kit",
+   "name": "make up kit",
+   "parent": "collectible",
+   "file": "Make Up Kit",
+   "numbers": {
+    "inventoryfocuspriority": -20,
+    "outrage": 5,
+    "crafting key": 34
+   },
+   "flags": {
+    "shop-eligible": true
+   },
+   "count": 3,
+   "aliases": [
+    "makeup",
+    "makeup kit"
+   ],
+   "print_name": "make up kit",
+   "shortcut": "mk",
+   "image": "Items/Collectibles/makeup1.png",
+   "short_name": "make up kit"
+  },
+  {
+   "id": "specific_key",
+   "name": "specific-key",
+   "parent": "unlock-key",
+   "file": "Skeleton Key",
+   "count": 8,
+   "print_name": "key"
+  },
+  {
+   "id": "unlock_key",
+   "name": "unlock-key",
+   "parent": "collectible",
+   "file": "Skeleton Key",
+   "numbers": {
+    "tradability": 13,
+    "inventoryfocuspriority": -15
+   },
+   "flags": {
+    "immune to change": true
+   }
+  },
+  {
+   "id": "magic_zipper",
+   "name": "magic-zipper",
+   "parent": "collectible",
+   "file": "Wipes",
+   "numbers": {
+    "outrage": 1,
+    "cringe": 1,
+    "original price": 1
+   },
+   "flags": {
+    "shop-eligible": true
+   },
+   "count": 3,
+   "aliases": [
+    "magic",
+    "zipper"
+   ],
+   "print_name": "magic zipper",
+   "shortcut": "mgz",
+   "image": "Items/Collectibles/zipper1.png"
+  },
+  {
+   "id": "pocketwipes",
+   "name": "pocketwipes",
+   "parent": "collectible",
+   "file": "Wipes",
+   "numbers": {
+    "outrage": 1,
+    "cringe": 3,
+    "original price": 1,
+    "crafting key": 56
+   },
+   "flags": {
+    "shop-eligible": true,
+    "never-in-bag": true,
+    "container-eligible": true
+   },
+   "count": 5,
+   "aliases": [
+    "pack",
+    "pack of",
+    "wipes"
+   ],
+   "print_name": "pack of pocketwipes",
+   "shortcut": "pkw",
+   "image": "Items/Collectibles/pocketwipes1.png"
+  }
+ ]
+}

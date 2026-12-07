@@ -1,0 +1,223 @@
+{
+ "group": "Collectibles",
+ "files": [
+  "Basic Collectibles",
+  "Collectible Definition",
+  "Defiance Token",
+  "Doom Stuff",
+  "Eggs",
+  "Fabric Token",
+  "Magic Lamp",
+  "Magic Token",
+  "Sanity Token"
+ ],
+ "kinds": [
+  {
+   "id": "ectoplasm",
+   "name": "ectoplasm",
+   "parent": "collectible",
+   "file": "Basic Collectibles",
+   "numbers": {
+    "crafting key": 38
+   },
+   "count": 5,
+   "aliases": [
+    "ecto",
+    "plasm",
+    "slime",
+    "ectoplasm",
+    "wad"
+   ],
+   "print_name": "wad of slime",
+   "shortcut": "ect",
+   "image": "Items/Collectibles/ectoplasm1.jpg"
+  },
+  {
+   "id": "trinket",
+   "name": "trinket",
+   "parent": "collectible",
+   "file": "Basic Collectibles",
+   "flags": {
+    "ingredient": false
+   }
+  },
+  {
+   "id": "collectible",
+   "name": "collectible",
+   "parent": "thing",
+   "file": "Collectible Definition",
+   "numbers": {
+    "tradability": 2,
+    "heaviness": 1
+   }
+  },
+  {
+   "id": "mass_collectible",
+   "name": "mass collectible",
+   "parent": "collectible",
+   "file": "Collectible Definition",
+   "numbers": {
+    "tradability": 1,
+    "heaviness": 0
+   },
+   "flags": {
+    "necessary-in-bag": false,
+    "ingredient": false
+   }
+  },
+  {
+   "id": "defiance_token",
+   "name": "defiance token",
+   "parent": "mass collectible",
+   "file": "Defiance Token",
+   "count": 20,
+   "print_name": "defiance token",
+   "shortcut": "dftk",
+   "image": "Items/Collectibles/token1.png",
+   "short_name": "defiance token"
+  },
+  {
+   "id": "egg",
+   "name": "egg",
+   "parent": "collectible",
+   "file": "Eggs",
+   "adjectives_usually": [
+    "not laid"
+   ],
+   "fields": {
+    "egg-origin": "object",
+    "hatching": "number"
+   },
+   "flags": {
+    "insertable": true
+   },
+   "optional_adjectives": [
+    "laid",
+    "shuddering"
+   ]
+  },
+  {
+   "id": "large_egg",
+   "name": "large egg",
+   "parent": "egg",
+   "file": "Eggs",
+   "numbers": {
+    "crafting key": 25,
+    "outrage": 8,
+    "girth": 10,
+    "heaviness": 3
+   },
+   "count": 15,
+   "print_name": "large Easter egg",
+   "shortcut": "le",
+   "short_name": "large egg"
+  },
+  {
+   "id": "larva",
+   "name": "larva",
+   "parent": "person",
+   "file": "Eggs",
+   "adjectives": [
+    "neuter",
+    "not portable"
+   ],
+   "fields": {
+    "larva-growth": "number",
+    "egg-origin": "object"
+   },
+   "count": 15,
+   "aliases": [
+    "larvae"
+   ],
+   "print_name": "larva",
+   "image": "Items/Collectibles/larva1.png",
+   "shortcut": "lva"
+  },
+  {
+   "id": "medium_egg",
+   "name": "medium egg",
+   "parent": "egg",
+   "file": "Eggs",
+   "numbers": {
+    "crafting key": 24,
+    "outrage": 6,
+    "girth": 5,
+    "heaviness": 2
+   },
+   "count": 30,
+   "aliases": [
+    "sized"
+   ],
+   "print_name": "medium sized Easter egg",
+   "shortcut": "mde",
+   "short_name": "medium egg"
+  },
+  {
+   "id": "small_egg",
+   "name": "small egg",
+   "parent": "egg",
+   "file": "Eggs",
+   "numbers": {
+    "crafting key": 49,
+    "outrage": 4,
+    "girth": 2
+   },
+   "count": 35,
+   "print_name": "small Easter eggping pong ballsmall egg",
+   "shortcut": "se"
+  },
+  {
+   "id": "fabric_token",
+   "name": "fabric token",
+   "parent": "mass collectible",
+   "file": "Fabric Token",
+   "count": 20,
+   "print_name": "fabric token",
+   "shortcut": "fbtk",
+   "image": "Items/Collectibles/token2.png",
+   "short_name": "fabric token"
+  },
+  {
+   "id": "magic_lamp",
+   "name": "magic lamp",
+   "parent": "thing",
+   "file": "Magic Lamp",
+   "fields": {
+    "wishes": "number"
+   },
+   "flags": {
+    "immune to change": true,
+    "magic themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "oil"
+   ],
+   "image": "Items/Collectibles/lamp1.png",
+   "print_name": "oilmagic lamp",
+   "shortcut": "lmp"
+  },
+  {
+   "id": "magic_token",
+   "name": "magic token",
+   "parent": "mass collectible",
+   "file": "Magic Token",
+   "count": 20,
+   "print_name": "magic token",
+   "shortcut": "mgtk",
+   "image": "Items/Collectibles/token4.png",
+   "short_name": "magic token"
+  },
+  {
+   "id": "sanity_token",
+   "name": "sanity token",
+   "parent": "mass collectible",
+   "file": "Sanity Token",
+   "count": 20,
+   "print_name": "sanity token",
+   "shortcut": "sntk",
+   "image": "Items/Collectibles/token3.png",
+   "short_name": "sanity token"
+  }
+ ]
+}

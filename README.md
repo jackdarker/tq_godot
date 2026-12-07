@@ -1,4 +1,4 @@
-# TQ Engine – neutral Godot base (4.5.x / 4.7.x)
+# TQ Engine – neutral Godot base (tested with Godot 4.5.1)
 
 A technical port of the world engine of the Inform 7 game Trap Quest to GDScript:
 procedural labyrinth generator, region links, portals, barriers, monsters, traps, rulebooks,
@@ -12,8 +12,8 @@ are NOT included.
 
 Commands (German verbs work as synonyms: gehe, nimm, schau, ...):
 `n/e/s/w/up/down`, `look`, `examine X`, `take X`, `drop X`, `open X`, `push X`, `attack X`,
-`flee`, `use X`, `portal [target]`, `inventory`, `wait`, `map`, `save [name]`, `load [name]`, `saves`.
-Debug: `debug traps`, `debug trap <id>`, `debug monsters`, `debug spawn [id]`, `debug barrier [kind]`,
+`flee`, `use X`, `wear X` / `put on X`, `remove X` / `take off X`, `worn`, `portal [target]`, `inventory`, `wait`, `map`, `save [name]`, `load [name]`, `saves`.
+Debug: `debug kinds [word]`, `debug item <kind>`, `debug traps`, `debug trap <id>`, `debug monsters`, `debug spawn [id]`, `debug barrier [kind]`,
 `debug rooms`.
 
 ## Inform -> Godot
@@ -45,6 +45,55 @@ Description texts are not copied; `description` stays empty.
 The start positions of Woods, Hotel and Mansion are in the `Scramble` routines of the sources
 (level 2/3/4, position 12/12) and are hard-coded in the converter. In the game you pick a region
 with the selector on the right; "Whole World" builds everything.
+
+## Object data (item catalog)
+`tools/convert_items.py` converts the object definitions of the Inform extensions (clothing, equippables,
+bags, consumables, food, drinks, crafting, furniture, collectibles, ...) into `data/items/*.json`:
+
+    python3 tools/convert_items.py <path/to/Extensions> data/items            # convert
+    python3 tools/convert_items.py <path/to/Extensions> data/items --list     # show scope only
+    python3 tools/convert_items.py <path/to/Extensions> data/items --groups "Skirts,Shoes"
+
+Only STRUCTURE is extracted, never descriptions or messages: kinds and their parent kind, adjectives
+(certain and "usually"), enumerated properties (e.g. `clothing-material`), number fields, fixed numbers
+(`skirt-length`, `initial outrage`, ...), yes/no flags from `Definition: ... decide yes/no`, how many exist,
+the words the player can type, the text shortcut, image file name, a short name and the plain part of the
+printed name. Rule bodies and long texts are ignored.
+
+Scope: a conservative default list of neutral folders (see `GROUPS` in the script). Files with sexual,
+fetish or age-play themed names are skipped (`EXCLUDE_KEYWORDS`, 40 files by default), and every kind,
+property, alias or name containing such words is filtered out of the exported data, together with all
+kinds derived from a filtered kind (`EXPLICIT_TOKENS`, `EXPLICIT_SUBSTRINGS`). Both lists are plain
+Python data at the top of the script. Names of kinds are checked more strictly than properties
+(`EXPLICIT_NAME_SUBSTRINGS`, slogan shirts). Result: 305 kinds in 19 groups, plus
+`index.json`.
+
+`ItemCatalog` (`scripts/item_catalog.gd`) loads the JSON and resolves properties along the inheritance
+chain, nearest definition wins: `number()`, `flag()`, `has_adjective()`, `enum_values()`, `field_names()`,
+`ancestors()`, `is_a()`, `find_by_word()`, `concrete_kinds()` and `make_item(world, kind, location)`, which
+creates an `ItemData` with `kind` set (saved and restored with the game). In the game:
+`debug kinds [word]` lists kinds, `debug item <kind>` puts one into your inventory.
+Not done yet: wearing/layering rules for clothing and any behaviour of these items; the catalog only
+provides their data.
+
+## Clothing and equipment (wardrobe)
+`Wardrobe` (`scripts/wardrobe.gd`) gives the catalog items behaviour: `wear X` (`put on X`), `remove X`
+(`take off X`), `worn` (German: `trage`, `ziehe ... aus`, `kleidung`).
+- Zones. Layered: torso, waist, legs (up to 4 items each, stacked: layer 1 = innermost, later items go on
+  top, as in the original top/mid/bottom layering). Single slot: head, neck, feet, back (one item), hands
+  (two), accessory (four). A kind's zones come from words in its name (`NAME_RULES`), otherwise from its
+  group (`GROUP_DEFAULT`); all 199 clothing kinds of the data get a zone.
+- Original data used: `layer-blocking` (an outer item blocks taking off what is below it),
+  `clothing-transparency` (dense hides lower layers in the `worn` list, sheer/see-through do not,
+  sheer-when-wet counts as sheer on a wet floor), `clothing-exclusivity` (only `totally-exclusive` has an
+  effect: it needs and blocks all of torso/waist/legs; top-/bottom-exclusive are ignored because the
+  data uses them inconsistently), `clothing-material`.
+- Gameplay (own tuning): defense from worn body items by material (metal 2; leather, pvc, denim, wool,
+  latex 1; max 5) reduces damage you take; the best worn melee item (`slap ready`) adds attack bonus
+  1, +2 if metal. Worn items cannot be dropped or stolen by thieves. Worn state and order are saved.
+- Resolved by `ItemCatalog.enum_value_of()`: the nearest kind whose adjectives contain a value of the
+  enumerated property wins ("usually cotton" on clothing is overridden by "metal" on a chainmail top).
+- Try it: `debug item shirt`, `debug item jacket`, `wear shirt`, `wear jacket`, `worn`, `remove shirt`.
 
 ## Whole world, stairs, barriers
 - `UniverseBuilder` builds Dungeon, Woods, Hotel, Mansion, School and the Predicament world and
@@ -155,8 +204,26 @@ invariants. From the project folder:
     godot --headless --path . -s res://tests/run_tests.gd   # exit code 0 = everything passed
 
 `tests/run.sh` and `tests/run.bat` do both steps (set `GODOT` to the executable if it is not in PATH).
-Failed checks are printed as `FAIL [section] message`. This runner has not been executed by its author,
-so a first run may reveal mistakes in the tests themselves as well as in the game code.
+Failed checks are printed as `FAIL [section] message`. Reference result (run by the project owner in real Godot):
+71165 checks passed, 0 failed. Not covered by the runner: the UI scene (`main.gd`), input handling and
+rendering, i.e. the buttons, region selector and the log/map display.
+
+### Balance bot (headless)
+`tests/balance_bot.gd` plays many complete games with a simple bot and reports how long the player
+survives and what hurts most:
+
+    godot --headless --path . -s res://tests/balance_bot.gd -- games=200 turns=600 seed=1
+    godot --headless --path . -s res://tests/balance_bot.gd -- games=200 kit="chainmail top,boots,sword"
+    godot --headless --path . -s res://tests/balance_bot.gd -- games=200 maxhp=20 caution=50
+
+Options: `games`, `turns` (cap per game), `seed` (first seed), `maxhp`, `kit` (item kinds the player starts with;
+the bot wears what it can), `caution` (flee/heal threshold in % of max health). The bot heals and cures
+poison, fights monsters in its room and flees when low, picks up and opens everything, wears what it can,
+explores unvisited rooms (stairs included) and uses portals once its region is explored. It does not know
+about traps. The report lists deaths and survival time (median, mean, p10, p90), damage by monster and by
+trap, monster hit rates, trap trigger counts, deaths by cause and region, and a few rules-of-thumb
+observations; raw results go to `user://balance_report.json`. Compare runs with different `kit` or
+`maxhp` values to see how much armor, weapons and health matter.
 
 ### Python mirrors (no Godot needed)
 `tools/generator_prototype.py` is the Python prototype of the generator (300/300 seeds succeed).
@@ -173,5 +240,5 @@ so a first run may reveal mistakes in the tests themselves as well as in the gam
 - `tools/sim_monsters.py`: the monster turn loop on the real Dungeon map (wanderers never leave
   the region; chasers need on average 1.25 times the path length, expected 1.33).
 
-The GDScript itself has not been executed outside of your Godot runs; the Python mirrors check
-the logic, so small syntax errors in newly written scripts are possible.
+The game logic passes the headless Godot test runner (including the item catalog tests since the last update; re-run it to confirm) (see above). The Python mirrors remain as an
+independent cross-check of the generator, traps and monsters.

@@ -1,0 +1,114 @@
+{
+ "group": "Belts Suspenders",
+ "files": [
+  "All Belts"
+ ],
+ "kinds": [
+  {
+   "id": "belt",
+   "name": "belt",
+   "parent": "clothing",
+   "file": "All Belts",
+   "adjectives": [
+    "manly"
+   ],
+   "numbers": {
+    "skirt-length": 0,
+    "default-soak-limit": 2
+   },
+   "flags": {
+    "nudism-enabling": true
+   }
+  },
+  {
+   "id": "black_suspenders",
+   "name": "black suspenders",
+   "parent": "suspenders",
+   "file": "All Belts",
+   "adjectives_usually": [
+    "nylon",
+    "sheer"
+   ],
+   "numbers": {
+    "initial outrage": 3
+   },
+   "flags": {
+    "black themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "sheer"
+   ],
+   "print_name": "pair of black sheer suspenders",
+   "shortcut": "bsu",
+   "image": "Items/Clothes/Lower/Waist/Suspenders/suspenders5.png"
+  },
+  {
+   "id": "red_suspenders",
+   "name": "red suspenders",
+   "parent": "suspenders",
+   "file": "All Belts",
+   "adjectives_usually": [
+    "nylon",
+    "sheer"
+   ],
+   "numbers": {
+    "initial outrage": 3
+   },
+   "flags": {
+    "red themed": true
+   },
+   "print_name": "pair of red suspenders",
+   "shortcut": "rss",
+   "image": "Items/Clothes/Lower/Waist/Suspenders/suspenders4.png"
+  },
+  {
+   "id": "suspenders",
+   "name": "suspenders",
+   "parent": "belt",
+   "file": "All Belts",
+   "numbers": {
+    "initial outrage": 2,
+    "crafting key": 52
+   },
+   "flags": {
+    "bow themed": true,
+    "ingredient": true
+   },
+   "aliases": [
+    "pair",
+    "pair of",
+    "garter",
+    "garters",
+    "garterbelt",
+    "suspenders"
+   ],
+   "print_name": "pair of suspenders",
+   "shortcut": "sus",
+   "short_name": "pair of suspenders"
+  },
+  {
+   "id": "white_suspenders",
+   "name": "white suspenders",
+   "parent": "suspenders",
+   "file": "All Belts",
+   "adjectives_usually": [
+    "nylon",
+    "sheer"
+   ],
+   "numbers": {
+    "initial outrage": 1
+   },
+   "flags": {
+    "white themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "sheer"
+   ],
+   "print_name": "pair of white sheer suspenders",
+   "shortcut": "wss",
+   "image": "Items/Clothes/Lower/Waist/Suspenders/suspenders3.png"
+  }
+ ]
+}

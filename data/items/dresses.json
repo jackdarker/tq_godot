@@ -1,0 +1,1551 @@
+{
+ "group": "Dresses",
+ "files": [
+  "ABDL Dresses",
+  "Basque",
+  "Blouse",
+  "Bodysuit",
+  "Bridal Outfits",
+  "Bunny Outfit",
+  "Business Dresses",
+  "Butterfly Wings",
+  "Chainmail Top",
+  "Cheerleader Outfit",
+  "Christmas Dress",
+  "Clubbing Dress",
+  "Crop Top",
+  "Cultist Robe",
+  "Demonic Dresses",
+  "Dining Dresses",
+  "Dresses Framework",
+  "Evening Dress",
+  "Fishnet Dress",
+  "Fishnet Top",
+  "Gingham Dress",
+  "Halloween Dresses",
+  "Latex Dungarees",
+  "Magical Dress",
+  "Maid Outfit",
+  "Monokinis",
+  "Nighties",
+  "Onesie",
+  "Open Front Dress",
+  "Plastic Themed Dresses",
+  "Priestess Outfit",
+  "Ribbon Dress",
+  "Rope Harness",
+  "Royal Dress",
+  "Rubber Dress",
+  "Shirt",
+  "Stealth Dresses",
+  "Striped Top",
+  "Swimsuit Framework",
+  "T-Shirts",
+  "Tube Top",
+  "Vest Top",
+  "Warrior's Chestpiece"
+ ],
+ "kinds": [
+  {
+   "id": "basque",
+   "name": "basque",
+   "parent": "overdress",
+   "file": "Basque",
+   "adjectives_usually": [
+	"bottom-exclusive",
+	"nylon",
+	"fully covering",
+    "top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 2
+   },
+   "short_name": "modest basque"
+  },
+  {
+   "id": "bodice",
+   "name": "bodice",
+   "parent": "overdress",
+   "file": "Blouse",
+   "adjectives_usually": [
+	"satin",
+	"high cut",
+    "rare"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"adult-influence": 1,
+	"initial outrage": 0
+   },
+   "aliases": [
+    "blouse"
+   ],
+   "shortcut": "blo",
+   "short_name": "blouse"
+  },
+  {
+   "id": "bodysuit",
+   "name": "bodysuit",
+   "parent": "underdress",
+   "file": "Bodysuit",
+   "adjectives": [
+    "fully covering"
+   ],
+   "adjectives_usually": [
+    "not-top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 3
+   },
+   "short_name": "bodysuit"
+  },
+  {
+   "id": "busy_patterned_romper",
+   "name": "busy patterned romper",
+   "parent": "romper",
+   "file": "Bodysuit",
+   "numbers": {
+	"initial outrage": 3
+   },
+   "flags": {
+	"black themed": true,
+	"white themed": true
+   },
+   "count": 1,
+   "shortcut": "bpr",
+   "print_name": "busy patterned romper",
+   "image": "Items/Clothes/Upper/Rompers/romper1.png",
+   "short_name": "romper"
+  },
+  {
+   "id": "catsuit",
+   "name": "catsuit",
+   "parent": "jumpsuit",
+   "file": "Bodysuit",
+   "adjectives_usually": [
+	"latex",
+	"transformation-rare",
+	"manly",
+    "unzippable"
+   ],
+   "numbers": {
+	"initial outrage": 7
+   },
+   "flags": {
+	"displacable": false
+   },
+   "aliases": [
+	"cat",
+	"suit",
+    "catsuit"
+   ],
+   "print_name": "latex catsuit",
+   "shortcut": "cst",
+   "short_name": "catsuit"
+  },
+  {
+   "id": "jumpsuit",
+   "name": "jumpsuit",
+   "parent": "bodysuit",
+   "file": "Bodysuit",
+   "adjectives_usually": [
+	"leg covering",
+	"only arm covering",
+	"zippable",
+    "top-exclusive"
+   ],
+   "flags": {
+	"end of transformation chain": true,
+	"difficult to don": true
+   }
+  },
+  {
+   "id": "leotard",
+   "name": "leotard",
+   "parent": "bodysuit",
+   "file": "Bodysuit",
+   "adjectives_usually": [
+	"sheer-when-wet",
+    "top-displacable"
+   ],
+   "fields": {
+	"charge": "number"
+   },
+   "numbers": {
+	"initial cringe": 5,
+	"initial outrage": 3
+   },
+   "flags": {
+	"ballet related": true
+   }
+  },
+  {
+   "id": "pink_leotard",
+   "name": "pink leotard",
+   "parent": "leotard",
+   "file": "Bodysuit",
+   "adjectives": [
+    "top-exclusive"
+   ],
+   "flags": {
+	"pink themed": true
+   },
+   "count": 1,
+   "print_name": "pink leotard",
+   "shortcut": "ple",
+   "image": "Items/Clothes/Upper/Leotards/leotard1.png",
+   "short_name": "pink leotard"
+  },
+  {
+   "id": "romper",
+   "name": "romper",
+   "parent": "bodysuit",
+   "file": "Bodysuit",
+   "adjectives_usually": [
+    "leg covering"
+   ],
+   "flags": {
+	"displacable": false
+   }
+  },
+  {
+   "id": "bridal_dress",
+   "name": "bridal dress",
+   "parent": "overdress",
+   "file": "Bridal Outfits",
+   "adjectives": [
+	"unique",
+	"silk",
+    "arm exposing"
+   ],
+   "flags": {
+	"white themed": true
+   },
+   "short_name": "bridal dress"
+  },
+  {
+   "id": "bunny_outfit",
+   "name": "bunny outfit",
+   "parent": "overdress",
+   "file": "Bunny Outfit",
+   "adjectives_usually": [
+	"unique",
+	"totally-exclusive",
+	"latex",
+	"low cut",
+    "top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 4
+   },
+   "flags": {
+	"uncovered themed": true,
+	"bunny themed": true
+   },
+   "short_name": "bunny outfit"
+  },
+  {
+   "id": "business_dress",
+   "name": "business dress",
+   "parent": "overdress",
+   "file": "Business Dresses",
+   "numbers": {
+	"adult-influence": 2
+   }
+  },
+  {
+   "id": "chainmail_top",
+   "name": "chainmail top",
+   "parent": "overdress",
+   "file": "Chainmail Top",
+   "adjectives_usually": [
+	"belly exposing",
+	"metal",
+	"rare",
+	"sheer",
+    "manly"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 2
+   },
+   "flags": {
+	"grey themed": true
+   },
+   "count": 1,
+   "image": "Items/Clothes/Upper/Exposing/chainmailtop1.png",
+   "print_name": "chainmail top",
+   "shortcut": "cmtp",
+   "short_name": "small sturdy chainmail top"
+  },
+  {
+   "id": "cheerleader_outfit",
+   "name": "cheerleader outfit",
+   "parent": "overdress",
+   "file": "Cheerleader Outfit",
+   "adjectives": [
+    "unique"
+   ],
+   "numbers": {
+	"skirt-length": 4,
+	"initial cringe": 3
+   },
+   "aliases": [
+	"cheer",
+    "leader"
+   ],
+   "short_name": "cheerleader outfit"
+  },
+  {
+   "id": "rubber_cheerleader_outfit",
+   "name": "rubber cheerleader outfit",
+   "parent": "cheerleader outfit",
+   "file": "Cheerleader Outfit",
+   "adjectives": [
+    "low cut"
+   ],
+   "numbers": {
+	"initial outrage": 6
+   }
+  },
+  {
+   "id": "christmas_dress",
+   "name": "christmas dress",
+   "parent": "overdress",
+   "file": "Christmas Dress",
+   "adjectives_usually": [
+	"unique",
+	"high cut",
+    "top-exclusive"
+   ],
+   "numbers": {
+	"skirt-length": 1,
+	"initial cringe": 5
+   },
+   "flags": {
+	"christmas themed": true,
+	"end of transformation chain": true
+   }
+  },
+  {
+   "id": "christmas_tree_dress",
+   "name": "christmas tree dress",
+   "parent": "christmas dress",
+   "file": "Christmas Dress",
+   "numbers": {
+	"initial cringe": 8
+   },
+   "flags": {
+	"food themed": true,
+	"bow themed": true,
+	"green themed": true
+   },
+   "count": 1,
+   "print_name": "Christmas tree dress",
+   "shortcut": "ctd",
+   "image": "Items/Clothes/Upper/Dresses/Christmas/christmasdress4.png"
+  },
+  {
+   "id": "deer_dress",
+   "name": "deer dress",
+   "parent": "standard christmas dress",
+   "file": "Christmas Dress",
+   "flags": {
+	"red themed": true
+   },
+   "count": 1,
+   "print_name": "deer dress",
+   "shortcut": "drd",
+   "image": "Items/Clothes/Upper/Dresses/Christmas/christmasdress2.png"
+  },
+  {
+   "id": "gingerbread_dress",
+   "name": "gingerbread dress",
+   "parent": "standard christmas dress",
+   "file": "Christmas Dress",
+   "adjectives": [
+    "average cut"
+   ],
+   "numbers": {
+	"skirt-length": 4
+   },
+   "flags": {
+	"food themed": true,
+	"brown themed": true
+   },
+   "count": 1,
+   "print_name": "gingerbread dress",
+   "shortcut": "gbd",
+   "image": "Items/Clothes/Upper/Dresses/Christmas/christmasdress11.png",
+   "short_name": "gingerbread dress"
+  },
+  {
+   "id": "gingerbread_house_dress",
+   "name": "gingerbread house dress",
+   "parent": "christmas dress",
+   "file": "Christmas Dress",
+   "numbers": {
+	"skirt-length": 4,
+	"initial cringe": 9
+   },
+   "flags": {
+	"pink themed": true,
+	"food themed": true,
+	"end of transformation chain": false
+   },
+   "count": 1,
+   "print_name": "gingerbread house dress",
+   "shortcut": "gbhd",
+   "image": "Items/Clothes/Upper/Dresses/Christmas/christmasdress6.png",
+   "short_name": "gingerbread dress"
+  },
+  {
+   "id": "santa_dress",
+   "name": "santa dress",
+   "parent": "standard christmas dress",
+   "file": "Christmas Dress",
+   "adjectives": [
+    "only arm covering"
+   ],
+   "numbers": {
+	"initial cringe": 5
+   },
+   "flags": {
+	"green themed": true
+   },
+   "count": 1,
+   "print_name": "Santa dress",
+   "shortcut": "sntd",
+   "image": "Items/Clothes/Upper/Dresses/Christmas/christmasdress5.png"
+  },
+  {
+   "id": "snowman_dress",
+   "name": "snowman dress",
+   "parent": "standard christmas dress",
+   "file": "Christmas Dress",
+   "adjectives": [
+    "only arm covering"
+   ],
+   "flags": {
+	"bow themed": true,
+	"red themed": true,
+	"white themed": true
+   },
+   "count": 1,
+   "print_name": "snowman dress",
+   "shortcut": "snwd",
+   "image": "Items/Clothes/Upper/Dresses/Christmas/christmasdress1.png"
+  },
+  {
+   "id": "standard_christmas_dress",
+   "name": "standard christmas dress",
+   "parent": "christmas dress",
+   "file": "Christmas Dress",
+   "flags": {
+	"end of transformation chain": false
+   }
+  },
+  {
+   "id": "black_clubbing_dress",
+   "name": "black clubbing dress",
+   "parent": "clubbing dress",
+   "file": "Clubbing Dress",
+   "adjectives_usually": [
+    "leather"
+   ],
+   "numbers": {
+	"initial outrage": 3
+   },
+   "flags": {
+	"fluid immune": true,
+	"black themed": true,
+	"layer-concealing": false,
+	"partially-layer-concealing": true
+   },
+   "count": 1,
+   "image": "Items/Clothes/Upper/Dresses/Clubbing/clubbingdress3.png",
+   "shortcut": "bcd",
+   "print_name": "black clubbing dress"
+  },
+  {
+   "id": "clubbing_dress",
+   "name": "clubbing dress",
+   "parent": "overdress",
+   "file": "Clubbing Dress",
+   "adjectives_usually": [
+    "very low cut"
+   ],
+   "numbers": {
+	"skirt-length": 4,
+	"initial outrage": 2,
+	"adult-influence": 1
+   },
+   "flags": {
+	"party themed": true
+   },
+   "shortcut": "cd",
+   "short_name": "clubbing dress"
+  },
+  {
+   "id": "pink_clubbing_dress",
+   "name": "pink clubbing dress",
+   "parent": "clubbing dress",
+   "file": "Clubbing Dress",
+   "adjectives_usually": [
+    "average cut"
+   ],
+   "flags": {
+	"pink themed": true
+   },
+   "count": 1,
+   "image": "Items/Clothes/Upper/Dresses/Clubbing/clubbingdress1.png",
+   "shortcut": "pcd",
+   "print_name": "pink clubbing dress"
+  },
+  {
+   "id": "supertiny_navy_clubbing_dress",
+   "name": "supertiny navy clubbing dress",
+   "parent": "clubbing dress",
+   "file": "Clubbing Dress",
+   "adjectives": [
+    "transformation-rare"
+   ],
+   "numbers": {
+	"initial outrage": 5
+   },
+   "flags": {
+	"gem themed": true,
+	"blue themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "tiny"
+   ],
+   "image": "Items/Clothes/Upper/Dresses/Clubbing/clubbingdress6.png",
+   "shortcut": "tcd",
+   "print_name": "tiny navy clubbing dress",
+   "short_name": "whorish clubbing dress"
+  },
+  {
+   "id": "crop_top",
+   "name": "crop top",
+   "parent": "overdress",
+   "file": "Crop Top",
+   "adjectives_usually": [
+	"belly exposing",
+	"sheer-when-wet",
+    "optional-top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 1
+   },
+   "aliases": [
+	"crop",
+    "top"
+   ],
+   "print_name": "striped lewd crop top",
+   "short_name": "crop top"
+  },
+  {
+   "id": "black_dining_dress",
+   "name": "black dining dress",
+   "parent": "dining dress",
+   "file": "Dining Dresses",
+   "adjectives_usually": [
+    "fully covering"
+   ],
+   "numbers": {
+	"initial outrage": 2
+   },
+   "count": 1,
+   "shortcut": "bdd",
+   "print_name": "black dining dress",
+   "image": "Items/Clothes/Upper/Dresses/Evening/diningdress2.png",
+   "short_name": "black high-slit evening dress"
+  },
+  {
+   "id": "dining_dress",
+   "name": "dining dress",
+   "parent": "overdress",
+   "file": "Dining Dresses",
+   "numbers": {
+	"usualassmodesty": 6
+   },
+   "flags": {
+	"slitted": true,
+	"party themed": true,
+	"usually thigh covering": false,
+	"potentially-bottom-layer-concealing": false
+   }
+  },
+  {
+   "id": "red_dining_dress",
+   "name": "red dining dress",
+   "parent": "dining dress",
+   "file": "Dining Dresses",
+   "adjectives": [
+    "high cut"
+   ],
+   "numbers": {
+	"initial outrage": 3
+   },
+   "count": 1,
+   "shortcut": "rdd",
+   "print_name": "red dining dress",
+   "image": "Items/Clothes/Upper/Dresses/Evening/diningdress1.png",
+   "short_name": "red high-slit evening dress"
+  },
+  {
+   "id": "dress",
+   "name": "dress",
+   "parent": "clothing",
+   "file": "Dresses Framework",
+   "short_name": "dress"
+  },
+  {
+   "id": "overdress",
+   "name": "overdress",
+   "parent": "dress",
+   "file": "Dresses Framework",
+   "adjectives_usually": [
+	"average cut",
+	"belly covering",
+    "top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 6
+   }
+  },
+  {
+   "id": "underdress",
+   "name": "underdress",
+   "parent": "dress",
+   "file": "Dresses Framework",
+   "adjectives_usually": [
+	"average cut",
+	"belly covering",
+    "top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 6,
+	"armour": 4
+   }
+  },
+  {
+   "id": "black_lace_evening_dress",
+   "name": "black lace evening dress",
+   "parent": "evening dress",
+   "file": "Evening Dress",
+   "adjectives_usually": [
+	"fully exposing",
+	"mesh",
+	"sheer",
+    "only arm covering"
+   ],
+   "flags": {
+	"black themed": true
+   },
+   "count": 1,
+   "shortcut": "bev",
+   "print_name": "black lace evening dress",
+   "short_name": "black lace evening dress"
+  },
+  {
+   "id": "evening_dress",
+   "name": "evening dress",
+   "parent": "overdress",
+   "file": "Evening Dress",
+   "adjectives_usually": [
+	"satin",
+    "transformation-rare"
+   ],
+   "numbers": {
+	"skirt-length": 9,
+	"initial outrage": 8
+   },
+   "flags": {
+	"end of transformation chain": true,
+	"party themed": true
+   },
+   "print_name": "evening dress",
+   "shortcut": "ed"
+  },
+  {
+   "id": "lace_evening_dress",
+   "name": "lace evening dress",
+   "parent": "evening dress",
+   "file": "Evening Dress",
+   "adjectives_usually": [
+	"sheer",
+	"fully covering",
+	"only arm covering",
+    "not-top-displacable"
+   ],
+   "flags": {
+	"black themed": true,
+	"white themed": true
+   },
+   "count": 1,
+   "shortcut": "ppev",
+   "print_name": "lace evening dress",
+   "short_name": "black lace evening dress"
+  },
+  {
+   "id": "pink_evening_dress",
+   "name": "pink evening dress",
+   "parent": "evening dress",
+   "file": "Evening Dress",
+   "adjectives": [
+    "optional-top-displacable"
+   ],
+   "adjectives_usually": [
+    "low cut"
+   ],
+   "numbers": {
+	"initial outrage": 6
+   },
+   "flags": {
+	"pink themed": true,
+	"potentially-bottom-layer-concealing": false,
+	"potentially-partially-mid-layer-concealing": false
+   },
+   "count": 1,
+   "shortcut": "pev",
+   "print_name": "pink evening dress",
+   "short_name": "pink evening dress"
+  },
+  {
+   "id": "red_evening_dress",
+   "name": "red evening dress",
+   "parent": "evening dress",
+   "file": "Evening Dress",
+   "adjectives_usually": [
+	"fully exposing",
+    "belly exposing"
+   ],
+   "numbers": {
+	"initial outrage": 10
+   },
+   "flags": {
+	"red themed": true
+   },
+   "count": 1,
+   "shortcut": "rev",
+   "print_name": "red evening dress",
+   "short_name": "red evening dress"
+  },
+  {
+   "id": "fishnet_dress",
+   "name": "fishnet dress",
+   "parent": "overdress",
+   "file": "Fishnet Dress",
+   "adjectives": [
+	"mesh",
+    "see-through"
+   ],
+   "adjectives_usually": [
+	"transformation-rare",
+    "high cut"
+   ],
+   "aliases": [
+	"fishnet",
+    "dress"
+   ],
+   "short_name": "fishnet dress"
+  },
+  {
+   "id": "black_fishnet_top",
+   "name": "black fishnet top",
+   "parent": "fishnet top",
+   "file": "Fishnet Top",
+   "flags": {
+	"black themed": true
+   },
+   "count": 1,
+   "image": "Items/Clothes/Upper/Exposing/Fishnet/fishnettop1.png",
+   "print_name": "black fishnet top",
+   "shortcut": "bft"
+  },
+  {
+   "id": "fishnet_top",
+   "name": "fishnet top",
+   "parent": "overdress",
+   "file": "Fishnet Top",
+   "adjectives": [
+    "optional-top-displacable"
+   ],
+   "adjectives_usually": [
+	"belly exposing",
+	"mesh",
+	"see-through",
+    "transformation-rare"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 8
+   },
+   "flags": {
+	"end of transformation chain": true
+   },
+   "aliases": [
+	"fish",
+    "net"
+   ],
+   "short_name": "lewd fishnet top"
+  },
+  {
+   "id": "pink_fishnet_top",
+   "name": "pink fishnet top",
+   "parent": "fishnet top",
+   "file": "Fishnet Top",
+   "adjectives": [
+    "only arm covering"
+   ],
+   "flags": {
+	"pink themed": true
+   },
+   "count": 1,
+   "image": "Items/Clothes/Upper/Exposing/Fishnet/fishnettop2.png",
+   "print_name": "pink fishnet top",
+   "shortcut": "pft"
+  },
+  {
+   "id": "dangerously_short_gingham_dress",
+   "name": "dangerously short gingham dress",
+   "parent": "gingham dress",
+   "file": "Gingham Dress",
+   "adjectives_usually": [
+    "fully covering"
+   ],
+   "numbers": {
+	"skirt-length": 1,
+	"initial cringe": 6
+   },
+   "flags": {
+	"pink themed": true
+   },
+   "count": 1,
+   "print_name": "dangerously short gingham dress",
+   "shortcut": "sgd",
+   "image": "Items/Clothes/Upper/Special/Schoolgirl/ginghamdress1.png",
+   "short_name": "dangerously short gingham dress"
+  },
+  {
+   "id": "gingham_dress",
+   "name": "gingham dress",
+   "parent": "overdress",
+   "file": "Gingham Dress",
+   "adjectives_usually": [
+	"transformation-rare",
+	"not-top-displacable",
+    "intelligence-influencing"
+   ]
+  },
+  {
+   "id": "rubber_dungarees",
+   "name": "rubber dungarees",
+   "parent": "overdress",
+   "file": "Latex Dungarees",
+   "adjectives": [
+	"arm exposing",
+	"manly",
+	"latex",
+    "transformation-rare"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial cringe": 12
+   }
+  },
+  {
+   "id": "magical_dress",
+   "name": "magical dress",
+   "parent": "overdress",
+   "file": "Magical Dress",
+   "adjectives": [
+	"unique",
+	"silk",
+	"only arm covering",
+    "not-top-displacable"
+   ],
+   "numbers": {
+	"initial outrage": 4
+   },
+   "flags": {
+	"magic themed": true
+   },
+   "shortcut": "mgd"
+  },
+  {
+   "id": "maid_outfit",
+   "name": "maid outfit",
+   "parent": "overdress",
+   "file": "Maid Outfit",
+   "adjectives": [
+    "unique"
+   ],
+   "flags": {
+	"transformation-theme-blockable": false
+   },
+   "aliases": [
+	"maid",
+	"maids",
+	"maid's",
+	"apron",
+    "outfit"
+   ],
+   "shortcut": "mo",
+   "short_name": "maid's outfit"
+  },
+  {
+   "id": "flimsy_pink_nightie",
+   "name": "flimsy pink nightie",
+   "parent": "nightie",
+   "file": "Nighties",
+   "adjectives_usually": [
+    "optional-top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 1
+   },
+   "count": 1,
+   "print_name": "flimsy pink nightie",
+   "shortcut": "fpn",
+   "image": "Items/Clothes/Upper/Exposing/Nighties/nightie4.png",
+   "short_name": "flimsy pink nightie"
+  },
+  {
+   "id": "nightgown",
+   "name": "nightgown",
+   "parent": "nightie",
+   "file": "Nighties",
+   "adjectives_usually": [
+	"rare",
+	"nylon",
+    "not-top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 6,
+	"initial outrage": 7,
+	"fatigue-influence": 0
+   },
+   "flags": {
+	"slitted": true
+   },
+   "count": 1,
+   "print_name": "nightgown",
+   "shortcut": "nig",
+   "image": "Items/Clothes/Upper/Exposing/Nighties/nightie2.png"
+  },
+  {
+   "id": "nightie",
+   "name": "nightie",
+   "parent": "overdress",
+   "file": "Nighties",
+   "adjectives_usually": [
+	"sheer",
+	"silk",
+	"transformation-rare",
+	"top-displacable",
+    "delicateness-influencing"
+   ],
+   "fields": {
+	"charge": "number"
+   },
+   "numbers": {
+	"skirt-length": 4,
+	"initial outrage": 7,
+	"initial cringe": 4
+   },
+   "flags": {
+	"pink themed": true
+   },
+   "aliases": [
+    "nightie"
+   ],
+   "short_name": "nightie"
+  },
+  {
+   "id": "organza_nightie",
+   "name": "organza nightie",
+   "parent": "nightie",
+   "file": "Nighties",
+   "flags": {
+	"white themed": true
+   },
+   "count": 1,
+   "print_name": "organza nightie",
+   "shortcut": "oni",
+   "image": "Items/Clothes/Upper/Exposing/Nighties/nightie1.png",
+   "short_name": "sheer nightie"
+  },
+  {
+   "id": "pink_nightie",
+   "name": "pink nightie",
+   "parent": "nightie",
+   "file": "Nighties",
+   "adjectives_usually": [
+	"dense",
+    "belly exposing"
+   ],
+   "numbers": {
+	"skirt-length": 1,
+	"initial outrage": 5
+   },
+   "count": 1,
+   "shortcut": "pni",
+   "print_name": "pink nightie",
+   "image": "Items/Clothes/Upper/Exposing/Nighties/nightie3.png",
+   "short_name": "pink nightie"
+  },
+  {
+   "id": "onesie",
+   "name": "onesie",
+   "parent": "overdress",
+   "file": "Onesie",
+   "adjectives": [
+    "fully covering"
+   ],
+   "adjectives_usually": [
+	"transformation-rare",
+	"only arm covering",
+	"leg covering",
+    "not-top-displacable"
+   ],
+   "fields": {
+	"charge": "number"
+   },
+   "numbers": {
+	"skirt-length": 0,
+	"initial cringe": 5
+   },
+   "flags": {
+	"displacable": false
+   },
+   "short_name": "onesie"
+  },
+  {
+   "id": "open_front_dress",
+   "name": "open-front-dress",
+   "parent": "overdress",
+   "file": "Open Front Dress",
+   "adjectives": [
+	"arm exposing",
+    "transformation-rare"
+   ],
+   "numbers": {
+	"skirt-length": 5,
+	"initial outrage": 3,
+	"initial cringe": 3,
+	"front-skirt-length": 1
+   }
+  },
+  {
+   "id": "growing_silicone_dress",
+   "name": "growing silicone dress",
+   "parent": "silicone dress",
+   "file": "Plastic Themed Dresses",
+   "numbers": {
+	"transformability": 12
+   },
+   "flags": {
+	"disintegration-protected": true,
+	"transformation-theme-blockable": false
+   }
+  },
+  {
+   "id": "silicone_dress",
+   "name": "silicone dress",
+   "parent": "overdress",
+   "file": "Plastic Themed Dresses",
+   "adjectives": [
+	"unique",
+    "latex"
+   ],
+   "fields": {
+	"charge": "number"
+   },
+   "numbers": {
+	"skirt-length": 4,
+	"initial outrage": 5
+   },
+   "flags": {
+	"pink themed": true
+   },
+   "short_name": "rubber minidress"
+  },
+  {
+   "id": "priestess_outfit",
+   "name": "priestess outfit",
+   "parent": "overdress",
+   "file": "Priestess Outfit",
+   "adjectives": [
+	"unique",
+	"purity",
+	"low cut",
+    "sheer-when-wet"
+   ],
+   "flags": {
+	"magic themed": true,
+	"white themed": true
+   },
+   "aliases": [
+	"gown",
+    "white"
+   ],
+   "short_name": "white gown"
+  },
+  {
+   "id": "ribbon_dress",
+   "name": "ribbon dress",
+   "parent": "overdress",
+   "file": "Ribbon Dress",
+   "adjectives": [
+	"fully exposing",
+    "silk"
+   ],
+   "adjectives_usually": [
+    "totally-exclusive"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 13,
+	"initial armour": 2
+   },
+   "flags": {
+	"end of transformation chain": true,
+	"bow themed": true,
+	"red themed": true,
+	"christmas themed": true
+   },
+   "shortcut": "rbd",
+   "print_name": "ribbon dress",
+   "image": "Items/Clothes/Upper/Exposing/ribbondress1.png",
+   "short_name": "red ribbons"
+  },
+  {
+   "id": "royal_dress",
+   "name": "royal dress",
+   "parent": "overdress",
+   "file": "Royal Dress",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+	"silk",
+    "only arm covering"
+   ],
+   "flags": {
+	"royalty themed": true,
+	"pink themed": true
+   },
+   "print_name": "royal dress",
+   "shortcut": "rd"
+  },
+  {
+   "id": "rubber_dress",
+   "name": "rubber dress",
+   "parent": "overdress",
+   "file": "Rubber Dress",
+   "adjectives_usually": [
+    "latex"
+   ]
+  },
+  {
+   "id": "white_rubber_giant_bow_dress",
+   "name": "white rubber giant bow dress",
+   "parent": "rubber dress",
+   "file": "Rubber Dress",
+   "numbers": {
+	"initial outrage": 3
+   },
+   "flags": {
+	"white themed": true,
+	"bow themed": true
+   },
+   "count": 1,
+   "shortcut": "wgb",
+   "print_name": "white latex giant bow dress",
+   "image": "Items/Clothes/Upper/Latex/rubberdress2.png",
+   "short_name": "white latex dress"
+  },
+  {
+   "id": "blue_rubber_shirt",
+   "name": "blue rubber shirt",
+   "parent": "rubber shirt",
+   "file": "Shirt",
+   "flags": {
+	"blue themed": true
+   },
+   "count": 1,
+   "print_name": "blue latex shirt",
+   "shortcut": "bsh",
+   "image": "Items/Clothes/Upper/Latex/latexshirt2.png",
+   "short_name": "blue rubber top"
+  },
+  {
+   "id": "pink_rubber_shirt",
+   "name": "pink rubber shirt",
+   "parent": "rubber shirt",
+   "file": "Shirt",
+   "flags": {
+	"pink themed": true
+   },
+   "count": 1,
+   "print_name": "pink latex shirt",
+   "shortcut": "prs",
+   "image": "Items/Clothes/Upper/Latex/latexshirt1a.png",
+   "short_name": "pink rubber top"
+  },
+  {
+   "id": "polo_shirt",
+   "name": "polo shirt",
+   "parent": "shirt",
+   "file": "Shirt",
+   "numbers": {
+	"adult-influence": 1
+   },
+   "flags": {
+	"exercise themed": true,
+	"pink themed": true
+   },
+   "count": 1,
+   "print_name": "polo shirt",
+   "shortcut": "ps",
+   "image": "Items/Clothes/Upper/Shirts/poloshirt1.png",
+   "short_name": "tennis shirt"
+  },
+  {
+   "id": "rubber_shirt",
+   "name": "rubber shirt",
+   "parent": "shirt",
+   "file": "Shirt",
+   "adjectives_usually": [
+    "latex"
+   ],
+   "numbers": {
+	"initial outrage": 2
+   }
+  },
+  {
+   "id": "shirt",
+   "name": "shirt",
+   "parent": "overdress",
+   "file": "Shirt",
+   "adjectives_usually": [
+	"fully covering",
+	"manly",
+	"only arm covering",
+    "not-top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 0
+   }
+  },
+  {
+   "id": "illusory_kimono",
+   "name": "illusory kimono",
+   "parent": "overdress",
+   "file": "Stealth Dresses",
+   "adjectives": [
+	"unique",
+	"only arm covering",
+	"fully covering",
+    "silk"
+   ],
+   "flags": {
+	"fluid immune": true,
+	"flower themed": true
+   },
+   "short_name": "kimono"
+  },
+  {
+   "id": "striped_top",
+   "name": "striped top",
+   "parent": "overdress",
+   "file": "Striped Top",
+   "adjectives_usually": [
+	"biological",
+    "unique"
+   ],
+   "numbers": {
+	"skirt-length": 0
+   },
+   "flags": {
+	"yellow themed": true,
+	"black themed": true
+   },
+   "count": 1,
+   "print_name": "striped top",
+   "shortcut": "stt",
+   "image": "Items/Clothes/Upper/Special/stripedtop1.png",
+   "short_name": "striped top"
+  },
+  {
+   "id": "minimalist_monokini",
+   "name": "minimalist monokini",
+   "parent": "monokini",
+   "file": "Swimsuit Framework",
+   "adjectives_usually": [
+	"very low cut",
+    "optional-top-displacable"
+   ],
+   "numbers": {
+	"initial outrage": 6
+   }
+  },
+  {
+   "id": "monokini",
+   "name": "monokini",
+   "parent": "swimsuit",
+   "file": "Swimsuit Framework",
+   "numbers": {
+	"initial outrage": 3,
+	"initial armour": 4
+   },
+   "aliases": [
+	"onepiece",
+    "swimsuit"
+   ]
+  },
+  {
+   "id": "normal_monokini",
+   "name": "normal-monokini",
+   "parent": "monokini",
+   "file": "Swimsuit Framework"
+  },
+  {
+   "id": "strap_monokini",
+   "name": "strap monokini",
+   "parent": "monokini",
+   "file": "Swimsuit Framework",
+   "adjectives_usually": [
+	"ridiculously low cut",
+    "optional-top-displacable"
+   ],
+   "numbers": {
+	"initial outrage": 8
+   },
+   "aliases": [
+    "strap"
+   ]
+  },
+  {
+   "id": "string_monokini",
+   "name": "string monokini",
+   "parent": "monokini",
+   "file": "Swimsuit Framework",
+   "adjectives": [
+	"belly exposing",
+    "transformation-rare"
+   ],
+   "adjectives_usually": [
+    "fully exposing"
+   ],
+   "numbers": {
+	"initial armour": 2,
+	"initial outrage": 9
+   },
+   "short_name": "string swimsuit"
+  },
+  {
+   "id": "swimsuit",
+   "name": "swimsuit",
+   "parent": "underdress",
+   "file": "Swimsuit Framework",
+   "adjectives_usually": [
+	"nylon",
+	"bottom-exclusive",
+    "top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0
+   },
+   "flags": {
+	"swimming themed": true,
+	"uncovered themed": true
+   },
+   "shortcut": "ss",
+   "short_name": "swimsuit"
+  },
+  {
+   "id": "t_shirt",
+   "name": "t-shirt",
+   "parent": "overdress",
+   "file": "T-Shirts",
+   "adjectives_usually": [
+	"fully covering",
+	"manly",
+	"not-top-displacable",
+    "sheer-when-wet"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 7
+   },
+   "aliases": [
+	"shirt",
+    "t"
+   ],
+   "short_name": "T-shirt"
+  },
+  {
+   "id": "cyan_tube_top",
+   "name": "cyan tube top",
+   "parent": "tube top",
+   "file": "Tube Top",
+   "flags": {
+	"blue themed": true
+   },
+   "count": 1,
+   "print_name": "cyan tube top",
+   "shortcut": "ctu",
+   "image": "Items/Clothes/Upper/TubeTops/tubetop1.png"
+  },
+  {
+   "id": "jacket",
+   "name": "jacket",
+   "parent": "tube top",
+   "file": "Tube Top",
+   "adjectives_usually": [
+    "dense"
+   ],
+   "flags": {
+	"black themed": true
+   }
+  },
+  {
+   "id": "pink_tube_top",
+   "name": "pink tube top",
+   "parent": "tube top",
+   "file": "Tube Top",
+   "flags": {
+	"pink themed": true
+   },
+   "count": 1,
+   "print_name": "pink tube top",
+   "shortcut": "ptt",
+   "image": "Items/Clothes/Upper/TubeTops/tubetop5.png"
+  },
+  {
+   "id": "red_tube_top",
+   "name": "red tube top",
+   "parent": "tube top",
+   "file": "Tube Top",
+   "adjectives": [
+	"mesh",
+	"transformation-rare",
+    "very low cut"
+   ],
+   "flags": {
+	"red themed": true
+   },
+   "count": 1,
+   "print_name": "red mesh tube top",
+   "shortcut": "rtu",
+   "image": "Items/Clothes/Upper/TubeTops/tubetop4.png",
+   "short_name": "red mesh tube top"
+  },
+  {
+   "id": "rubber_jacket",
+   "name": "rubber jacket",
+   "parent": "jacket",
+   "file": "Tube Top",
+   "adjectives_usually": [
+    "latex"
+   ],
+   "count": 1,
+   "print_name": "latex jacket",
+   "shortcut": "ja",
+   "image": "Items/Clothes/Upper/Latex/latexjacket1.png"
+  },
+  {
+   "id": "silver_tube_top",
+   "name": "silver tube top",
+   "parent": "tube top",
+   "file": "Tube Top",
+   "adjectives_usually": [
+    "dense"
+   ],
+   "numbers": {
+	"initial outrage": 2,
+	"adult-influence": 1
+   },
+   "flags": {
+	"grey themed": true
+   },
+   "count": 1,
+   "print_name": "silver tube top",
+   "shortcut": "stu",
+   "image": "Items/Clothes/Upper/TubeTops/tubetop3.png"
+  },
+  {
+   "id": "tube_top",
+   "name": "tube top",
+   "parent": "overdress",
+   "file": "Tube Top",
+   "adjectives": [
+    "optional-top-displacable"
+   ],
+   "adjectives_usually": [
+	"belly exposing",
+	"bottom-exclusive",
+    "high cut"
+   ],
+   "numbers": {
+	"skirt-length": 0
+   },
+   "short_name": "tube top"
+  },
+  {
+   "id": "vest_top",
+   "name": "vest top",
+   "parent": "overdress",
+   "file": "Vest Top",
+   "adjectives": [
+    "top-displacable"
+   ],
+   "adjectives_usually": [
+	"fully covering",
+	"transformation-rare",
+	"manly",
+    "sheer-when-wet"
+   ],
+   "numbers": {
+	"skirt-length": 0,
+	"initial outrage": 0
+   }
+  },
+  {
+   "id": "holy_warrior_chestpiece",
+   "name": "holy warrior chestpiece",
+   "parent": "warrior chestpiece",
+   "file": "Warrior's Chestpiece"
+  },
+  {
+   "id": "warrior_chestpiece",
+   "name": "warrior chestpiece",
+   "parent": "overdress",
+   "file": "Warrior's Chestpiece",
+   "adjectives_usually": [
+	"metal",
+	"unique",
+	"totally-exclusive",
+	"belly exposing",
+	"purity",
+    "not-top-displacable"
+   ],
+   "numbers": {
+	"skirt-length": 0
+   },
+   "aliases": [
+    "warrior's"
+   ]
+  }
+ ]
+}

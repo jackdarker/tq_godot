@@ -1,0 +1,172 @@
+{
+ "group": "Bags of Holding",
+ "files": [
+  "Backpacks of Holding",
+  "Bags of Holding Framework",
+  "Clutches of Holding",
+  "Handbags of Holding",
+  "Patterned Sacks of Holding",
+  "Pink Sacks of Holding",
+  "Sacks of Holding",
+  "Satchels of Holding"
+ ],
+ "kinds": [
+  {
+   "id": "backpack_of_holding",
+   "name": "backpack of holding",
+   "parent": "bag of holding",
+   "file": "Backpacks of Holding",
+   "numbers": {
+    "initial cringe": 3
+   },
+   "flags": {
+    "pink themed": true
+   }
+  },
+  {
+   "id": "pink_backpack_of_holding",
+   "name": "pink backpack of holding",
+   "parent": "backpack of holding",
+   "file": "Backpacks of Holding",
+   "adjectives_usually": [
+    "leather"
+   ],
+   "count": 1,
+   "print_name": "pink backpack of holding",
+   "image": "Items/Accessories/Bags/bag17.png",
+   "short_name": "girly pink leather backpack"
+  },
+  {
+   "id": "bag_of_holding",
+   "name": "bag of holding",
+   "parent": "clothing",
+   "file": "Bags of Holding Framework",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+    "leather"
+   ],
+   "fields": {
+    "hunger": "number",
+    "hunger-declared": "number"
+   },
+   "numbers": {
+    "default-soak-limit": 0
+   },
+   "flags": {
+    "discovered varied": false,
+    "magic-enhanceable": false,
+    "transformation-theme-blockable": false,
+    "never-in-bag": true,
+    "destructible": false,
+    "stealable": false
+   },
+   "print_name": "bag of holding",
+   "shortcut": "boh"
+  },
+  {
+   "id": "handbag_of_holding",
+   "name": "handbag of holding",
+   "parent": "bag of holding",
+   "file": "Handbags of Holding",
+   "numbers": {
+    "initial outrage": 0,
+    "original price": 9
+   },
+   "flags": {
+    "pink themed": true
+   }
+  },
+  {
+   "id": "patterned_sack_of_holding",
+   "name": "patterned sack of holding",
+   "parent": "bag of holding",
+   "file": "Patterned Sacks of Holding",
+   "adjectives_usually": [
+    "cotton"
+   ],
+   "numbers": {
+    "initial outrage": 3
+   },
+   "aliases": [
+    "bag"
+   ]
+  },
+  {
+   "id": "pink_sack_of_holding",
+   "name": "pink sack of holding",
+   "parent": "bag of holding",
+   "file": "Pink Sacks of Holding",
+   "adjectives_usually": [
+    "cotton"
+   ],
+   "numbers": {
+    "initial outrage": 4
+   },
+   "flags": {
+    "pink themed": true
+   },
+   "aliases": [
+    "bag"
+   ]
+  },
+  {
+   "id": "sack_of_holding",
+   "name": "sack of holding",
+   "parent": "bag of holding",
+   "file": "Sacks of Holding",
+   "adjectives": [
+    "manly"
+   ],
+   "flags": {
+    "brown themed": true
+   },
+   "count": 1,
+   "aliases": [
+    "bag"
+   ],
+   "image": "Items/Accessories/Bags/bag1.png",
+   "short_name": "magic leather pouch"
+  },
+  {
+   "id": "frilly_satchel_of_holding",
+   "name": "frilly satchel of holding",
+   "parent": "satchel of holding",
+   "file": "Satchels of Holding",
+   "adjectives_usually": [
+    "cotton"
+   ],
+   "count": 1,
+   "print_name": "frilly satchel of holding",
+   "image": "Items/Accessories/Bags/bag25.png",
+   "short_name": "frilly pink satchel"
+  },
+  {
+   "id": "pink_satchel_of_holding",
+   "name": "pink satchel of holding",
+   "parent": "satchel of holding",
+   "file": "Satchels of Holding",
+   "adjectives_usually": [
+    "leather"
+   ],
+   "count": 1,
+   "print_name": "pink satchel of holding",
+   "image": "Items/Accessories/Bags/bag16.png",
+   "short_name": "pink leather satchel"
+  },
+  {
+   "id": "satchel_of_holding",
+   "name": "satchel of holding",
+   "parent": "bag of holding",
+   "file": "Satchels of Holding",
+   "numbers": {
+    "initial outrage": 1,
+    "initial cringe": 2
+   },
+   "flags": {
+    "pink themed": true
+   }
+  }
+ ]
+}

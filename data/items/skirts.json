@@ -1,0 +1,243 @@
+{
+ "group": "Skirts",
+ "files": [
+  "All Skirts"
+ ],
+ "kinds": [
+  {
+   "id": "black_rubber_skirt",
+   "name": "black rubber skirt",
+   "parent": "shorter-rubber-skirt",
+   "file": "All Skirts",
+   "count": 1,
+   "image": "Items/Clothes/Lower/Skirts/Latex/latexskirt2.png",
+   "shortcut": "sbs"
+  },
+  {
+   "id": "chainmail_skirt",
+   "name": "chainmail skirt",
+   "parent": "miniskirt",
+   "file": "All Skirts",
+   "adjectives": [
+    "rare",
+    "metal"
+   ],
+   "adjectives_usually": [
+    "see-through"
+   ],
+   "numbers": {
+    "initial outrage": 1
+   },
+   "flags": {
+    "transformation-protected": true,
+    "grey themed": true
+   },
+   "count": 1,
+   "image": "Items/Clothes/Lower/Skirts/chainmailskirt1.png",
+   "print_name": "chainmail skirt",
+   "shortcut": "cs",
+   "short_name": "chainmail skirt"
+  },
+  {
+   "id": "lace_miniskirt",
+   "name": "lace miniskirt",
+   "parent": "miniskirt",
+   "file": "All Skirts",
+   "adjectives": [
+    "transformation-rare"
+   ],
+   "flags": {
+    "black themed": true
+   },
+   "aliases": [
+    "sheer"
+   ],
+   "shortcut": "sms",
+   "image": "Items/Clothes/Lower/Skirts/Mini/miniskirt1.png"
+  },
+  {
+   "id": "longer_rubber_skirt",
+   "name": "longer rubber skirt",
+   "parent": "rubber-skirt",
+   "file": "All Skirts",
+   "numbers": {
+    "initial outrage": 3
+   },
+   "count": 1,
+   "shortcut": "ls",
+   "image": "Items/Clothes/Lower/Skirts/Latex/latexskirt1.png"
+  },
+  {
+   "id": "microskirt",
+   "name": "microskirt",
+   "parent": "skirt",
+   "file": "All Skirts",
+   "adjectives_usually": [
+    "transformation-rare"
+   ],
+   "numbers": {
+    "skirt-length": 1
+   },
+   "flags": {
+    "end of transformation chain": true
+   }
+  },
+  {
+   "id": "miniskirt",
+   "name": "miniskirt",
+   "parent": "skirt",
+   "file": "All Skirts",
+   "numbers": {
+    "skirt-length": 4,
+    "initial outrage": 2
+   },
+   "short_name": "small miniskirt"
+  },
+  {
+   "id": "pink_microskirt",
+   "name": "pink microskirt",
+   "parent": "microskirt",
+   "file": "All Skirts",
+   "flags": {
+    "tartan themed": true,
+    "pink themed": true
+   },
+   "count": 1,
+   "shortcut": "pms",
+   "image": "Items/Clothes/Lower/Skirts/Micro/microskirt3.png"
+  },
+  {
+   "id": "pink_rubber_miniskirt",
+   "name": "pink rubber miniskirt",
+   "parent": "shorter-rubber-skirt",
+   "file": "All Skirts",
+   "flags": {
+    "pink themed": true,
+    "black themed": false
+   },
+   "shortcut": "prm",
+   "image": "Items/Clothes/Lower/Skirts/Latex/latexminiskirt1.png",
+   "short_name": "pink latex miniskirt"
+  },
+  {
+   "id": "punishment_skirt",
+   "name": "punishment skirt",
+   "parent": "skirt",
+   "file": "All Skirts",
+   "adjectives": [
+    "transformation-rare"
+   ],
+   "adjectives_usually": [
+    "latex"
+   ],
+   "numbers": {
+    "skirt-length": 9,
+    "initial armour": 12
+   },
+   "flags": {
+    "displacable": false,
+    "black themed": true
+   },
+   "short_name": "punishment skirt"
+  },
+  {
+   "id": "red_microskirt",
+   "name": "red microskirt",
+   "parent": "microskirt",
+   "file": "All Skirts",
+   "flags": {
+    "red themed": true
+   },
+   "image": "Items/Clothes/Lower/Skirts/Micro/microskirt1.png",
+   "shortcut": "rms"
+  },
+  {
+   "id": "rubber_skirt",
+   "name": "rubber-skirt",
+   "parent": "skirt",
+   "file": "All Skirts",
+   "adjectives_usually": [
+    "latex"
+   ],
+   "flags": {
+    "black themed": true
+   },
+   "short_name": "shiny latex skirt"
+  },
+  {
+   "id": "sequins_belt",
+   "name": "sequins belt",
+   "parent": "skirt",
+   "file": "All Skirts",
+   "adjectives_usually": [
+    "sheer"
+   ],
+   "numbers": {
+    "skirt-length": 4,
+    "initial outrage": 4
+   },
+   "flags": {
+    "gem themed": true
+   },
+   "image": "Items/Clothes/Lower/Waist/Belts/belt1.png",
+   "print_name": "sequins belt",
+   "shortcut": "seq",
+   "short_name": "sequins belt"
+  },
+  {
+   "id": "shorter_rubber_skirt",
+   "name": "shorter-rubber-skirt",
+   "parent": "rubber-skirt",
+   "file": "All Skirts",
+   "adjectives_usually": [
+    "transformation-rare"
+   ],
+   "numbers": {
+    "skirt-length": 3,
+    "initial outrage": 4
+   },
+   "aliases": [
+    "short"
+   ]
+  },
+  {
+   "id": "skirt",
+   "name": "skirt",
+   "parent": "clothing",
+   "file": "All Skirts",
+   "numbers": {
+    "skirt-length": 5,
+    "initial outrage": 2,
+    "crafting key": 54
+   },
+   "flags": {
+    "magic-enhanceable": false,
+    "ingredient": true
+   },
+   "aliases": [
+    "skirt"
+   ],
+   "short_name": "skirt"
+  },
+  {
+   "id": "tartan_microskirt",
+   "name": "tartan microskirt",
+   "parent": "microskirt",
+   "file": "All Skirts",
+   "flags": {
+    "tartan themed": true
+   }
+  },
+  {
+   "id": "white_microskirt",
+   "name": "white microskirt",
+   "parent": "microskirt",
+   "file": "All Skirts",
+   "flags": {
+    "white themed": true
+   },
+   "image": "Items/Clothes/Lower/Skirts/Micro/microskirt5.png",
+   "shortcut": "wms"
+  }
+ ]
+}

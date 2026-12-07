@@ -10,6 +10,9 @@ var portable := true
 var is_container := false
 var is_open := false
 var location := ""
+var worn := false         ## currently worn (see Wardrobe)
+var worn_seq := 0         ## order of putting on; defines the layer (1 = innermost)
+var kind := ""            ## kind from the ItemCatalog ("" = hand-made item)
 var heal := 0             ## health restored by `use`
 var cures := ""           ## status removed by `use` ("poison")
 var listed := true        ## false = does not show up in "Here:" (scenery like revealed traps)

@@ -1,0 +1,326 @@
+{
+ "group": "Shoes",
+ "files": [
+  "All Shoes",
+  "Armadillo Heels",
+  "Ballet Heels",
+  "Ballet Shoes",
+  "Boots",
+  "Court Heels",
+  "Cow Pattern Boots",
+  "Heels Framework",
+  "Mary Janes",
+  "Peep Toe Heels",
+  "Platform Heels",
+  "Sandals",
+  "Shoes Framework",
+  "Special Court Heels",
+  "Trainee Boots",
+  "Wedge Heels"
+ ],
+ "kinds": [
+  {
+   "id": "rollerskates",
+   "name": "rollerskates",
+   "parent": "shoes",
+   "file": "All Shoes",
+   "adjectives": [
+    "transformation-rare"
+   ],
+   "numbers": {
+    "initial cringe": 3,
+    "kick-bonus": 3
+   },
+   "flags": {
+    "fluid immune": true,
+    "exercise themed": true,
+    "hindrance-enabling": true
+   },
+   "aliases": [
+    "rollerskates",
+    "skates"
+   ]
+  },
+  {
+   "id": "sneakers",
+   "name": "sneakers",
+   "parent": "shoes",
+   "file": "All Shoes",
+   "adjectives": [
+    "manly",
+    "rare"
+   ],
+   "numbers": {
+    "initial outrage": 0,
+    "initial cringe": 1
+   },
+   "flags": {
+    "exercise themed": true
+   },
+   "aliases": [
+    "sneakers"
+   ],
+   "image": "Items/Clothes/Lower/Feet/sneakers2.png"
+  },
+  {
+   "id": "ballet_shoes",
+   "name": "ballet shoes",
+   "parent": "shoes",
+   "file": "Ballet Shoes",
+   "adjectives_usually": [
+    "cotton"
+   ],
+   "numbers": {
+    "transform-resistance": 1,
+    "unique cringe": 6,
+    "heel-skill-influence": 20
+   },
+   "flags": {
+    "pink themed": true,
+    "ballet related": true
+   },
+   "count": 1,
+   "print_name": "pair of ballet shoes",
+   "shortcut": "bs",
+   "image": "Items/Clothes/Lower/Feet/Ballet/balletshoes1.png"
+  },
+  {
+   "id": "thigh_high_ballet_boots",
+   "name": "thigh high ballet boots",
+   "parent": "ballet shoes",
+   "file": "Ballet Shoes",
+   "adjectives_usually": [
+    "unique",
+    "latex"
+   ],
+   "numbers": {
+    "unique cringe": 3
+   },
+   "count": 1,
+   "image": "Items/Clothes/Lower/Feet/Ballet/balletshoes3.png"
+  },
+  {
+   "id": "thigh_high_boots",
+   "name": "thigh high boots",
+   "parent": "boots",
+   "file": "Boots",
+   "numbers": {
+    "unique outrage": 1
+   },
+   "flags": {
+    "calf covering": true
+   },
+   "aliases": [
+    "thigh high",
+    "boots"
+   ],
+   "print_name": "pair of inch thigh high boots"
+  },
+  {
+   "id": "court_heels",
+   "name": "court heels",
+   "parent": "stiletto heels",
+   "file": "Court Heels",
+   "numbers": {
+    "unique outrage": -1
+   },
+   "print_name": "pair of inch court heels",
+   "shortcut": "che"
+  },
+  {
+   "id": "boots",
+   "name": "boots",
+   "parent": "heels",
+   "file": "Heels Framework",
+   "aliases": [
+    "boot",
+    "boots"
+   ]
+  },
+  {
+   "id": "heels",
+   "name": "heels",
+   "parent": "shoes",
+   "file": "Heels Framework",
+   "adjectives_usually": [
+    "leather"
+   ],
+   "numbers": {
+    "unique outrage": 0
+   },
+   "flags": {
+    "fluid immune": true,
+    "hindrance-enabling": true
+   },
+   "aliases": [
+    "heel",
+    "inch"
+   ],
+   "shortcut": "he"
+  },
+  {
+   "id": "stiletto_heels",
+   "name": "stiletto heels",
+   "parent": "heels",
+   "file": "Heels Framework"
+  },
+  {
+   "id": "mary_janes",
+   "name": "mary janes",
+   "parent": "shoes",
+   "file": "Mary Janes",
+   "adjectives_usually": [
+    "leather",
+    "unique"
+   ],
+   "numbers": {
+    "unique outrage": 1,
+    "hindrance-modifier": 0
+   },
+   "flags": {
+    "blue themed": true
+   },
+   "count": 1,
+   "print_name": "pair of mary janes",
+   "shortcut": "mjs",
+   "image": "Items/Clothes/Lower/Feet/maryjanes1.png"
+  },
+  {
+   "id": "peep_toe_heels",
+   "name": "peep toe heels",
+   "parent": "stiletto heels",
+   "file": "Peep Toe Heels",
+   "aliases": [
+    "peep",
+    "peep toe"
+   ],
+   "print_name": "pair of inch peep toe heels"
+  },
+  {
+   "id": "platform_heels",
+   "name": "platform heels",
+   "parent": "heels",
+   "file": "Platform Heels",
+   "numbers": {
+    "hindrance-modifier": -2
+   },
+   "aliases": [
+    "platform",
+    "heels"
+   ],
+   "print_name": "pair of inch platform heels"
+  },
+  {
+   "id": "tall_platform_heels",
+   "name": "tall platform heels",
+   "parent": "platform heels",
+   "file": "Platform Heels",
+   "adjectives": [
+    "pvc",
+    "rare"
+   ],
+   "flags": {
+    "end of transformation chain": true
+   }
+  },
+  {
+   "id": "sandals",
+   "name": "sandals",
+   "parent": "heels",
+   "file": "Sandals",
+   "adjectives": [
+    "manly"
+   ],
+   "adjectives_usually": [
+    "biological",
+    "unique"
+   ],
+   "flags": {
+    "transformation-protected": true
+   },
+   "aliases": [
+    "sandals"
+   ],
+   "print_name": "pair of wooden sandals",
+   "shortcut": "wsa"
+  },
+  {
+   "id": "shoes",
+   "name": "shoes",
+   "parent": "clothing",
+   "file": "Shoes Framework",
+   "numbers": {
+    "soak-limit": 7,
+    "kick-bonus": 0,
+    "crafting key": 51,
+    "unique cringe": 0
+   },
+   "flags": {
+    "hindrance-enabling": false,
+    "ankle covering": true,
+    "ingredient": true
+   }
+  },
+  {
+   "id": "girly_bow_court_heels",
+   "name": "girly bow court heels",
+   "parent": "court heels",
+   "file": "Special Court Heels",
+   "adjectives": [
+    "transformation-rare",
+    "leather"
+   ],
+   "numbers": {
+    "unique outrage": 1
+   },
+   "flags": {
+    "bow themed": true,
+    "red themed": false
+   }
+  },
+  {
+   "id": "trainee_thigh_highs",
+   "name": "trainee thigh highs",
+   "parent": "stiletto heels",
+   "file": "Trainee Boots",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+    "latex",
+    "totally-exclusive"
+   ],
+   "fields": {
+    "training-progress": "number",
+    "train-charge": "number"
+   },
+   "numbers": {
+    "heel-height": 2,
+    "training-progress": 0
+   },
+   "flags": {
+    "calf covering": true,
+    "transformation-protected": true,
+    "white themed": true
+   },
+   "count": 1,
+   "optional_adjectives": [
+    "magnetised"
+   ],
+   "print_name": "inch trainee thigh highs",
+   "image": "Items/Clothes/Lower/Feet/Boots/thighhighs1.png"
+  },
+  {
+   "id": "wedge_heels",
+   "name": "wedge heels",
+   "parent": "heels",
+   "file": "Wedge Heels",
+   "numbers": {
+    "unique outrage": -1,
+    "hindrance-modifier": -1
+   },
+   "print_name": "pair of inch wedge heels",
+   "shortcut": "whe"
+  }
+ ]
+}

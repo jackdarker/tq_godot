@@ -1,0 +1,150 @@
+{
+ "group": "Accessories",
+ "files": [
+  "Accessories Framework",
+  "Armband",
+  "Bracelets",
+  "Necklaces",
+  "Rings"
+ ],
+ "kinds": [
+  {
+   "id": "accessory",
+   "name": "accessory",
+   "parent": "clothing",
+   "file": "Accessories Framework",
+   "adjectives_usually": [
+    "metal",
+    "manly"
+   ],
+   "enums": {
+    "accessory-colour": [
+     "sapphire",
+     "emerald",
+     "ruby",
+     "pink diamond",
+     "pure diamond",
+     "solid gold"
+    ]
+   },
+   "numbers": {
+    "default-soak-limit": 3
+   },
+   "flags": {
+    "too boring": false,
+    "magic-enhanceable": false,
+    "discovered varied": false,
+    "transformation-protected": true
+   },
+   "short_name": "accessory"
+  },
+  {
+   "id": "bracelet",
+   "name": "bracelet",
+   "parent": "accessory",
+   "file": "Bracelets",
+   "count": 14,
+   "print_name": "bracelet"
+  },
+  {
+   "id": "animalbell",
+   "name": "animalbell",
+   "parent": "neckwear",
+   "file": "Necklaces",
+   "adjectives": [
+    "unique",
+    "leather"
+   ],
+   "flags": {
+    "belled": true
+   }
+  },
+  {
+   "id": "doctor_stethoscope",
+   "name": "doctor stethoscope",
+   "parent": "stethoscope",
+   "file": "Necklaces",
+   "numbers": {
+    "alchemy key": 16
+   },
+   "flags": {
+    "product": true,
+    "yellow themed": true,
+    "black themed": true
+   },
+   "count": 1
+  },
+  {
+   "id": "necklace",
+   "name": "necklace",
+   "parent": "accessory",
+   "file": "Necklaces",
+   "count": 6,
+   "print_name": "necklace"
+  },
+  {
+   "id": "neckwear",
+   "name": "neckwear",
+   "parent": "clothing",
+   "file": "Necklaces",
+   "adjectives": [
+    "neck covering",
+    "metal",
+    "manly"
+   ],
+   "flags": {
+    "transformation-protected": true,
+    "nudism-enabling": true,
+    "discovered varied": false,
+    "magic-enhanceable": false
+   }
+  },
+  {
+   "id": "stethoscope",
+   "name": "stethoscope",
+   "parent": "neckwear",
+   "file": "Necklaces",
+   "adjectives": [
+    "unique"
+   ],
+   "numbers": {
+    "initial outrage": 0
+   },
+   "print_name": "stethoscope",
+   "shortcut": "ste",
+   "short_name": "stethoscope"
+  },
+  {
+   "id": "humility_stone",
+   "name": "humility-stone",
+   "parent": "ring",
+   "file": "Rings",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+    "blessed",
+    "wizardry",
+    "unchallenged"
+   ],
+   "flags": {
+    "immune to change": true,
+    "blessable": false,
+    "cursable": false,
+    "magic themed": true
+   },
+   "optional_adjectives": [
+    "unchallenged",
+    "challenged"
+   ]
+  },
+  {
+   "id": "ring",
+   "name": "ring",
+   "parent": "accessory",
+   "file": "Rings",
+   "count": 25,
+   "print_name": "ring"
+  }
+ ]
+}

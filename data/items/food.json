@@ -1,0 +1,151 @@
+{
+ "group": "Food",
+ "files": [
+  "Bag Lunch",
+  "Candy",
+  "Carrot",
+  "Chef Foods",
+  "Cookie",
+  "Fae Mushroom",
+  "Food Framework",
+  "Gelatin",
+  "Snacks",
+  "Stuffed Mushroom",
+  "Truffle"
+ ],
+ "kinds": [
+  {
+   "id": "bag_lunch",
+   "name": "bag lunch",
+   "parent": "food",
+   "file": "Bag Lunch",
+   "numbers": {
+    "outrage": 20
+   },
+   "count": 5,
+   "print_name": "bag 'lunch'",
+   "shortcut": "bal"
+  },
+  {
+   "id": "candy",
+   "name": "candy",
+   "parent": "food",
+   "file": "Candy",
+   "flags": {
+    "low tier": false,
+    "top tier": false
+   },
+   "aliases": [
+    "candy"
+   ],
+   "short_name": "candy",
+   "image": "Items/Collectibles/candy1.png"
+  },
+  {
+   "id": "creme_egg",
+   "name": "creme egg",
+   "parent": "candy",
+   "file": "Candy",
+   "numbers": {
+    "crafting key": 39
+   },
+   "flags": {
+    "bunny themed": true
+   },
+   "count": 1,
+   "shortcut": "ce",
+   "image": "Items/Collectibles/creme1.jpg",
+   "short_name": "creme egg"
+  },
+  {
+   "id": "chef_food",
+   "name": "chef food",
+   "parent": "food",
+   "file": "Chef Foods",
+   "fields": {
+    "quality": "number",
+    "fat": "number"
+   },
+   "numbers": {
+    "quality": 1,
+    "fat": 1
+   }
+  },
+  {
+   "id": "fae_mushroom",
+   "name": "fae mushroom",
+   "parent": "food",
+   "file": "Fae Mushroom",
+   "numbers": {
+    "crafting key": 27
+   },
+   "flags": {
+    "flower themed": true
+   },
+   "count": 8,
+   "aliases": [
+    "fm"
+   ],
+   "print_name": "fae mushroom",
+   "shortcut": "mu",
+   "image": "Items/Collectibles/mushroom1.png",
+   "short_name": "fae mushroom"
+  },
+  {
+   "id": "food",
+   "name": "food",
+   "parent": "collectible",
+   "file": "Food Framework",
+   "adjectives": [
+    "edible"
+   ],
+   "flags": {
+    "food themed": true
+   },
+   "image": "Items/Collectibles/food1.png"
+  },
+  {
+   "id": "gelatin",
+   "name": "gelatin",
+   "parent": "chef food",
+   "file": "Gelatin",
+   "count": 1,
+   "aliases": [
+    "gummy"
+   ],
+   "print_name": "gelatin",
+   "short_name": "gelatin"
+  },
+  {
+   "id": "snack",
+   "name": "snack",
+   "parent": "food",
+   "file": "Snacks",
+   "numbers": {
+    "tradability": 8
+   },
+   "flags": {
+    "ingredient": false
+   },
+   "short_name": "snack"
+  },
+  {
+   "id": "stuffed_mushroom",
+   "name": "stuffed mushroom",
+   "parent": "chef food",
+   "file": "Stuffed Mushroom",
+   "count": 1,
+   "print_name": "stuffed mushroom",
+   "short_name": "stuffed mushroom"
+  },
+  {
+   "id": "truffle",
+   "name": "truffle",
+   "parent": "chef food",
+   "file": "Truffle",
+   "count": 1,
+   "print_name": "high quality suspicious quality suggestive creampied truffle",
+   "short_name": "truffle"
+  }
+ ]
+}

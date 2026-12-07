@@ -5,7 +5,7 @@ extends RefCounted
 ## DefaultRules.register().
 
 const ARTICLES: Array[String] = ["der", "die", "das", "den", "dem", "ein", "eine", "einen", "the", "a", "an"]
-const NO_NOUN: Array[String] = ["look", "inventory", "wait", "map", "help", "go", "portal", "flee"]
+const NO_NOUN: Array[String] = ["look", "inventory", "wait", "map", "help", "go", "portal", "flee", "worn"]
 
 const VERBS := {
 	"go": ["gehe", "geh", "gehen", "go", "walk"],
@@ -19,6 +19,9 @@ const VERBS := {
 	"attack": ["greife", "greif", "attack", "hit", "schlage", "kämpfe", "kaempfe"],
 	"flee": ["flieh", "fliehe", "flee", "renn", "rennen", "lauf"],
 	"use": ["use", "eat", "drink", "benutze", "iss", "trink"],
+	"wear": ["wear", "don", "trage", "anziehen", "ziehe"],
+	"remove": ["remove", "doff", "ausziehen", "entferne"],
+	"worn": ["worn", "clothes", "clothing", "equipment", "kleidung", "ausrüstung"],
 	"save": ["save", "speichere", "speichern"],
 	"load": ["load", "lade", "laden"],
 	"saves": ["saves", "spielstände", "spielstaende"],
@@ -45,6 +48,20 @@ func execute(w: GameWorld, line: String) -> void:
 		w.say("Please enter a command.")
 		return
 
+	# Two-word forms: "take off X", "put on X", German "ziehe X aus".
+	if tokens.size() >= 2 and tokens[0] == "take" and tokens[1] == "off":
+		var fixed: Array[String] = ["remove"]
+		fixed.append_array(tokens.slice(2))
+		tokens = fixed
+	elif tokens.size() >= 2 and tokens[0] == "put" and tokens[1] == "on":
+		var fixed2: Array[String] = ["wear"]
+		fixed2.append_array(tokens.slice(2))
+		tokens = fixed2
+	elif tokens.size() >= 3 and tokens[0] == "ziehe" and tokens[tokens.size() - 1] == "aus":
+		var fixed3: Array[String] = ["remove"]
+		fixed3.append_array(tokens.slice(1, tokens.size() - 1))
+		tokens = fixed3
+
 	# A bare direction ("n", "east") means "go ...".
 	if tokens.size() == 1 and Dirs.parse(tokens[0]) != 0:
 		w.try_action("go", null, Dirs.parse(tokens[0]))
@@ -66,7 +83,7 @@ func execute(w: GameWorld, line: String) -> void:
 
 	match action:
 		"help":
-			w.say("Commands: n/e/s/w/up/down, look, examine X, take X, drop X, open X, push X, use X, attack X, flee, portal [target], save [name], load [name], inventory, wait, map. (German verbs work too: gehe, nimm, schau, ...)")
+			w.say("Commands: n/e/s/w/up/down, look, examine X, take X, drop X, open X, push X, use X, wear X, remove X, worn, attack X, flee, portal [target], save [name], load [name], inventory, wait, map. (German verbs work too: gehe, nimm, schau, ...)")
 		"save":
 			w.save_requested.emit(" ".join(rest))
 		"load":
@@ -122,6 +139,25 @@ func _debug(w: GameWorld, tokens: Array[String]) -> void:
 				var m := MonsterSystem.create(w, t, w.player_room)
 				m.interested = true
 				w.say("%s erscheint." % m.nom().capitalize())
+	elif tokens.size() > 1 and tokens[1] == "kinds":
+		# debug kinds [word]: list item kinds from the catalog that match the word
+		if w.item_catalog == null:
+			w.say("No item catalog loaded.")
+		else:
+			var found := w.item_catalog.find_by_word(tokens[2]) if tokens.size() > 2 else w.item_catalog.concrete_kinds()
+			w.say("%d kinds: %s" % [found.size(), ", ".join(found.slice(0, 30))])
+	elif tokens.size() > 2 and tokens[1] == "item":
+		# debug item <kind>: puts an item of that kind into your inventory
+		var wanted := " ".join(tokens.slice(2))
+		if w.item_catalog == null:
+			w.say("No item catalog loaded.")
+		else:
+			var kind_name := wanted if w.item_catalog.has_kind(wanted) else ""
+			if kind_name == "":
+				var matches := w.item_catalog.find_by_word(wanted)
+				kind_name = matches[0] if not matches.is_empty() else ""
+			var made := w.item_catalog.make_item(w, kind_name, "player") if kind_name != "" else null
+			w.say("You now carry: %s." % made.display_name if made != null else "No such kind.")
 	elif tokens.size() > 1 and tokens[1] == "barrier":
 		# Test barrier in the current room: opens after 3 turns.
 		var start_turn := w.turn

@@ -1,0 +1,235 @@
+{
+ "group": "Equippables",
+ "files": [
+  "Carrot Daggers",
+  "Equippables Framework",
+  "Fairy Wand",
+  "Fake Nails",
+  "Heart Wand",
+  "Heavy Club",
+  "Magic Wand",
+  "Midnight Tanto",
+  "Mittens",
+  "Pink Spraybottle",
+  "Pocketbooks",
+  "Prayer Beads",
+  "Royal Sceptre",
+  "Swords",
+  "Totem of Purity",
+  "Vampiric Claws",
+  "Wasp Cloud",
+  "Wrench"
+ ],
+ "kinds": [
+  {
+   "id": "big_gloves",
+   "name": "big-gloves",
+   "parent": "gloves",
+   "file": "Equippables Framework",
+   "adjectives_usually": [
+    "slap ready"
+   ]
+  },
+  {
+   "id": "equippable",
+   "name": "equippable",
+   "parent": "clothing",
+   "file": "Equippables Framework",
+   "adjectives_usually": [
+    "slap ready",
+    "manly",
+    "melee",
+    "unique"
+   ],
+   "numbers": {
+    "default-soak-limit": 5
+   },
+   "flags": {
+    "alwayssure": true,
+    "destiny-appropriate": false,
+    "destiny-prioritised": false
+   },
+   "optional_adjectives": [
+    "melee",
+    "projectile"
+   ],
+   "short_name": "weapon"
+  },
+  {
+   "id": "gloves",
+   "name": "gloves",
+   "parent": "clothing",
+   "file": "Equippables Framework",
+   "adjectives_usually": [
+    "unique"
+   ],
+   "flags": {
+    "nudism-enabling": true
+   },
+   "aliases": [
+    "pair",
+    "pair of",
+    "glove",
+    "gloves"
+   ]
+  },
+  {
+   "id": "tanto",
+   "name": "tanto",
+   "parent": "sword",
+   "file": "Midnight Tanto",
+   "short_name": "tanto"
+  },
+  {
+   "id": "mittens",
+   "name": "mittens",
+   "parent": "big-gloves",
+   "file": "Mittens",
+   "adjectives_usually": [
+    "unique",
+    "cotton"
+   ],
+   "numbers": {
+    "initial cringe": 7
+   },
+   "short_name": "pair of mittens"
+  },
+  {
+   "id": "pocketbook",
+   "name": "pocketbook",
+   "parent": "equippable",
+   "file": "Pocketbooks",
+   "adjectives_usually": [
+    "leather",
+    "manly",
+    "rare",
+    "projectile",
+    "zap ready"
+   ],
+   "numbers": {
+    "original price": 4,
+    "crafting key": 37
+   },
+   "flags": {
+    "brown themed": true,
+    "book themed": true
+   },
+   "aliases": [
+    "pocket",
+    "book"
+   ],
+   "image": "Items/Accessories/Equippables/book1.png",
+   "short_name": "pocketbook"
+  },
+  {
+   "id": "magic_beads",
+   "name": "magic-beads",
+   "parent": "equippable",
+   "file": "Prayer Beads",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+    "plastic",
+    "zap ready"
+   ],
+   "flags": {
+    "cursable": false,
+    "blessable": false,
+    "magic themed": true
+   },
+   "aliases": [
+    "beads"
+   ]
+  },
+  {
+   "id": "bouquet",
+   "name": "bouquet",
+   "parent": "equippable",
+   "file": "Royal Sceptre",
+   "adjectives": [
+    "slap ready",
+    "biological"
+   ],
+   "numbers": {
+    "initial outrage": 1,
+    "slap damage improvement": -8
+   },
+   "short_name": "bouquet"
+  },
+  {
+   "id": "sword",
+   "name": "sword",
+   "parent": "equippable",
+   "file": "Swords",
+   "adjectives_usually": [
+    "slap ready",
+    "metal",
+    "unique"
+   ],
+   "fields": {
+    "charge": "number"
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "aliases": [
+    "sword"
+   ],
+   "shortcut": "sw",
+   "short_name": "sword",
+   "image": "Items/Accessories/Equippables/sword1.jpg"
+  },
+  {
+   "id": "pure_totem",
+   "name": "pure totem",
+   "parent": "equippable",
+   "file": "Totem of Purity",
+   "adjectives_usually": [
+    "rare",
+    "biological"
+   ],
+   "numbers": {
+    "humiliation-influence": 1
+   },
+   "flags": {
+    "blessable": false,
+    "cursable": false
+   },
+   "count": 1,
+   "aliases": [
+    "purity",
+    "of purity",
+    "ivory"
+   ],
+   "print_name": "totem of purity",
+   "shortcut": "tpu",
+   "short_name": "totem of purity"
+  },
+  {
+   "id": "wasp_cloud",
+   "name": "wasp-cloud",
+   "parent": "equippable",
+   "file": "Wasp Cloud",
+   "adjectives_usually": [
+    "unique",
+    "slap ready",
+    "manly",
+    "biological",
+    "projectile"
+   ],
+   "fields": {
+    "swarm": "number"
+   },
+   "count": 1,
+   "aliases": [
+    "wasp",
+    "cloud",
+    "swarm"
+   ],
+   "print_name": "wasp cloud",
+   "shortcut": "wac",
+   "short_name": "swarm of wasps"
+  }
+ ]
+}

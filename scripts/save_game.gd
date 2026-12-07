@@ -74,7 +74,7 @@ static func capture(w: GameWorld, region_key: String, seed_value: int) -> Dictio
 			"id": it.id, "name": it.display_name, "description": it.description,
 			"aliases": it.aliases, "portable": it.portable, "container": it.is_container,
 			"open": it.is_open, "location": it.location, "listed": it.listed,
-			"heal": it.heal, "cures": it.cures,
+			"heal": it.heal, "cures": it.cures, "kind": it.kind, "worn": it.worn, "worn_seq": it.worn_seq,
 		})
 
 	var monsters: Array = []
@@ -109,7 +109,7 @@ static func capture(w: GameWorld, region_key: String, seed_value: int) -> Dictio
 			"confused": w.confused, "room_effects": w.room_effects, "pending_teleport": w.pending_teleport,
 			"player_stealth": w.player_stealth, "combat_speed": w.combat_speed,
 			"defeated_count": w.defeated_count, "monster_counter": w.monster_counter,
-			"poison": w.poison, "item_counter": w.item_counter,
+			"poison": w.poison, "item_counter": w.item_counter, "wear_counter": w.wear_counter,
 			"trap_counter": w.trap_counter, "hidden_links": w.hidden_links, "portals": w.portals,
 		},
 		"rooms": rooms, "items": items, "monsters": monsters, "traps": traps, "barriers": barriers,
@@ -168,6 +168,7 @@ static func restore(w: GameWorld, pieces: Array[RoomPiece], data: Dictionary) ->
 	w.defeated_count = int(sw["defeated_count"])
 	w.poison = int(sw.get("poison", 0))
 	w.item_counter = int(sw.get("item_counter", 0))
+	w.wear_counter = int(sw.get("wear_counter", 0))
 	w.monster_counter = int(sw["monster_counter"])
 	w.trap_counter = int(sw["trap_counter"])
 	w.hidden_links.clear()
@@ -196,6 +197,9 @@ static func restore(w: GameWorld, pieces: Array[RoomPiece], data: Dictionary) ->
 		it.listed = bool(e["listed"])
 		it.heal = int(e.get("heal", 0))
 		it.cures = str(e.get("cures", ""))
+		it.kind = str(e.get("kind", ""))
+		it.worn = bool(e.get("worn", false))
+		it.worn_seq = int(e.get("worn_seq", 0))
 		w.add_item(it)
 
 	var templates := {}

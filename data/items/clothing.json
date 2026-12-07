@@ -1,0 +1,278 @@
+{
+ "group": "Clothing",
+ "files": [
+  "Clothing Adjectives",
+  "Clothing Functions",
+  "Clothing Setup",
+  "Cringe",
+  "Description",
+  "Influence",
+  "Layering",
+  "Magic State",
+  "Outrage",
+  "Printed Names",
+  "Quests",
+  "Removability",
+  "Summoning",
+  "Themes",
+  "Transformation",
+  "Visibility",
+  "Wearability"
+ ],
+ "kinds": [
+  {
+   "id": "clothing",
+   "name": "clothing",
+   "parent": "wearthing",
+   "file": "Clothing Adjectives",
+   "adjectives": [
+    "wearable"
+   ],
+   "adjectives_usually": [
+	"cotton",
+	"dense",
+	"unlocked",
+	"non-combat",
+	"unzippable",
+	"plentiful",
+	"belly exposing",
+	"neck exposing",
+	"leg exposing",
+	"arm exposing",
+	"chestless",
+	"top-intact",
+	"top-placed",
+	"not-top-displacable",
+	"not-exclusive",
+	"not purity",
+	"not stuck",
+	"womanly",
+	"not restart immune",
+	"not spikey",
+	"not-influencing",
+	"unsure",
+    "bland"
+   ],
+   "enums": {
+	"clothing-material": [
+	 "cotton",
+	 "latex",
+	 "glass",
+	 "leather",
+	 "pvc",
+	 "satin",
+	 "mesh",
+	 "wool",
+	 "nylon",
+	 "metal",
+	 "biological",
+	 "hemp",
+	 "silk",
+	 "velvet",
+	 "denim",
+	 "lycra",
+	 "plastic",
+     "polyester"
+	],
+	"clothing-transparency": [
+	 "dense",
+	 "sheer-when-wet",
+	 "sheer",
+     "see-through"
+	],
+	"equippable-type": [
+	 "non-combat",
+	 "slap ready",
+	 "knee ready",
+	 "kick ready",
+     "zap ready"
+	],
+	"clothing-rarity": [
+	 "plentiful",
+	 "rare",
+	 "transformation-rare",
+     "unique"
+	],
+	"arm slot": [
+	 "arm exposing",
+	 "only arm covering",
+     "finger covering"
+	],
+	"clothing-cleavage": [
+	 "chestless",
+	 "fully exposing",
+	 "ridiculously low cut",
+	 "very low cut",
+	 "low cut",
+	 "average cut",
+	 "high cut",
+     "fully covering"
+	],
+	"top-displacability": [
+	 "top-displacable",
+	 "optional-top-displacable",
+     "not-top-displacable"
+	],
+	"clothing-exclusivity": [
+	 "totally-exclusive",
+	 "top-exclusive",
+	 "bottom-exclusive",
+     "not-exclusive"
+	],
+	"clothing-influence": [
+	 "strength-influencing",
+	 "dexterity-influencing",
+	 "intelligence-influencing",
+	 "delicateness-influencing",
+	 "heel-skill-influencing",
+	 "luck-influencing",
+	 "charisma-influencing",
+     "not-influencing"
+	]
+   },
+   "fields": {
+	"previous-labels": "number",
+	"total-labels": "number",
+	"label-width": "number",
+	"skirt-length": "number",
+	"wearability rules": "rulebook",
+	"removability rules": "rulebook",
+	"effect": "number",
+	"water-soak": "number",
+	"top-layer": "number",
+	"mid-layer": "number",
+	"bottom-layer": "number",
+	"impermanence-counter": "number",
+	"raw-magic-modifier": "number",
+	"glue timer": "number",
+	"augmentation-grow-charge": "number",
+	"augmentation-charging-time": "number",
+	"draining-charge": "number",
+	"stolen-strength": "number",
+	"quest": "clothing-quest",
+	"upgrade-target": "object",
+	"transform-attempts": "number",
+	"transform-resistance": "number"
+   },
+   "numbers": {
+	"inventoryfocuspriority": 10,
+	"effect": 1,
+	"default-soak-limit": 10,
+	"water-soak": 0,
+	"top-layer": 0,
+	"mid-layer": 0,
+	"bottom-layer": 0,
+	"raw-magic-modifier": 0,
+	"leniency-addition": 0,
+	"hindrance": 0,
+	"disintegrate-resistance": 1
+   },
+   "flags": {
+	"external fluid immune": false,
+	"displacable": false,
+	"breast hiding": false,
+	"nudism-enabling": false,
+	"slitted": false,
+	"tongued": false,
+	"layer-blocking": true,
+	"cursable": true,
+	"same-type": false,
+	"transformation-protected": false,
+	"layer-concealing": true,
+	"uniquely reasonable": false
+   },
+   "optional_adjectives": [
+	"unlocked",
+	"locked",
+	"zippable",
+	"unzippable",
+	"belly exposing",
+	"belly covering",
+	"neck exposing",
+	"neck covering",
+	"leg exposing",
+	"leg covering",
+	"top-intact",
+	"top-ripped",
+	"top-placed",
+	"top-displaced",
+	"purity",
+	"stuck",
+	"womanly",
+	"manly",
+	"restart immune",
+	"spikey",
+	"temporarily-displaced",
+	"temporarily-removed",
+    "temporarily-unlocked"
+   ]
+  },
+  {
+   "id": "headgear_clothing_quest",
+   "name": "headgear-clothing-quest",
+   "parent": "clothing-quest",
+   "file": "Quests",
+   "adjectives": [
+    "persistent"
+   ]
+  },
+  {
+   "id": "wisp",
+   "name": "wisp",
+   "parent": "backdrop",
+   "file": "Quests",
+   "fields": {
+	"wisp-quest": "object",
+	"wisp-trigger": "object",
+	"wisp-punishment": "object"
+   },
+   "flags": {
+	"immune to change": true
+   },
+   "aliases": [
+    "wisp"
+   ],
+   "print_name": "wisp",
+   "image": "Env/MultiFloor/wisp1.png"
+  },
+  {
+   "id": "wisp_punishment",
+   "name": "wisp punishment",
+   "parent": "thing",
+   "file": "Quests",
+   "flags": {
+	"appropriate": true,
+	"eligible": true
+   }
+  },
+  {
+   "id": "wisp_quest",
+   "name": "wisp quest",
+   "parent": "thing",
+   "file": "Quests",
+   "flags": {
+	"appropriate": true,
+	"eligible": true
+   }
+  },
+  {
+   "id": "wisp_stat_punishment",
+   "name": "wisp stat punishment",
+   "parent": "wisp punishment",
+   "file": "Quests",
+   "flags": {
+	"appropriate": true
+   }
+  },
+  {
+   "id": "wisp_trigger",
+   "name": "wisp trigger",
+   "parent": "thing",
+   "file": "Quests",
+   "flags": {
+	"appropriate": true,
+	"eligible": true
+   }
+  }
+ ]
+}

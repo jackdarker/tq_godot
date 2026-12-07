@@ -41,6 +41,8 @@ var player_stealth := 0                    ## lowers the chance of being noticed
 var combat_speed := 1.0                    ## scales monster health (original: combatSpeed)
 var defeated_count := 0
 var poison := 0                            ## turns of poison left (1 damage per turn)
+var item_catalog: ItemCatalog = null       ## optional: kinds converted from the Inform extensions
+var wear_counter := 0                      ## counts put-on actions (layer order)
 var item_counter := 0                      ## for unique IDs of generated items
 
 var trap_counter := 0

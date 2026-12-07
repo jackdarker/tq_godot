@@ -1,0 +1,224 @@
+{
+ "group": "Furniture",
+ "files": [
+  "Basic Beds",
+  "Detention Chair",
+  "Furniture Framework",
+  "Guest Bed",
+  "Hammock",
+  "Hotel Bed",
+  "Hotel Chairs",
+  "Kneeling Stool",
+  "Lecture Chair",
+  "Master Bed",
+  "Med Bay Bed",
+  "Modification Machine",
+  "Nursery Crib",
+  "Royal Bed"
+ ],
+ "kinds": [
+  {
+   "id": "bunk_bed",
+   "name": "bunk bed",
+   "parent": "prison guard's bed",
+   "file": "Basic Beds",
+   "adjectives": [
+    "not portable"
+   ],
+   "count": 1,
+   "print_name": "bunk bed",
+   "shortcut": "bed",
+   "image": "Env/Dungeon/bunkbed1.png"
+  },
+  {
+   "id": "cot",
+   "name": "cot",
+   "parent": "furniture",
+   "file": "Basic Beds",
+   "adjectives": [
+    "not portable"
+   ],
+   "count": 1,
+   "print_name": "cot",
+   "shortcut": "cot"
+  },
+  {
+   "id": "prison_guard_s_bed",
+   "name": "prison guard's bed",
+   "parent": "furniture",
+   "file": "Basic Beds",
+   "adjectives_usually": [
+    "not in use"
+   ],
+   "optional_adjectives": [
+    "in use"
+   ],
+   "print_name": "guard's bed",
+   "shortcut": "gbe"
+  },
+  {
+   "id": "automated_changing_station",
+   "name": "automated changing station",
+   "parent": "furniture",
+   "file": "Furniture Framework",
+   "print_name": "automated changing stationusesit on",
+   "shortcut": "acs",
+   "image": "Env/MultiFloor/changingstation1.jpg"
+  },
+  {
+   "id": "furniture",
+   "name": "furniture",
+   "parent": "thing",
+   "file": "Furniture Framework",
+   "adjectives": [
+    "not portable"
+   ],
+   "adjectives_usually": [
+    "permanent fixture"
+   ],
+   "optional_adjectives": [
+    "permanent fixture"
+   ]
+  },
+  {
+   "id": "guest_bed",
+   "name": "guest bed",
+   "parent": "furniture",
+   "file": "Guest Bed",
+   "fields": {
+    "song": "number",
+    "holecount": "number"
+   },
+   "aliases": [
+    "guest",
+    "bed"
+   ],
+   "optional_adjectives": [
+    "tended"
+   ],
+   "print_name": "guest bed",
+   "shortcut": "pgb",
+   "image": "Env/Hotel/hotelbed1.png"
+  },
+  {
+   "id": "hammock",
+   "name": "hammock",
+   "parent": "furniture",
+   "file": "Hammock",
+   "adjectives": [
+    "permanent fixture"
+   ],
+   "count": 3,
+   "print_name": "hammock",
+   "shortcut": "ha",
+   "image": "Env/Forest/hammock1.png"
+  },
+  {
+   "id": "hotel_bed",
+   "name": "hotel bed",
+   "parent": "furniture",
+   "file": "Hotel Bed",
+   "adjectives": [
+    "not permanent fixture"
+   ],
+   "adjectives_usually": [
+    "unencountered"
+   ],
+   "aliases": [
+    "hotel",
+    "bed"
+   ],
+   "optional_adjectives": [
+    "unencountered",
+    "encountered",
+    "soggy"
+   ],
+   "print_name": "hotel bed",
+   "shortcut": "hb",
+   "image": "Env/Hotel/hotelbed1.jpg"
+  },
+  {
+   "id": "hotelbedboring",
+   "name": "hotelbedboring",
+   "parent": "hotel bed",
+   "file": "Hotel Bed",
+   "count": 2
+  },
+  {
+   "id": "hotelbedcollar",
+   "name": "hotelbedcollar",
+   "parent": "hotel bed",
+   "file": "Hotel Bed",
+   "count": 2
+  },
+  {
+   "id": "hotelbedcreamy",
+   "name": "hotelbedcreamy",
+   "parent": "hotel bed",
+   "file": "Hotel Bed",
+   "count": 2,
+   "print_name": "hotel bedconstricting hotel bed soaked hotel bed"
+  },
+  {
+   "id": "hotelbedpatrons",
+   "name": "hotelbedpatrons",
+   "parent": "hotel bed",
+   "file": "Hotel Bed",
+   "count": 2
+  },
+  {
+   "id": "kneeling_stool",
+   "name": "kneeling stool",
+   "parent": "furniture",
+   "file": "Kneeling Stool",
+   "adjectives": [
+    "not permanent fixture"
+   ],
+   "count": 4,
+   "print_name": "kneeling stool",
+   "shortcut": "ks"
+  },
+  {
+   "id": "lecture_chair",
+   "name": "lecture chair",
+   "parent": "furniture",
+   "file": "Lecture Chair",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "charge": "number",
+    "schoolgirl-scene-1": "truth state",
+    "schoolgirl-scene-2": "truth state"
+   },
+   "print_name": "lecture chair",
+   "shortcut": "lec",
+   "image": "Env/Hotel/lecturechair1.png"
+  },
+  {
+   "id": "master_bed",
+   "name": "master bed",
+   "parent": "furniture",
+   "file": "Master Bed",
+   "fields": {
+    "charge": "number"
+   },
+   "count": 1,
+   "aliases": [
+    "master",
+    "bed"
+   ],
+   "print_name": "master bed",
+   "shortcut": "vmb"
+  },
+  {
+   "id": "royal_bed",
+   "name": "royal bed",
+   "parent": "furniture",
+   "file": "Royal Bed",
+   "print_name": "royal bed",
+   "shortcut": "ryb",
+   "image": "Env/Dungeon/bed1.jpg"
+  }
+ ]
+}

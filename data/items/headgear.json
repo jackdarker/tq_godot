@@ -1,0 +1,413 @@
+{
+ "group": "Headgear",
+ "files": [
+  "Avatar Headpiece",
+  "Bridal Veils",
+  "Bunny Ears DQ",
+  "Bunny Ears TQ",
+  "Cat Ears",
+  "Combat Visor",
+  "Cow Ears",
+  "Cultist Veil",
+  "Demon Horns",
+  "Eye Mask",
+  "Fishbowl",
+  "Flower Hairclip",
+  "Fox Ears",
+  "Glittering Rose",
+  "Golden Tiara",
+  "Halloween Headgear",
+  "Headgear Framework",
+  "Heart Hairpin",
+  "Hoods",
+  "Laurel Wreath",
+  "Maid Headdress",
+  "Royal Circlet",
+  "Rubber Top Hat",
+  "Rugged Headband",
+  "Runic Headband",
+  "Santa Hat",
+  "Scrunchies",
+  "Spiked Tiara",
+  "Tiara",
+  "Vampiric Fangs",
+  "Wasp Antennae"
+ ],
+ "kinds": [
+  {
+   "id": "bridal_veil",
+   "name": "bridal veil",
+   "parent": "headgear",
+   "file": "Bridal Veils",
+   "adjectives": [
+    "blondeness-positive",
+    "womanly"
+   ],
+   "adjectives_usually": [
+    "silk",
+    "sheer",
+    "hair growing"
+   ],
+   "flags": {
+    "white themed": true
+   },
+   "short_name": "bridal veil"
+  },
+  {
+   "id": "bunny_ears",
+   "name": "bunny ears",
+   "parent": "headgear",
+   "file": "Bunny Ears DQ",
+   "adjectives": [
+    "blondeness-positive",
+    "brightness-positive"
+   ],
+   "adjectives_usually": [
+    "dexterity-influencing",
+    "hair growing"
+   ],
+   "flags": {
+    "transformation-protected": false,
+    "bunny themed": true
+   },
+   "aliases": [
+    "pair",
+    "of",
+    "pair of",
+    "bunny",
+    "ears"
+   ]
+  },
+  {
+   "id": "bunny_hat",
+   "name": "bunny hat",
+   "parent": "bunny ears",
+   "file": "Bunny Ears DQ",
+   "adjectives": [
+    "wool"
+   ],
+   "fields": {
+    "charge": "number"
+   },
+   "numbers": {
+    "initial cringe": 3
+   },
+   "short_name": "bunny hat"
+  },
+  {
+   "id": "bunny_waitress_ears",
+   "name": "bunny waitress ears",
+   "parent": "bunny ears",
+   "file": "Bunny Ears DQ",
+   "flags": {
+    "waitress-enabling": true
+   },
+   "short_name": "bunny ears"
+  },
+  {
+   "id": "chocolate_egg",
+   "name": "chocolate egg",
+   "parent": "food",
+   "file": "Bunny Ears DQ",
+   "numbers": {
+    "crafting key": 55
+   },
+   "flags": {
+    "bunny themed": true
+   },
+   "count": 8,
+   "print_name": "chocolate egg",
+   "shortcut": "ceg",
+   "image": "Items/Collectibles/chocolateegg1.jpg",
+   "short_name": "chocolate egg"
+  },
+  {
+   "id": "cow_ears",
+   "name": "cow ears",
+   "parent": "headgear",
+   "file": "Cow Ears",
+   "image": "Items/Accessories/Head/cowears1.png"
+  },
+  {
+   "id": "eye_mask",
+   "name": "eye-mask",
+   "parent": "headgear",
+   "file": "Eye Mask",
+   "short_name": "mask"
+  },
+  {
+   "id": "halloween_headgear",
+   "name": "halloween headgear",
+   "parent": "headgear",
+   "file": "Halloween Headgear",
+   "adjectives": [
+    "womanly"
+   ]
+  },
+  {
+   "id": "headgear",
+   "name": "headgear",
+   "parent": "clothing",
+   "file": "Headgear Framework",
+   "adjectives": [
+    "unique"
+   ],
+   "adjectives_usually": [
+    "manly",
+    "blondeness-neutral",
+    "brightness-neutral",
+    "redness-neutral"
+   ],
+   "enums": {
+    "blondeness-influence": [
+     "blondeness-neutral",
+     "blondeness-positive",
+     "blondeness-negative"
+    ],
+    "brightness-influence": [
+     "brightness-neutral",
+     "brightness-positive",
+     "brightness-negative"
+    ],
+    "redness-influence": [
+     "redness-neutral",
+     "redness-positive",
+     "redness-negative"
+    ]
+   },
+   "numbers": {
+    "default-soak-limit": 5,
+    "initial outrage": 1
+   },
+   "flags": {
+    "roleplay": false,
+    "cursable": false,
+    "magic-enhanceable": true,
+    "blessable": false,
+    "class-transformation-protected": true,
+    "immune to change": true,
+    "too boring": false,
+    "too adult": false,
+    "stealable": false,
+    "destructible": false
+   },
+   "optional_adjectives": [
+    "hair growing"
+   ],
+   "short_name": "headwear"
+  },
+  {
+   "id": "hood",
+   "name": "hood",
+   "parent": "headgear",
+   "file": "Hoods",
+   "adjectives_usually": [
+    "latex",
+    "manly"
+   ],
+   "numbers": {
+    "initial outrage": 5
+   },
+   "print_name": "latex hood",
+   "shortcut": "lh",
+   "short_name": "latex hood"
+  },
+  {
+   "id": "maid_headdress",
+   "name": "maid headdress",
+   "parent": "headgear",
+   "file": "Maid Headdress",
+   "adjectives": [
+    "womanly"
+   ],
+   "adjectives_usually": [
+    "brightness-negative",
+    "hair growing",
+    "strength-influencing"
+   ],
+   "numbers": {
+    "initial cringe": 2
+   },
+   "flags": {
+    "white themed": true
+   },
+   "shortcut": "mhd",
+   "image": "Items/Accessories/Head/maidheaddress1.png",
+   "print_name": "maid headdress"
+  },
+  {
+   "id": "barbarian_headgear",
+   "name": "barbarian-headgear",
+   "parent": "headgear",
+   "file": "Rugged Headband",
+   "adjectives": [
+    "redness-positive"
+   ]
+  },
+  {
+   "id": "christmas_headgear",
+   "name": "christmas headgear",
+   "parent": "headgear",
+   "file": "Santa Hat",
+   "adjectives": [
+    "blondeness-negative",
+    "brightness-positive",
+    "redness-positive"
+   ],
+   "flags": {
+    "christmas themed": true,
+    "transformation-protected": false
+   }
+  },
+  {
+   "id": "red_bow_headband",
+   "name": "red bow headband",
+   "parent": "christmas headgear",
+   "file": "Santa Hat",
+   "numbers": {
+    "initial cringe": 2
+   },
+   "flags": {
+    "bow themed": true,
+    "red themed": true,
+    "green themed": true
+   },
+   "count": 1,
+   "print_name": "red bow headband",
+   "image": "Items/Accessories/Head/bowheadband1.png",
+   "shortcut": "rbh",
+   "short_name": "red bow headband"
+  },
+  {
+   "id": "star_headband",
+   "name": "star headband",
+   "parent": "christmas headgear",
+   "file": "Santa Hat",
+   "numbers": {
+    "initial cringe": 4
+   },
+   "flags": {
+    "yellow themed": true,
+    "star themed": true
+   },
+   "count": 1,
+   "print_name": "star headband",
+   "image": "Items/Accessories/Head/starheadband1.png",
+   "shortcut": "strh",
+   "short_name": "gold star headband"
+  },
+  {
+   "id": "blue_scrunchie",
+   "name": "blue scrunchie",
+   "parent": "scrunchie",
+   "file": "Scrunchies",
+   "adjectives_usually": [
+    "cursed"
+   ],
+   "flags": {
+    "immune to change": true,
+    "blue themed": true
+   },
+   "short_name": "blue scrunchie"
+  },
+  {
+   "id": "monkey_scrunchie",
+   "name": "monkey scrunchie",
+   "parent": "scrunchie",
+   "file": "Scrunchies",
+   "numbers": {
+    "initial cringe": 4
+   },
+   "flags": {
+    "brown themed": true,
+    "transformation-protected": true
+   },
+   "print_name": "monkey scrunchie",
+   "short_name": "monkey scrunchie"
+  },
+  {
+   "id": "pair_of_helium_balloons",
+   "name": "pair of helium balloons",
+   "parent": "pigtail-scrunchie",
+   "file": "Scrunchies",
+   "adjectives_usually": [
+    "latex"
+   ],
+   "numbers": {
+    "initial outrage": 13,
+    "heaviness": -20
+   },
+   "flags": {
+    "transformation-protected": true,
+    "inflation themed": true
+   },
+   "count": 1,
+   "shortcut": "pohb",
+   "print_name": "pair of helium balloons",
+   "short_name": "helium balloons"
+  },
+  {
+   "id": "pigtail_scrunchie",
+   "name": "pigtail-scrunchie",
+   "parent": "scrunchie",
+   "file": "Scrunchies"
+  },
+  {
+   "id": "pink_scrunchie",
+   "name": "pink scrunchie",
+   "parent": "scrunchie",
+   "file": "Scrunchies",
+   "adjectives_usually": [
+    "cursed"
+   ],
+   "numbers": {
+    "intelligence-influence": -1
+   },
+   "flags": {
+    "pink themed": true
+   },
+   "print_name": "pink scrunchie",
+   "short_name": "pink scrunchie"
+  },
+  {
+   "id": "scrunchie",
+   "name": "scrunchie",
+   "parent": "headgear",
+   "file": "Scrunchies",
+   "adjectives": [
+    "blondeness-positive",
+    "brightness-positive",
+    "womanly"
+   ],
+   "adjectives_usually": [
+    "hair growing"
+   ],
+   "numbers": {
+    "default-soak-limit": 3
+   },
+   "print_name": "blue scrunchie",
+   "shortcut": "scr"
+  },
+  {
+   "id": "tiara",
+   "name": "tiara",
+   "parent": "headgear",
+   "file": "Tiara",
+   "adjectives": [
+    "blondeness-positive",
+    "brightness-positive",
+    "redness-positive",
+    "womanly"
+   ],
+   "adjectives_usually": [
+    "metal",
+    "hair growing",
+    "intelligence-influencing"
+   ],
+   "flags": {
+    "royalty themed": true
+   },
+   "short_name": "tiara"
+  }
+ ]
+}

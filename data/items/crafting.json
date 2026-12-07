@@ -1,0 +1,208 @@
+{
+ "group": "Crafting",
+ "files": [
+  "Alchemy Products",
+  "Crafting Framework",
+  "Recipes"
+ ],
+ "kinds": [
+  {
+   "id": "alchemy_product",
+   "name": "alchemy product",
+   "parent": "thing",
+   "file": "Alchemy Products",
+   "adjectives_usually": [
+    "unsure"
+   ],
+   "flags": {
+    "product": true,
+    "magic themed": true
+   }
+  },
+  {
+   "id": "bomb",
+   "name": "bomb",
+   "parent": "alchemy product",
+   "file": "Alchemy Products",
+   "flags": {
+    "combat-bomb": false
+   },
+   "short_name": "bomb",
+   "image": "Items/Collectibles/bomb1.png"
+  },
+  {
+   "id": "buoyant_salve",
+   "name": "buoyant salve",
+   "parent": "true salve",
+   "file": "Alchemy Products",
+   "numbers": {
+    "backgroundcolour": 16753920
+   },
+   "count": 3,
+   "shortcut": "bysv"
+  },
+  {
+   "id": "concealment_salve",
+   "name": "concealment salve",
+   "parent": "true salve",
+   "file": "Alchemy Products",
+   "numbers": {
+    "backgroundcolour": 16776656
+   },
+   "count": 2,
+   "shortcut": "ccsv"
+  },
+  {
+   "id": "elixir",
+   "name": "elixir",
+   "parent": "alchemy product",
+   "file": "Alchemy Products",
+   "flags": {
+    "drink themed": true
+   },
+   "short_name": "elixir",
+   "image": "Items/Collectibles/elixir1.png"
+  },
+  {
+   "id": "potion",
+   "name": "potion",
+   "parent": "alchemy product",
+   "file": "Alchemy Products",
+   "flags": {
+    "drink themed": true
+   },
+   "aliases": [
+    "potion",
+    "potion of"
+   ],
+   "short_name": "potion",
+   "image": "Items/Collectibles/potion1.png"
+  },
+  {
+   "id": "powder",
+   "name": "powder",
+   "parent": "alchemy product",
+   "file": "Alchemy Products",
+   "short_name": "powder",
+   "image": "Items/Collectibles/powder1.png"
+  },
+  {
+   "id": "restricting_salve",
+   "name": "restricting salve",
+   "parent": "true salve",
+   "file": "Alchemy Products",
+   "fields": {
+    "charge": "number"
+   },
+   "numbers": {
+    "backgroundcolour": 255
+   },
+   "count": 3,
+   "shortcut": "rssv"
+  },
+  {
+   "id": "salve",
+   "name": "salve",
+   "parent": "alchemy product",
+   "file": "Alchemy Products",
+   "short_name": "salve",
+   "image": "Items/Collectibles/salve1.png"
+  },
+  {
+   "id": "smoke_bomb",
+   "name": "smoke bomb",
+   "parent": "bomb",
+   "file": "Alchemy Products",
+   "numbers": {
+    "backgroundcolour": 13882323,
+    "alchemy key": 29
+   },
+   "count": 8,
+   "shortcut": "smkb"
+  },
+  {
+   "id": "space_mead",
+   "name": "space mead",
+   "parent": "potion",
+   "file": "Alchemy Products",
+   "numbers": {
+    "backgroundcolour": 16766720
+   },
+   "count": 3,
+   "aliases": [
+    "carafe",
+    "carafe of"
+   ],
+   "shortcut": "smd",
+   "short_name": "space mead"
+  },
+  {
+   "id": "tincture",
+   "name": "tincture",
+   "parent": "alchemy product",
+   "file": "Alchemy Products",
+   "flags": {
+    "drink themed": true
+   },
+   "short_name": "tincture",
+   "image": "Items/Collectibles/tincture1.png"
+  },
+  {
+   "id": "true_salve",
+   "name": "true salve",
+   "parent": "wearthing",
+   "file": "Alchemy Products",
+   "adjectives": [
+    "sure"
+   ],
+   "flags": {
+    "product": false
+   },
+   "short_name": "salve"
+  },
+  {
+   "id": "wearthing",
+   "name": "wearthing",
+   "parent": "thing",
+   "file": "Alchemy Products",
+   "flags": {
+    "container-eligible": false
+   }
+  },
+  {
+   "id": "recipe",
+   "name": "recipe",
+   "parent": "thing",
+   "file": "Recipes",
+   "adjectives_usually": [
+    "not portable"
+   ],
+   "fields": {
+    "recipe-key": "number",
+    "target-product": "text"
+   },
+   "count": 50,
+   "optional_adjectives": [
+    "memorised"
+   ],
+   "shortcut": "re",
+   "short_name": "recipe",
+   "image": "Env/MultiFloor/recipe1.png"
+  },
+  {
+   "id": "recipe_for_latex_curse_reversal",
+   "name": "recipe for latex curse reversal",
+   "parent": "thing",
+   "file": "Recipes",
+   "adjectives_usually": [
+    "portable"
+   ],
+   "flags": {
+    "immune to change": true
+   },
+   "count": 1,
+   "print_name": "recipe for latex curse reversal",
+   "shortcut": "rlc"
+  }
+ ]
+}

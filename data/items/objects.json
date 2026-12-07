@@ -1,0 +1,541 @@
+{
+ "group": "Objects",
+ "files": [
+  "Altars",
+  "Candy Machine",
+  "Chocolates Bag",
+  "Containers",
+  "Crafting Table",
+  "Cross Trainer",
+  "Destroying",
+  "Dungeon Chains",
+  "Dungeon Statue",
+  "Hotel Feeding Bowls",
+  "Knife",
+  "Lake Monster",
+  "Laundry Robots",
+  "Mansion Statues",
+  "Mimic",
+  "PC Monitor",
+  "Podium",
+  "Sacred Pool",
+  "School Drink Machine",
+  "School Dungeon Drink",
+  "School Food Machine",
+  "Sewing Bench",
+  "Stashes",
+  "Stop Button",
+  "Summoning Portals",
+  "Swimming Pool",
+  "Things Framework",
+  "Throne",
+  "Trophies",
+  "Wardrobes",
+  "Warp Portal",
+  "Well",
+  "White Wall",
+  "Woods Statue"
+ ],
+ "kinds": [
+  {
+   "id": "candy_machine",
+   "name": "candy machine",
+   "parent": "thing",
+   "file": "Candy Machine",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "recent uses": "number",
+    "combo": "number"
+   },
+   "aliases": [
+    "button"
+   ],
+   "print_name": "candy machine (nogreengoldenred light)"
+  },
+  {
+   "id": "antique_trunk",
+   "name": "antique trunk",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "antique trunk",
+   "shortcut": "at",
+   "image": "Env/Mansion/trunk2.png",
+   "short_name": "trunk"
+  },
+  {
+   "id": "chest_of_drawers",
+   "name": "chest of drawers",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "chest of drawers",
+   "shortcut": "dra",
+   "short_name": "shelving unit"
+  },
+  {
+   "id": "filing_cabinet",
+   "name": "filing cabinet",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "filing cabinet",
+   "shortcut": "cab",
+   "short_name": "cabinet",
+   "image": "Env/Hotel/filingcabinet1.png"
+  },
+  {
+   "id": "large_sack",
+   "name": "large sack",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "aliases": [
+    "stocking"
+   ],
+   "print_name": "stockinglarge sack",
+   "shortcut": "sac",
+   "short_name": "sack"
+  },
+  {
+   "id": "metal_crate",
+   "name": "metal crate",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "aliases": [
+    "giant",
+    "toy",
+    "box",
+    "toybox"
+   ],
+   "print_name": "giant toyboxmetal crate",
+   "shortcut": "mcr",
+   "short_name": "crate",
+   "image": "Env/Dungeon/crate1.jpg"
+  },
+  {
+   "id": "minibar",
+   "name": "minibar",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "aliases": [
+    "mini",
+    "bar"
+   ],
+   "print_name": "minibar",
+   "shortcut": "mi",
+   "image": "Env/Hotel/minibar1.png",
+   "short_name": "minibar"
+  },
+  {
+   "id": "ornate_trunk",
+   "name": "ornate trunk",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "ornate trunk",
+   "shortcut": "ot",
+   "image": "Env/Mansion/trunk2.png",
+   "short_name": "trunk"
+  },
+  {
+   "id": "pedestal",
+   "name": "pedestal",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "closed",
+    "not portable",
+    "not trappable"
+   ],
+   "adjectives_usually": [
+    "not openable",
+    "sandstone"
+   ],
+   "enums": {
+    "pedestal-lock": [
+     "fertile",
+     "parched",
+     "chilled"
+    ]
+   },
+   "fields": {
+    "paid": "number"
+   },
+   "numbers": {
+    "paid": 0
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "count": 12,
+   "aliases": [
+    "glass",
+    "dome",
+    "case",
+    "barrier"
+   ],
+   "print_name": "nurturing pedestal",
+   "shortcut": "ped",
+   "short_name": "pedestal"
+  },
+  {
+   "id": "safe",
+   "name": "safe",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "safe",
+   "shortcut": "saf",
+   "image": "Env/Hotel/safe1.jpg",
+   "short_name": "safe"
+  },
+  {
+   "id": "treasure_chest",
+   "name": "treasure chest",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "treasure chest",
+   "shortcut": "ch",
+   "image": "Env/MultiFloor/treasurechest1.jpg",
+   "short_name": "chest"
+  },
+  {
+   "id": "tree_stump_crate",
+   "name": "tree stump crate",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "tree stump crate",
+   "shortcut": "tsc",
+   "short_name": "crate",
+   "image": "Env/Forest/treestumpcrate1.png"
+  },
+  {
+   "id": "wardrobe",
+   "name": "wardrobe",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "print_name": "wardrobe",
+   "shortcut": "war",
+   "image": "Env/Hotel/wardrobe1.png",
+   "short_name": "wardrobe"
+  },
+  {
+   "id": "wooden_crate",
+   "name": "wooden crate",
+   "parent": "container",
+   "file": "Containers",
+   "adjectives": [
+    "openable",
+    "closed",
+    "not portable"
+   ],
+   "aliases": [
+    "giant",
+    "present"
+   ],
+   "print_name": "giant presentwooden crate",
+   "shortcut": "wcr",
+   "image": "Env/Dungeon/crate2.jpg",
+   "short_name": "crate"
+  },
+  {
+   "id": "crafting_table",
+   "name": "crafting-table",
+   "parent": "thing",
+   "file": "Crafting Table",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "charge": "number"
+   },
+   "aliases": [
+    "wooden bowl",
+    "bowl",
+    "dull bowl",
+    "with glowing bowl",
+    "glowing",
+    "table"
+   ],
+   "print_name": "with glowing bowldull bowl",
+   "shortcut": "crft",
+   "short_name": "crafting-table"
+  },
+  {
+   "id": "knife",
+   "name": "knife",
+   "parent": "thing",
+   "file": "Knife",
+   "adjectives_usually": [
+    "not portable"
+   ],
+   "fields": {
+    "charge": "number"
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "count": 1,
+   "aliases": [
+    "sharp"
+   ],
+   "print_name": "sharp knife (not glowing) (glowing)",
+   "shortcut": "kn",
+   "image": "Env/Hotel/knife1.png"
+  },
+  {
+   "id": "lake_monster",
+   "name": "lake monster",
+   "parent": "person",
+   "file": "Lake Monster",
+   "adjectives": [
+    "not portable"
+   ],
+   "adjectives_usually": [
+    "unintelligent",
+    "not lake-stalking"
+   ],
+   "fields": {
+    "swim-location": "number",
+    "m-state": "number",
+    "a-state": "number",
+    "p-state": "number",
+    "b-state": "number"
+   },
+   "numbers": {
+    "swim-location": 5,
+    "girth": 10
+   },
+   "flags": {
+    "icon-enabled": false,
+    "father material": true,
+    "egg-fathering": true,
+    "live": true
+   },
+   "count": 1,
+   "optional_adjectives": [
+    "lake-stalking",
+    "not lake-stalking"
+   ],
+   "print_name": "lake monster",
+   "shortcut": "lm"
+  },
+  {
+   "id": "mansion_statue",
+   "name": "mansion statue",
+   "parent": "thing",
+   "file": "Mansion Statues",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "charge": "number"
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "print_name": "statue (glowing) (not glowing)",
+   "shortcut": "sta"
+  },
+  {
+   "id": "divination_space",
+   "name": "divination-space",
+   "parent": "thing",
+   "file": "PC Monitor",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "charge": "number"
+   },
+   "numbers": {
+    "charge": -200
+   },
+   "print_name": "altar",
+   "shortcut": "dvs"
+  },
+  {
+   "id": "video_monitor",
+   "name": "video-monitor",
+   "parent": "thing",
+   "file": "PC Monitor",
+   "adjectives": [
+    "not portable"
+   ],
+   "adjectives_usually": [
+    "not recording-disgrace"
+   ],
+   "fields": {
+    "video-event": "text",
+    "video-caller": "thing",
+    "call-cooldown": "number",
+    "currentlyon": "number"
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "optional_adjectives": [
+    "recording-disgrace",
+    "not recording-disgrace"
+   ],
+   "shortcut": "mon",
+   "short_name": "monitor"
+  },
+  {
+   "id": "sewing_bench",
+   "name": "sewing bench",
+   "parent": "thing",
+   "file": "Sewing Bench",
+   "adjectives": [
+    "not portable"
+   ],
+   "flags": {
+    "immune to change": true
+   },
+   "print_name": "sewing bench",
+   "shortcut": "swb",
+   "image": "Env/School/sewingbench1.png"
+  },
+  {
+   "id": "stash",
+   "name": "stash",
+   "parent": "thing",
+   "file": "Stashes",
+   "adjectives": [
+    "not portable"
+   ],
+   "numbers": {
+    "girth": 4
+   },
+   "flags": {
+    "immune to change": true,
+    "egg-fathering": true,
+    "throater": true
+   },
+   "optional_adjectives": [
+    "unstashed"
+   ]
+  },
+  {
+   "id": "summoning_portal",
+   "name": "summoning portal",
+   "parent": "thing",
+   "file": "Summoning Portals",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "charge": "number",
+    "next-summon": "object",
+    "spawn-count": "number",
+    "reset-count": "number"
+   },
+   "numbers": {
+    "charge": 450,
+    "spawn-count": 0,
+    "reset-count": 0
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "aliases": [
+    "mirror",
+    "portal"
+   ],
+   "optional_adjectives": [
+    "active"
+   ],
+   "shortcut": "spo"
+  },
+  {
+   "id": "trophy",
+   "name": "trophy",
+   "parent": "thing",
+   "file": "Trophies",
+   "fields": {
+    "trophy-mode": "number"
+   },
+   "flags": {
+    "necessary-in-bag": false
+   },
+   "aliases": [
+    "trophy"
+   ],
+   "print_name": "trophy",
+   "image": "Env/School/trophy1.png"
+  },
+  {
+   "id": "warp_portal",
+   "name": "warp portal",
+   "parent": "thing",
+   "file": "Warp Portal",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+    "destination": "region"
+   },
+   "flags": {
+    "immune to change": true
+   },
+   "optional_adjectives": [
+    "next-portal-forbidden"
+   ],
+   "shortcut": "wpo",
+   "print_name": "warp portal",
+   "image": "Env/MultiFloor/portal1.jpg"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-extends SceneTree
+class_name TestSceneTree extends SceneTree
 ## Headless test runner. Run from the project folder:
 ##   godot --headless --path . --import          (once, so global class names are known)
 ##   godot --headless --path . -s res://tests/run_tests.gd
@@ -21,6 +21,8 @@ func _initialize() -> void:
 	test_traps()
 	test_monsters()
 	test_save_load()
+	test_item_catalog()
+	test_wardrobe()
 	test_fuzz()
 	print("")
 	print("%d checks passed, %d failed" % [passed, failed])
@@ -58,6 +60,7 @@ func register_systems(w: GameWorld) -> void:
 	w.monster_templates = DemoContent.monster_templates()
 	MonsterSystem.register(w)
 	TrapSystem.register(w)
+	Wardrobe.register(w)
 
 
 ## Small single-region world without monsters or traps.
@@ -630,6 +633,145 @@ func test_monsters() -> void:
 	check(not MonsterSystem._can_step(w, room, d), "monsters cannot step into a barrier room")
 
 
+func zones_text(w: GameWorld, it: ItemData) -> String:
+	return ",".join(Wardrobe.zones_of(w, it))
+
+
+func test_wardrobe() -> void:
+	begin("wardrobe")
+	var c := ItemCatalog.load_all()
+	var w := make_demo_world(9)
+	w.item_catalog = c
+	w.hp = 1000
+	var p := CommandParser.new()
+
+	var shirt := c.make_item(w, "shirt", "player")
+	var jacket := c.make_item(w, "jacket", "player")
+	var jeans := c.make_item(w, "jeans", "player")
+	var sneakers := c.make_item(w, "sneakers", "player")
+	var boots := c.make_item(w, "boots", "player")
+	var chain_top := c.make_item(w, "chainmail top", "player")
+	var dress := c.make_item(w, "ribbon dress", "player")
+	check(zones_text(w, shirt) == "torso" and zones_text(w, jeans) == "waist,legs", "zones by name: shirt, jeans")
+	check(zones_text(w, dress) == "torso,waist,legs" and zones_text(w, sneakers) == "feet", "zones by name: dress, sneakers")
+	check(zones_text(w, c.make_item(w, "sword", "player")) == "hands", "zones by group: equippables use the hands")
+	check(zones_text(w, c.make_item(w, "backpack of holding", "player")) == "back", "zones by group: bags go on the back")
+	check(not Wardrobe.is_wearable(w, c.make_item(w, "bottle", "player")), "a bottle is not wearable")
+
+	# layering: later items go on top, the outer layer blocks taking off the inner one
+	p.execute(w, "wear shirt")
+	p.execute(w, "put on jacket")
+	check(shirt.worn and jacket.worn, "wear and 'put on' both work")
+	check(Wardrobe.layer_of(w, shirt, "torso") == 1 and Wardrobe.layer_of(w, jacket, "torso") == 2, "layers follow the order of putting on")
+	msgs.clear()
+	p.execute(w, "worn")
+	check(said("Jacket") and said("Shirt (hidden)"), "a dense jacket hides the shirt in the list")
+	msgs.clear()
+	p.execute(w, "remove shirt")
+	check(shirt.worn and said("take off the jacket first"), "the jacket blocks removing the shirt")
+	msgs.clear()
+	p.execute(w, "drop jacket")
+	check(jacket.location == "player" and said("take it off first"), "worn items cannot be dropped")
+	msgs.clear()
+	p.execute(w, "examine jacket")
+	check(said("You are wearing it"), "examine mentions that it is worn")
+	msgs.clear()
+	p.execute(w, "inventory")
+	check(said("Jacket (worn)"), "inventory marks worn items")
+	p.execute(w, "take off jacket")
+	p.execute(w, "ziehe shirt aus")
+	check(not jacket.worn and not shirt.worn, "'take off' and German 'ziehe ... aus' work")
+	check(Wardrobe.layer_of(w, shirt, "torso") == 0, "layer is 0 when not worn")
+
+	# transparency: a sheer item does not hide what is below it
+	p.execute(w, "wear shirt")
+	p.execute(w, "wear chainmail top")
+	check(Wardrobe.transparency(w, chain_top) == "sheer" and Wardrobe.is_visible(w, shirt), "a sheer top does not hide the shirt")
+	p.execute(w, "remove chainmail top")
+	p.execute(w, "remove shirt")
+
+	# single-slot zones and hands capacity
+	p.execute(w, "wear sneakers")
+	msgs.clear()
+	p.execute(w, "wear boots")
+	check(sneakers.worn and not boots.worn and said("already wearing the sneakers"), "only one pair of shoes")
+	var swords: Array[ItemData] = []
+	for i in 3:
+		var sw := c.make_item(w, "sword", "player")
+		swords.append(sw)
+	for sw in swords:
+		msgs.clear()
+		w.try_action("wear", sw)      # by item: all three swords have the same name
+	check(Wardrobe.worn_in_zone(w, "hands").size() == 2, "two hands hold at most two items")
+
+	# not carried / not wearable / already worn
+	var hood := c.make_item(w, "hood", w.player_room)
+	msgs.clear()
+	p.execute(w, "wear hood")
+	check(not hood.worn and said("carrying it first"), "you have to carry it first")
+	var bottle := c.make_item(w, "bottle", "player")
+	msgs.clear()
+	p.execute(w, "wear bottle")
+	check(not bottle.worn and said("can't wear"), "non-clothing cannot be worn")
+	msgs.clear()
+	p.execute(w, "wear sneakers")
+	check(said("already wearing that"), "wearing something twice is refused")
+
+	# totally exclusive items need and block all body layers
+	for it in Wardrobe.worn_items(w):
+		it.worn = false
+		it.worn_seq = 0
+	check(Wardrobe._totally_exclusive(w, dress), "the ribbon dress is totally exclusive (from the data)")
+	p.execute(w, "wear shirt")
+	msgs.clear()
+	p.execute(w, "wear ribbon dress")
+	check(not dress.worn and said("take off the shirt first"), "an exclusive item needs an empty body")
+	p.execute(w, "remove shirt")
+	p.execute(w, "wear ribbon dress")
+	msgs.clear()
+	p.execute(w, "wear jeans")
+	check(dress.worn and not jeans.worn and said("leaves no room"), "an exclusive item leaves no room for others")
+	p.execute(w, "remove ribbon dress")
+
+	# defense and attack bonus from materials
+	for it in Wardrobe.worn_items(w):
+		it.worn = false
+		it.worn_seq = 0
+	check(Wardrobe.defense(w) == 0 and Wardrobe.attack_bonus(w) == 0, "nothing worn: no bonuses")
+	p.execute(w, "wear chainmail top")
+	check(Wardrobe.defense(w) == 2, "a metal top gives defense 2 (got %d)" % Wardrobe.defense(w))
+	p.execute(w, "wear boots")
+	check(Wardrobe.defense(w) == 3, "leather boots add 1 (got %d)" % Wardrobe.defense(w))
+	p.execute(w, "wear sword")
+	check(Wardrobe.attack_bonus(w) == 3, "a metal melee item gives attack bonus 3 (got %d)" % Wardrobe.attack_bonus(w))
+
+	# thieves cannot take worn items
+	var only_worn := make_demo_world(10)
+	only_worn.item_catalog = c
+	only_worn.hp = 100000
+	var t_shirt := c.make_item(only_worn, "shirt", "player")
+	CommandParser.new().execute(only_worn, "wear shirt")
+	var thief := MonsterSystem.create(only_worn, template("cutpurse"), only_worn.player_room)
+	thief.sleep = 0
+	thief.interested = true
+	for i in 80:
+		MonsterSystem._attack(only_worn, thief)
+	check(t_shirt.worn and t_shirt.location == "player" and thief.scared == 0, "a thief cannot snatch a worn shirt")
+
+	# save and load keep what is worn, in order
+	var w2 := GameWorld.new()
+	register_systems(w2)
+	w2.item_catalog = c
+	p.execute(w, "wear sneakers")
+	var parsed = JSON.parse_string(JSON.stringify(SaveGame.capture(w, "Demo (neutral)", 1)))
+	check(SaveGame.restore(w2, RoomPiece.load_json("res://data/demo_region.json"), parsed), "restore with worn items")
+	var same := true
+	for it in Wardrobe.worn_items(w):
+		same = same and w2.items.has(it.id) and w2.items[it.id].worn and w2.items[it.id].worn_seq == it.worn_seq
+	check(same and Wardrobe.worn_items(w2).size() == Wardrobe.worn_items(w).size(), "worn items and their order survive save and load")
+	check(w2.wear_counter == w.wear_counter, "the wear counter survives")
+
+
 func snapshot(w: GameWorld) -> Dictionary:
 	var items := {}
 	for it: ItemData in w.items.values():
@@ -697,6 +839,64 @@ func test_save_load() -> void:
 	check(SaveGame.read("zz_does_not_exist").is_empty(), "missing slot gives an empty result")
 
 
+func test_item_catalog() -> void:
+	begin("item catalog")
+	var c := ItemCatalog.load_all()
+	check(c.kinds.size() > 300, "catalog has plenty of kinds (%d)" % c.kinds.size())
+	for g in ["Skirts", "Equippables", "Dresses", "Clothing", "Bags of Holding", "Drinks"]:
+		check(c.groups.has(g) and not c.groups[g].is_empty(), "group %s is loaded" % g)
+
+	var bad := 0
+	for k in c.kinds:
+		var chain := c.ancestors(k)
+		if chain.size() >= ItemCatalog.MAX_DEPTH or chain.has(k):
+			bad += 1
+		for a in c.aliases_of(k):
+			if a != a.to_lower():
+				bad += 1
+	check(bad == 0, "parent chains are acyclic and aliases are lower case (%d problems)" % bad)
+
+	# inheritance (values taken from the converted Inform sources)
+	check(c.has_kind("sword") and c.is_a("sword", "equippable") and c.is_a("sword", "clothing"), "sword -> equippable -> clothing")
+	check(",".join(c.ancestors("sword").slice(0, 3)) == "equippable,clothing,wearthing", "ancestor order is nearest first (%s)" % [c.ancestors("sword")])
+	check(c.number("sword", "default-soak-limit") == 5, "a number is inherited from the nearest ancestor (equippable: 5, not clothing: 10)")
+	check(c.number("clothing", "default-soak-limit") == 10, "the base kind keeps its own value")
+	check(c.number("miniskirt", "skirt-length") == 4 and c.number("skirt", "skirt-length") == 5, "a specific value overrides the inherited one")
+	check(c.field_names("sword").has("charge"), "number fields are listed")
+	check(c.has_adjective("sword", "metal") and c.has_adjective("sword", "dense"), "own and inherited adjectives")
+	check(c.enum_values("sword", "clothing-material").has("metal"), "enumerated properties are inherited")
+	check(c.number("can", "doses") == 1, "numbers on a concrete kind")
+	check(not c.concrete_kinds().is_empty(), "concrete kinds exist")
+	check(c.number("no such kind", "x", 7) == 7 and not c.flag("no such kind", "x") and c.ancestors("no such kind").is_empty(), "unknown kinds fall back to defaults")
+	check(c.find_by_word("sword").has("sword"), "find_by_word finds kinds by name")
+
+	# explicit words must not appear anywhere in the exported names
+	var leaks: Array[String] = []
+	for k in c.kinds:
+		var text := JSON.stringify(c.kinds[k]).to_lower()
+		for word in ["fuck", "slut", "dildo", "diaper", "semen", "condom", "tentacle", "bondage"]:
+			if text.contains(word):
+				leaks.append("%s:%s" % [k, word])
+	check(leaks.is_empty(), "no explicit words in the exported data (%s)" % [leaks.slice(0, 5)])
+
+	# creating items, typing their names, save/load keeps the kind
+	var w := make_demo_world(8)
+	w.item_catalog = c
+	var sword := c.make_item(w, "sword", w.player_room)
+	check(sword != null and sword.kind == "sword" and sword.display_name != "", "make_item creates a thing of the kind")
+	check(c.make_item(w, "no such kind", "player") == null, "make_item refuses unknown kinds")
+	var p := CommandParser.new()
+	p.execute(w, "take sword")
+	check(sword.location == "player", "catalog items can be taken by their typed word")
+	var data := SaveGame.capture(w, "Demo (neutral)", 1)
+	var parsed = JSON.parse_string(JSON.stringify(data))
+	var w2 := GameWorld.new()
+	register_systems(w2)
+	var pieces := RoomPiece.load_json("res://data/demo_region.json")
+	check(SaveGame.restore(w2, pieces, parsed), "restore with catalog items")
+	check(w2.items.has(sword.id) and w2.items[sword.id].kind == "sword", "the kind of an item survives save and load")
+
+
 func check_invariants(w: GameWorld, label: String) -> void:
 	check(w.rooms.has(w.player_room), "%s: player is in a real room" % label)
 	check(w.hp <= w.max_hp and w.stun >= 0 and w.poison >= 0, "%s: sane player values" % label)
@@ -708,24 +908,37 @@ func check_invariants(w: GameWorld, label: String) -> void:
 		check(loc == "player" or w.rooms.has(loc) or w.items.has(loc), "%s: item %s has a valid location (%s)" % [label, it.id, loc])
 	for m in w.monsters:
 		check(w.rooms.has(m.location) and w.items.has(m.id), "%s: monster %s is on the map" % [label, m.id])
+	if w.item_catalog != null:
+		var seqs := {}
+		for it in Wardrobe.worn_items(w):
+			check(it.location == "player", "%s: worn item %s is carried" % [label, it.id])
+			check(not seqs.has(it.worn_seq), "%s: worn order is unique" % label)
+			seqs[it.worn_seq] = true
+		for z in Wardrobe.CAPACITY:
+			check(Wardrobe.worn_in_zone(w, z).size() <= int(Wardrobe.CAPACITY[z]), "%s: capacity of %s respected" % [label, z])
+		for z in Wardrobe.LAYERED:
+			check(Wardrobe.worn_in_zone(w, z).size() <= Wardrobe.MAX_LAYERS, "%s: layers in %s limited" % [label, z])
 
 
 func test_fuzz() -> void:
 	begin("random play (invariants)")
 	var verbs := ["north", "east", "south", "west", "up", "down", "look", "wait", "map", "inventory", "flee", "portal",
-		"portal hotel", "portal dungeon", "take", "open", "use", "attack", "drop", "examine"]
+		"portal hotel", "portal dungeon", "take", "open", "use", "attack", "drop", "examine", "wear", "remove", "worn"]
 	for s in 4:
 		var w := make_universe(200 + s)
 		var p := CommandParser.new()
 		var rn := RandomNumberGenerator.new()
 		rn.seed = 900 + s
+		w.item_catalog = ItemCatalog.load_all()
+		for kind_name in ["shirt", "jacket", "jeans", "sneakers", "boots", "sword", "tanto", "hood", "dress", "chainmail top", "ribbon dress", "backpack of holding"]:
+			w.item_catalog.make_item(w, kind_name, "player")
 		var steps := 0
 		for i in 400:
 			if w.game_over:
 				break
 			steps += 1
 			var verb: String = verbs[rn.randi_range(0, verbs.size() - 1)]
-			if ["take", "open", "use", "attack", "drop", "examine"].has(verb):
+			if ["take", "open", "use", "attack", "drop", "examine", "wear", "remove"].has(verb):
 				var vis := w.visible_items()
 				if not vis.is_empty():
 					verb += " " + vis[rn.randi_range(0, vis.size() - 1)].display_name.to_lower()

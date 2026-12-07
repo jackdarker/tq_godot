@@ -1,0 +1,138 @@
+{
+ "groups": {
+  "Objects": {
+   "file": "objects.json",
+   "kinds": 25,
+   "files": 34,
+   "excluded": 5,
+   "kinds_filtered": 0
+  },
+  "Clothing": {
+   "file": "clothing.json",
+   "kinds": 7,
+   "files": 17,
+   "excluded": 3,
+   "kinds_filtered": 0
+  },
+  "Equippables": {
+   "file": "equippables.json",
+   "kinds": 11,
+   "files": 18,
+   "excluded": 7,
+   "kinds_filtered": 4
+  },
+  "Bags of Holding": {
+   "file": "bags_of_holding.json",
+   "kinds": 10,
+   "files": 8,
+   "excluded": 5,
+   "kinds_filtered": 1
+  },
+  "Collectibles": {
+   "file": "collectibles.json",
+   "kinds": 14,
+   "files": 9,
+   "excluded": 2,
+   "kinds_filtered": 0
+  },
+  "Consumables": {
+   "file": "consumables.json",
+   "kinds": 10,
+   "files": 9,
+   "excluded": 1,
+   "kinds_filtered": 0
+  },
+  "Crafting": {
+   "file": "crafting.json",
+   "kinds": 16,
+   "files": 3,
+   "excluded": 0,
+   "kinds_filtered": 0
+  },
+  "Drinks": {
+   "file": "drinks.json",
+   "kinds": 7,
+   "files": 6,
+   "excluded": 0,
+   "kinds_filtered": 1
+  },
+  "Food": {
+   "file": "food.json",
+   "kinds": 10,
+   "files": 11,
+   "excluded": 0,
+   "kinds_filtered": 0
+  },
+  "Furniture": {
+   "file": "furniture.json",
+   "kinds": 16,
+   "files": 14,
+   "excluded": 2,
+   "kinds_filtered": 0
+  },
+  "Accessories": {
+   "file": "accessories.json",
+   "kinds": 9,
+   "files": 5,
+   "excluded": 8,
+   "kinds_filtered": 2
+  },
+  "Skirts": {
+   "file": "skirts.json",
+   "kinds": 16,
+   "files": 1,
+   "excluded": 0,
+   "kinds_filtered": 1
+  },
+  "Trousers": {
+   "file": "trousers.json",
+   "kinds": 9,
+   "files": 2,
+   "excluded": 0,
+   "kinds_filtered": 4
+  },
+  "Shoes": {
+   "file": "shoes.json",
+   "kinds": 18,
+   "files": 16,
+   "excluded": 3,
+   "kinds_filtered": 1
+  },
+  "Headgear": {
+   "file": "headgear.json",
+   "kinds": 22,
+   "files": 31,
+   "excluded": 5,
+   "kinds_filtered": 3
+  },
+  "Stockings": {
+   "file": "stockings.json",
+   "kinds": 12,
+   "files": 1,
+   "excluded": 0,
+   "kinds_filtered": 0
+  },
+  "Dresses": {
+   "file": "dresses.json",
+   "kinds": 86,
+   "files": 43,
+   "excluded": 8,
+   "kinds_filtered": 47
+  },
+  "Corsets": {
+   "file": "corsets.json",
+   "kinds": 2,
+   "files": 2,
+   "excluded": 0,
+   "kinds_filtered": 0
+  },
+  "Belts Suspenders": {
+   "file": "belts_suspenders.json",
+   "kinds": 5,
+   "files": 1,
+   "excluded": 0,
+   "kinds_filtered": 2
+  }
+ },
+ "excluded_files": 49
+}

@@ -154,6 +154,8 @@ static func _examine(ctx: Dictionary) -> bool:
 	var s := it.description
 	if it is MonsterInstance:
 		s += " " + (it as MonsterInstance).status_text()
+	if it.worn:
+		s += " You are wearing it."
 	if it.is_container:
 		if it.is_open:
 			var inside := w.items_at(it.id)
@@ -182,6 +184,10 @@ static func _take_check(ctx: Dictionary) -> bool:
 
 
 static func _drop_check(ctx: Dictionary) -> bool:
+	if ctx["noun"].worn:
+		ctx["world"].say("You would have to take it off first.")
+		ctx["free"] = true
+		return true
 	if ctx["noun"].location != "player":
 		ctx["world"].say("You aren't carrying that.")
 		return true
@@ -303,7 +309,7 @@ static func _inventory(ctx: Dictionary) -> bool:
 	else:
 		var names: Array[String] = []
 		for i in inv:
-			names.append(i.display_name)
+			names.append(i.display_name + (" (worn)" if i.worn else ""))
 		w.say("You are carrying: " + ", ".join(names) + ".")
 	return false
 

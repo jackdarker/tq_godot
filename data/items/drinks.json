@@ -1,0 +1,114 @@
+{
+ "group": "Drinks",
+ "files": [
+  "Bottles",
+  "Cans",
+  "Dispensers",
+  "Drink Effects",
+  "Drinks Framework",
+  "Vessels"
+ ],
+ "kinds": [
+  {
+   "id": "bottle",
+   "name": "bottle",
+   "parent": "thing",
+   "file": "Bottles",
+   "adjectives_usually": [
+	"boring-origin",
+	"unsure",
+    "bland"
+   ],
+   "fields": {
+	"doses": "number",
+	"max-doses": "number",
+	"fill-colour": "drink-colour"
+   },
+   "flags": {
+	"drink themed": true,
+	"ingredient": true,
+	"basic loot": false
+   }
+  },
+  {
+   "id": "can",
+   "name": "can",
+   "parent": "bottle",
+   "file": "Cans",
+   "adjectives_usually": [
+    "sure"
+   ],
+   "numbers": {
+	"doses": 1,
+	"max-doses": 1
+   },
+   "count": 30,
+   "print_name": "giant extra large large can",
+   "shortcut": "can",
+   "image": "Items/Accessories/Vessels/can1.png",
+   "short_name": "can"
+  },
+  {
+   "id": "bucket",
+   "name": "bucket",
+   "parent": "dispenser",
+   "file": "Dispensers",
+   "image": "Env/Forest/bucket1.png",
+   "print_name": "empty bucket",
+   "short_name": "bucket"
+  },
+  {
+   "id": "dispenser",
+   "name": "dispenser",
+   "parent": "thing",
+   "file": "Dispensers",
+   "adjectives": [
+    "not portable"
+   ],
+   "fields": {
+	"doses": "number",
+	"fill-colour": "drink-colour"
+   },
+   "flags": {
+	"known-potion": false
+   }
+  },
+  {
+   "id": "tank",
+   "name": "tank",
+   "parent": "dispenser",
+   "file": "Dispensers",
+   "image": "Env/Dungeon/tank1.png",
+   "print_name": "empty tank"
+  },
+  {
+   "id": "vessel",
+   "name": "vessel",
+   "parent": "bottle",
+   "file": "Vessels",
+   "enums": {
+	"vessel-top-type": [
+	 "tight topped",
+	 "open topped",
+     "lid topped"
+	]
+   },
+   "numbers": {
+	"initial outrage": 0,
+	"initial cringe": 0,
+	"doses": 0,
+	"wornarmsrequired": 1
+   }
+  },
+  {
+   "id": "waitress_vessel",
+   "name": "waitress vessel",
+   "parent": "vessel",
+   "file": "Vessels",
+   "flags": {
+	"party themed": true,
+	"pink themed": true
+   }
+  }
+ ]
+}

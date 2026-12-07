@@ -105,6 +105,7 @@ func _new_game(seed_in: int) -> void:
 	input.editable = true
 	world = GameWorld.new()
 	world.rng.seed = seed_in
+	world.item_catalog = ItemCatalog.load_all()
 	_wire(world)
 
 	var cfg: Dictionary = REGIONS[region_key]
@@ -145,6 +146,7 @@ func _new_game(seed_in: int) -> void:
 	world.monster_templates = DemoContent.monster_templates()
 	MonsterSystem.register(world)
 	TrapSystem.register(world)
+	Wardrobe.register(world)
 	DemoContent.populate(world)
 	DemoContent.spawn_monsters(world)
 
@@ -186,6 +188,7 @@ func _load_game(slot: String) -> void:
 		return
 	var cfg: Dictionary = REGIONS[key]
 	var w := GameWorld.new()
+	w.item_catalog = ItemCatalog.load_all()
 	_wire(w)
 	var pieces: Array[RoomPiece] = []
 	if cfg.get("universe", false):
@@ -198,6 +201,7 @@ func _load_game(slot: String) -> void:
 	w.monster_templates = DemoContent.monster_templates()
 	MonsterSystem.register(w)
 	TrapSystem.register(w)
+	Wardrobe.register(w)
 	if not SaveGame.restore(w, pieces, data):
 		_print("[color=red]The save file is damaged and could not be restored.[/color]")
 		return

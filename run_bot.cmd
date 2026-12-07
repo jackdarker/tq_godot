@@ -1,0 +1,1 @@
+C:\Programs\Godot_v4.5.1-stable_win64.exe\Godot_v4.5.1-stable_win64.exe --headless --path . -s res://tests/balance_bot.gd -- games=200 turns=600 seed=1

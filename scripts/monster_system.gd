@@ -240,6 +240,7 @@ static func _attack(w: GameWorld, m: MonsterInstance) -> void:
 		if m.data.steals and _steal(w, m):
 			return
 		var dmg := maxi(1, int(m.difficulty / 3.0) + w.rng.randi_range(0, 2)) + m.data.power
+		dmg = maxi(1, dmg - Wardrobe.defense(w))
 		w.hp -= dmg
 		w.say("[color=orange]%s hits you! (-%d)[/color]" % [_cap(m.nom()), dmg])
 	else:
@@ -248,7 +249,10 @@ static func _attack(w: GameWorld, m: MonsterInstance) -> void:
 
 ## Thief: takes a random carried item (it keeps it until defeated) and runs away.
 static func _steal(w: GameWorld, m: MonsterInstance) -> bool:
-	var carried := w.items_at("player")
+	var carried: Array[ItemData] = []
+	for it in w.items_at("player"):
+		if not it.worn:               # worn items cannot be snatched
+			carried.append(it)
 	if carried.is_empty():
 		return false
 	var it: ItemData = carried[w.rng.randi_range(0, carried.size() - 1)]
@@ -272,7 +276,7 @@ static func _attack_carry(ctx: Dictionary) -> bool:
 	var m: MonsterInstance = ctx["noun"]
 	m.sleep = 0                          # attacks wake it up
 	if w.rng.randi_range(1, 100) <= PLAYER_HIT_CHANCE:
-		var dmg := maxi(1, 4 + w.rng.randi_range(0, 4) - int(m.difficulty / 4.0) - m.data.armor)
+		var dmg := maxi(1, 4 + w.rng.randi_range(0, 4) - int(m.difficulty / 4.0) - m.data.armor + Wardrobe.attack_bonus(w))
 		m.health -= dmg
 		if m.health <= 0:
 			m.alive = false
