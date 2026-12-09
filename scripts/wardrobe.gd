@@ -66,20 +66,28 @@ static func is_wearable(w: GameWorld, it: ItemData) -> bool:
 			and not zones_of(w, it).is_empty()
 
 
-static func zones_of(w: GameWorld, it: ItemData) -> Array[String]:
+## Zones a kind of item covers, without needing an item (used for spawning). Empty = not wearable.
+static func zones_for_kind(cat: ItemCatalog, kind_name: String) -> Array[String]:
 	var out: Array[String] = []
-	if w.item_catalog == null or it.kind == "" or not w.item_catalog.is_a(it.kind, "clothing"):
+	if cat == null or kind_name == "" or not cat.is_a(kind_name, "clothing"):
 		return out
-	var tokens := _tokens(it.kind)
+	var tokens := _tokens(kind_name)
 	for rule in NAME_RULES:
 		for word in rule[1]:
 			if tokens.has(word):
 				for z in rule[0]:
 					out.append(z)
 				return out
-	for z in GROUP_DEFAULT.get(w.item_catalog.group_of(it.kind), []):
+	for z in GROUP_DEFAULT.get(cat.group_of(kind_name), []):
 		out.append(z)
 	return out
+
+
+static func zones_of(w: GameWorld, it: ItemData) -> Array[String]:
+	if it.kind == "":
+		var none: Array[String] = []
+		return none
+	return zones_for_kind(w.item_catalog, it.kind)
 
 
 static func worn_items(w: GameWorld) -> Array[ItemData]:

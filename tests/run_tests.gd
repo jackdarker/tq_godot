@@ -1,4 +1,4 @@
-class_name TestSceneTree extends SceneTree
+extends SceneTree
 ## Headless test runner. Run from the project folder:
 ##   godot --headless --path . --import          (once, so global class names are known)
 ##   godot --headless --path . -s res://tests/run_tests.gd
@@ -23,6 +23,7 @@ func _initialize() -> void:
 	test_save_load()
 	test_item_catalog()
 	test_wardrobe()
+	test_ui_logic()
 	test_fuzz()
 	print("")
 	print("%d checks passed, %d failed" % [passed, failed])
@@ -95,6 +96,7 @@ func make_universe(seed_value: int) -> GameWorld:
 	w.apply_links(ub.links)
 	w.setup_portals(ub.portals)
 	register_systems(w)
+	w.item_catalog = ItemCatalog.load_all()
 	DemoContent.populate(w)
 	DemoContent.spawn_monsters(w)
 	wire(w)
@@ -885,6 +887,13 @@ func test_item_catalog() -> void:
 	var sword := c.make_item(w, "sword", w.player_room)
 	check(sword != null and sword.kind == "sword" and sword.display_name != "", "make_item creates a thing of the kind")
 	check(c.make_item(w, "no such kind", "player") == null, "make_item refuses unknown kinds")
+	var ribbons := c.make_item(w, "ribbon dress", "player")
+	check(ribbons.display_name != "Ribbon dress", "this item has a short name that differs from its kind name (%s)" % ribbons.display_name)
+	check(w.find_item(["ribbon", "dress"]) == ribbons, "an item can be addressed by the words of its kind name")
+	var short_words: Array[String] = []
+	for sw in ribbons.display_name.to_lower().split(" ", false):
+		short_words.append(sw)
+	check(w.find_item(short_words) == ribbons, "and by the words of its short name")
 	var p := CommandParser.new()
 	p.execute(w, "take sword")
 	check(sword.location == "player", "catalog items can be taken by their typed word")
@@ -895,6 +904,186 @@ func test_item_catalog() -> void:
 	var pieces := RoomPiece.load_json("res://data/demo_region.json")
 	check(SaveGame.restore(w2, pieces, parsed), "restore with catalog items")
 	check(w2.items.has(sword.id) and w2.items[sword.id].kind == "sword", "the kind of an item survives save and load")
+
+	# the world contains clothing and equipment to find
+	var uw := make_universe(4)
+	check(uw.items.has("starter_chest"), "a wardrobe chest waits in the first room")
+	var inside: Array[String] = []
+	for it in uw.items_at("starter_chest"):
+		inside.append(it.kind)
+	check(inside.has("shirt") and inside.has("jacket") and inside.has("jeans") and inside.has("sword"), "the wardrobe chest holds a basic outfit and a sword (%s)" % [inside])
+	var wearables := 0
+	for it: ItemData in uw.items.values():
+		if it.kind != "" and Wardrobe.is_wearable(uw, it):
+			wearables += 1
+	check(wearables > 8, "clothing and equipment are spread through the world (%d wearable items)" % wearables)
+
+
+func test_ui_logic() -> void:
+	begin("ui logic")
+	# keys
+	check(UiActions.command_for_key(KEY_UP) == "go:north" and UiActions.command_for_key(KEY_W) == "go:north", "arrow up and W go north")
+	check(UiActions.command_for_key(KEY_LEFT) == "go:west" and UiActions.command_for_key(KEY_D) == "go:east", "arrow left goes west, D east")
+	check(UiActions.command_for_key(KEY_R) == "go:up" and UiActions.command_for_key(KEY_F) == "go:down", "R and F go up and down")
+	check(UiActions.command_for_key(KEY_SPACE) == "wait" and UiActions.command_for_key(KEY_X) == "flee", "space waits, X flees")
+	check(UiActions.command_for_key(KEY_1) == "here:1" and UiActions.command_for_key(KEY_9) == "here:9", "number keys act on things here")
+	check(UiActions.command_for_key(KEY_F1) == "portal:1" and UiActions.command_for_key(KEY_F4) == "portal:4", "F1-F4 pick portal destinations")
+	check(UiActions.command_for_key(KEY_Z) == "", "unused keys do nothing")
+	for k in UiActions.KEYMAP:
+		var cmd: String = UiActions.KEYMAP[k]
+		check(cmd != "", "every mapped key has a command")
+		if cmd.begins_with("go:"):
+			check(Dirs.parse(cmd.substr(3)) != 0, "'%s' names a real direction" % cmd)
+	check(UiActions.HELP_TEXT.contains("F5") and UiActions.HELP_TEXT.contains("Space"), "help text lists keys")
+
+	# icon data
+	check(IconFactory.validate().is_empty(), "icon data is valid (%s)" % [IconFactory.validate()])
+	var known := IconFactory.shapes()
+	check(known.size() >= 25, "plenty of icon shapes (%d)" % known.size())
+	var w := make_demo_world(11)
+	w.item_catalog = ItemCatalog.load_all()
+	var unknown: Array[String] = []
+	var seen := {}
+	for k in w.item_catalog.kinds:
+		var it := w.item_catalog.make_item(w, k, "player")
+		var shape := IconFactory.shape_of(w, it)
+		seen[shape] = true
+		if not known.has(shape):
+			unknown.append("%s:%s" % [k, shape])
+		var col := IconFactory.color_of(w, it)
+		check(col.a > 0.0, "kind %s has a visible colour" % k)
+	check(unknown.is_empty(), "every catalog kind gets a known icon shape (%s)" % [unknown.slice(0, 5)])
+	for shape in ["shirt", "pants", "skirt", "dress", "boot", "hat", "backpack", "blade"]:
+		check(seen.has(shape), "some catalog kind is drawn as '%s'" % shape)
+	for loot in LootCatalog.kinds():
+		var li := LootCatalog.make(w, loot, "player")
+		check(IconFactory.shape_of(w, li) == IconFactory.LOOT_SHAPES[loot], "loot '%s' has its own shape" % loot)
+	var room := w.player_room
+	for t in DemoContent.monster_templates():
+		var mon := MonsterSystem.create(w, t, room)
+		check(IconFactory.shape_of(w, mon) == "monster", "monster %s is drawn as a monster" % t.id)
+	check(IconFactory.color_of(w, MonsterSystem.create(w, template("guard"), room)) != IconFactory.color_of(w, MonsterSystem.create(w, template("cat"), room)), "hostile and peaceful monsters differ in colour")
+	check(IconFactory.shape_of(w, make_trap(w, "dart", room, TrapData.Trigger.CLICK)) == "trap", "traps have an icon")
+	check(IconFactory.shape_of(w, make_chest(w, room, "ui_chest0")) == "chest", "containers are chests")
+	var special := ItemData.new()
+	special.id = "big_red_button"
+	check(IconFactory.shape_of(w, special) == "button", "the capsule button")
+	special = ItemData.new()
+	special.id = "portal_dungeon"
+	check(IconFactory.shape_of(w, special) == "portal", "portals")
+	special = ItemData.new()
+	special.id = "lantern"
+	check(IconFactory.shape_of(w, special) == "lantern", "the lantern")
+
+	# paper doll layout
+	var area := Vector2(300, 400)
+	var rects := DollView.zone_rects(area)
+	var all: Array[Rect2] = []
+	for z in Wardrobe.ZONE_ORDER:
+		check(rects.has(z), "doll has a slot for zone %s" % z)
+		for r in rects[z]:
+			check(Rect2(Vector2.ZERO, area).encloses(r), "slot of %s lies inside the doll area" % z)
+			all.append(r)
+	for i in all.size():
+		for j in range(i + 1, all.size()):
+			check(not all[i].intersects(all[j]), "doll slots %d and %d do not overlap" % [i, j])
+	for z in Wardrobe.CAPACITY:
+		check(rects[z].size() == int(Wardrobe.CAPACITY[z]), "slot count of %s matches the wardrobe capacity" % z)
+	for z in Wardrobe.LAYERED:
+		check(rects[z].size() == 1, "layered zone %s has one stacked slot" % z)
+
+	# rows in the Here list
+	var w2 := make_demo_world(12)
+	var start := w2.player_room
+	var guard := MonsterSystem.create(w2, template("guard"), start)
+	guard.interested = true
+	guard.sleep = 0
+	var cat := MonsterSystem.create(w2, template("cat"), start)
+	var chest := make_chest(w2, start, "ui_chest")
+	var gem := LootCatalog.make(w2, "gem", chest.id)
+	var coins := LootCatalog.make(w2, "coins", start)
+	var button := ItemData.new()
+	button.id = "big_red_button"
+	button.display_name = "Big Red Button"
+	button.portable = false
+	button.location = start
+	w2.add_item(button)
+	var entries := UiActions.room_entries(w2)
+	check(entries[0]["item"] is MonsterInstance and entries[1]["item"] is MonsterInstance, "monsters are listed first")
+	check(entries[2]["item"] == chest, "then containers")
+	var prim := {}
+	for e in entries:
+		prim[e["item"]] = e["primary"]["cmd"]
+	check(prim[guard] == "attack" and prim[cat] == "examine", "hostile monsters are attacked, peaceful ones looked at")
+	check(prim[chest] == "open" and prim[coins] == "take" and prim[button] == "push", "primary actions: open, take, push")
+	check(not prim.has(gem), "the contents of a closed container are not listed")
+	UiActions.run(w2, "open", chest)
+	entries = UiActions.room_entries(w2)
+	var gem_entry := {}
+	for e in entries:
+		if e["item"] == gem:
+			gem_entry = e
+	check(not gem_entry.is_empty() and gem_entry["indent"] == 1 and gem_entry["primary"]["cmd"] == "take", "contents of an open container are listed indented with Take")
+	check(UiActions.primary_for(chest)["cmd"] == "examine", "an open container is only looked at")
+	UiActions.run(w2, "take", coins)
+	check(coins.location == "player", "running 'take' picks the item up")
+
+	# movement and wait through the UI logic
+	var avail := UiActions.move_available(w2)
+	for d in Dirs.ALL_EXITS:
+		check(avail[d] == w2.current_room().exits.has(d), "move_available matches the exits (%s)" % Dirs.label(d))
+	var d0 := first_exit(w2, w2.player_room)
+	var dest: String = w2.current_room().exits[d0]
+	UiActions.run(w2, "go:" + Dirs.label(d0))
+	check(w2.player_room == dest, "a go command moves the player")
+	var turn_before := w2.turn
+	UiActions.run(w2, "wait")
+	check(w2.turn == turn_before + 1, "wait costs a turn")
+	check(not UiActions.foes_here(w2).is_empty() == (MonsterSystem.dangerous_count(w2, w2.player_room) > 0), "foes_here agrees with the danger count")
+
+	# actions on carried items
+	var w3 := make_demo_world(13)
+	w3.item_catalog = ItemCatalog.load_all()
+	var herb := LootCatalog.make(w3, "herb", "player")
+	var shirt := w3.item_catalog.make_item(w3, "shirt", "player")
+	var plain := ItemData.new()
+	plain.id = "ui_plain"
+	plain.display_name = "Plain Thing"
+	plain.location = "player"
+	w3.add_item(plain)
+	check(UiActions.default_action(w3, herb) == "use" and UiActions.default_action(w3, shirt) == "wear" and UiActions.default_action(w3, plain) == "examine", "default actions: use, wear, examine")
+	var acts := UiActions.item_actions(w3, shirt)
+	var cmds: Array[String] = []
+	for a in acts:
+		cmds.append(a["cmd"])
+	check(",".join(cmds) == "examine,wear,drop", "a wearable shirt offers examine, wear, drop (got %s)" % [cmds])
+	UiActions.run(w3, "wear", shirt)
+	check(shirt.worn and UiActions.default_action(w3, shirt) == "remove", "after wearing, the default action is to take it off")
+	for a in UiActions.item_actions(w3, shirt):
+		if a["cmd"] == "drop":
+			check(not a["enabled"], "a worn item cannot be dropped")
+		if a["cmd"] == "remove":
+			check(a["enabled"], "a worn item can be taken off")
+	var herb_cmds: Array[String] = []
+	for a in UiActions.item_actions(w3, herb):
+		herb_cmds.append(a["cmd"])
+	check(herb_cmds.has("use") and not herb_cmds.has("wear"), "a herb can be used but not worn")
+
+	# portals and status
+	var u := make_universe(21)
+	u.teleport("Dungeon10")
+	var choices := UiActions.portal_choices(u)
+	check(not choices.is_empty() and str(choices[0]["word"]) != "", "the portal room offers destinations with keywords")
+	var before_room := u.player_room
+	UiActions.run(u, "portal", null, "school")
+	check(u.current_room().region == "School" and u.player_room != before_room, "choosing the school portal travels there")
+	u.teleport("Dungeon12")
+	check(UiActions.portal_choices(u).is_empty(), "no portal choices away from a portal room")
+	u.stun = 2
+	u.poison = 3
+	u.confused = 4
+	var effects := ",".join(UiActions.status_effects(u))
+	check(effects.contains("Stuck") and effects.contains("Poisoned") and effects.contains("Confused"), "status effects are listed (%s)" % effects)
 
 
 func check_invariants(w: GameWorld, label: String) -> void:

@@ -33,52 +33,55 @@ import convert_rooms as rooms   # reuse the Inform tokenizer (comments, strings,
 GROUPS = [
     "Objects", "Clothing", "Equippables", "Bags of Holding", "Collectibles", "Consumables",
     "Crafting", "Drinks", "Food", "Furniture", "Accessories", "Skirts", "Trousers", "Shoes",
-    "Headgear", "Stockings", "Dresses", "Corsets", "Belts Suspenders",
+    "Headgear", "Stockings", "Dresses", "Corsets", "Belts Suspenders","Knickers","Piercings Modules"
 ]
+#TODO needs framework: "Bondage","Bra","Sex Toys","Tattoos"
+#TODO "Action","Every Turn","Fetish Settings","Miscellaneous Backend","Miscellaneous Frontend","Monster","Player","Player Description","TQ only Stuff"
+#TODO ad to catalog "Traps"
 
 # Files containing any of these words (lower case) are not converted.
-EXCLUDE_KEYWORDS = [
-    "sex", "fetish", "bondage", "piercing", "tattoo", "slut", "cum", "fuck", "diaper", "baby",
+EXCLUDE_KEYWORDS = ["NONE"]
+"""    "sex", "fetish", "bondage", "piercing", "tattoo", "slut", "cum", "fuck", "diaper", "baby",
     "childish", "bib", "gape", "condom", "lubric", "collar", "dominat", "dildo", "gloryhole",
     "tentacle", "breeder", "slimegirl", "soiled", "orifice", "imprint", "nintendoll",
     "airhancer", "hot tub", "pink sphere", "whip", "puppy", "kitty", "pom pom", "stuffies",
-]
+]"""
 
 # Names (kinds, adjectives, enum values, fields, numbers, flags, aliases, printed names) that contain one of
 # these WORDS are not exported. Kinds with such a name, or whose parent kind has one, are dropped completely.
-EXPLICIT_TOKENS = {
-    "sex", "sexual", "semen", "cum", "cumslut", "cumdumpster", "fuck", "fuckable", "fucking", "fuckdoll",
+EXPLICIT_TOKENS = {"NONE"}
+"""    "sex", "sexual", "semen", "cum", "cumslut", "cumdumpster", "fuck", "fuckable", "fucking", "fuckdoll",
     "anal", "vagina", "vaginal", "vagina-plugging", "orgasm", "orgasms", "condom", "condoms", "dildo",
     "dildos", "diaper", "diapers", "urine", "bladder", "rectum", "enema", "nipple", "nipples", "crotch",
     "ass", "assless", "butt", "titfuck", "bbc", "milk", "milking", "erection", "erections", "slut",
     "slutty", "sluts", "bondage", "bdsm", "gag", "gagged", "fetish", "sissifying", "sissy", "incontinence",
     "incontinent", "bsounding", "plug", "plugging", "lube", "lubricant", "masturbation", "penis", "cock",
     "pussy", "tits", "boobs", "breast-play", "orifice", "orifices", "baby", "babydoll", "infantilising",
-}
+}"""
 
 # Additional substring checks for compound words ("facefucker", "crybaby", "ringagged" ...).
-EXPLICIT_SUBSTRINGS = (
-    "fuck", "slut", "dildo", "diaper", "nappy", "nappies", "semen", "orgasm", "condom", "vagin", "nipple",
+EXPLICIT_SUBSTRINGS = ("NONE")
+"""    "fuck", "slut", "dildo", "diaper", "nappy", "nappies", "semen", "orgasm", "condom", "vagin", "nipple",
     "crotch", "sissy", "sissif", "bimbo", "boob", "tentacle", "whore", "stripper", "dominat", "submissive",
     "slave", "baby", "pregnan", "milking", "bondage", "fetish", "urine", "enema", "lube", "masturb",
     "erect", "incontinen", "bukkake", "ringag", "cumslut", "breeder",
-)
+)"""
 
 # Stricter checks that only apply to NAMES of kinds, printed names and short names (not to coverage
 # adjectives such as "belly exposing", which the clothing model needs).
-EXPLICIT_NAME_SUBSTRINGS = (
-    "exposing", "sexy", "schoolgirl", "sissies", "ahegao", "knocked", "fertility", "buttockless", "vibe",
+EXPLICIT_NAME_SUBSTRINGS = ("NONE")
+"""    "exposing", "sexy", "schoolgirl", "sissies", "ahegao", "knocked", "fertility", "buttockless", "vibe",
     "negligee", "birth control", "gender bender", "playdude", "high maintenance", "dark magician", "maternity",
     "handmaiden", "immodest", "hooker", "tramp", "naughty", "lipstick",
-)
+)"""
 # Slogan shirts ("... t-shirt", "... vest top" with several words in front) are dropped completely.
-SLOGAN_RE = re.compile(r"(?:\bt-shirt|\bvest top)$")
+SLOGAN_RE = re.compile(r"(?:\bNONEt-shirt|\bNONEvest top)$")
 
 NAME = r"[a-z0-9][a-z0-9' -]*?"
 ART = r"(?:an? |the )?"
 STR = r"(\x00\d+\x00)"
 
-KIND_RE = re.compile(rf"^{ART}({NAME}) is a kind of ({NAME})$")
+KIND_RE = re.compile(rf"^{ART}({NAME}) is a (?:kind of |)({NAME})$")
 USUALLY_RE = re.compile(rf"^{ART}({NAME}) (?:is|are) usually ([a-z0-9' ,-]+?(?: (?:or|and) [a-z0-9' -]+)*)$")
 CAN_BE_RE = re.compile(rf"^{ART}({NAME}) can be ([a-z0-9' ,-]+?(?: or [a-z0-9' -]+)?)(?: \(this is the ({NAME}) property\))?$")
 HAS_RE = re.compile(rf"^{ART}({NAME}) has an? ({NAME}) called ({NAME})$")
@@ -206,7 +209,7 @@ def parse_file(path: Path, kinds: dict, stats: dict):
     # Pass 1: kinds (so that later statements can tell kinds from other subjects)
     for s in sents:
         m = KIND_RE.match(s)
-        if m and m.group(2) not in ("value", "object", "number", "text", "list"):
+        if m and m.group(2) not in ("value", "object", "number", "text", "list","rulebook"):
             e = kind_entry(kinds, m.group(1), file)
             e["parent"] = m.group(2)
             stats["kinds"] += 1
@@ -327,7 +330,8 @@ def main():
     dst = Path(args[1]) if len(args) > 1 else None
     if dst and not list_only:
         dst.mkdir(parents=True, exist_ok=True)
-
+    print(src)
+    print(dst)
     index = {"groups": {}, "excluded_files": 0}
     total = {"kinds": 0, "numbers": 0, "enums": 0, "flags": 0, "counts": 0}
     for group in groups:

@@ -8,13 +8,43 @@ are NOT included.
 
 ## Run
 1. Open Godot 4.5.x or 4.7.x -> Import -> `project.godot`.
-2. Press F5. The game starts in the capsule: `push button`.
+2. Press F5 (run the project). The game starts in the capsule: press `1` or click **Push** next to the big red button.
 
-Commands (German verbs work as synonyms: gehe, nimm, schau, ...):
-`n/e/s/w/up/down`, `look`, `examine X`, `take X`, `drop X`, `open X`, `push X`, `attack X`,
-`flee`, `use X`, `wear X` / `put on X`, `remove X` / `take off X`, `worn`, `portal [target]`, `inventory`, `wait`, `map`, `save [name]`, `load [name]`, `saves`.
-Debug: `debug kinds [word]`, `debug item <kind>`, `debug traps`, `debug trap <id>`, `debug monsters`, `debug spawn [id]`, `debug barrier [kind]`,
-`debug rooms`.
+## Controls (button UI)
+No typing is needed: everything can be done with the mouse or with single key presses.
+
+| Key | Action |
+|-----|--------|
+| arrows or W A S D | move north / west / south / east |
+| R / F (or PageUp / PageDown) | up / down |
+| Space, L, X | wait, look, flee |
+| 1 - 9 | act on the n-th thing in the "Here" list (attack, open, take, push, look) |
+| F1 - F4 | take the n-th portal destination |
+| I, C, M | switch to Inventory, Equipment (paper doll) or Map |
+| Enter | default action for the selected item (use, wear / take off, examine) |
+| E, U, T, Del | examine, use, wear / take off, drop the selected item |
+| Esc | clear the selection |
+| F5 / F9 | save / load (slot `quicksave`) |
+| ` (backquote) | show or hide the debug console |
+
+On screen: a status bar (health bar, turn, effects), the message log, the "Here" list with one button per
+thing in the room, a 3x3 movement pad (buttons are disabled where there is no exit), portal buttons when you
+stand at a portal, and on the right three tabs plus a detail panel:
+- **Equipment**: a paper doll with a slot for every body zone. Worn items are drawn in their slots; layered
+  zones (torso, waist, legs) show the stack with the outermost item in front and hidden layers dimmed.
+  Click a slot to select its outermost item, click again to cycle inwards.
+- **Inventory**: a grid of item icons (worn items carry a green dot). Click selects, double click performs
+  the default action.
+- **Map** and a **detail panel** with the selected item's icon, text and action buttons.
+
+Icons are drawn procedurally from simple shapes (`scripts/ui/icon_factory.gd`), tinted by material or kind,
+so no image files are needed; to use your own art, replace `IconFactory.draw_icon`.
+
+The debug console (`) still accepts the old text commands:
+`n/e/s/w/up/down`, `look`, `examine X`, `take X`, `drop X`, `open X`, `push X`, `use X`, `wear X`, `remove X`, `worn`,
+`attack X`, `flee`, `portal [target]`, `inventory`, `wait`, `map`, `save [name]`, `load [name]`, `saves`.
+German verbs work as synonyms there (gehe, nimm, schau, ...). Debug: `debug kinds [word]`, `debug item <kind>`,
+`debug traps`, `debug trap <id>`, `debug monsters`, `debug spawn [id]`, `debug barrier [kind]`, `debug rooms`.
 
 ## Inform -> Godot
 | Inform                                   | Godot                                   |
@@ -71,7 +101,9 @@ Python data at the top of the script. Names of kinds are checked more strictly t
 `ItemCatalog` (`scripts/item_catalog.gd`) loads the JSON and resolves properties along the inheritance
 chain, nearest definition wins: `number()`, `flag()`, `has_adjective()`, `enum_values()`, `field_names()`,
 `ancestors()`, `is_a()`, `find_by_word()`, `concrete_kinds()` and `make_item(world, kind, location)`, which
-creates an `ItemData` with `kind` set (saved and restored with the game). In the game:
+creates an `ItemData` with `kind` set (saved and restored with the game). Such items can be addressed by
+their short name and by the words of their kind name (a "ribbon dress" whose short name is "red ribbons"
+answers to both). In the game:
 `debug kinds [word]` lists kinds, `debug item <kind>` puts one into your inventory.
 Not done yet: wearing/layering rules for clothing and any behaviour of these items; the catalog only
 provides their data.
@@ -93,7 +125,10 @@ provides their data.
   1, +2 if metal. Worn items cannot be dropped or stolen by thieves. Worn state and order are saved.
 - Resolved by `ItemCatalog.enum_value_of()`: the nearest kind whose adjectives contain a value of the
   enumerated property wins ("usually cotton" on clothing is overridden by "metal" on a chainmail top).
-- Try it: `debug item shirt`, `debug item jacket`, `wear shirt`, `wear jacket`, `worn`, `remove shirt`.
+- Where to find clothes: a **Wardrobe Chest** in the first play room (Dungeon12) holds a shirt, jacket, jeans, sneakers and
+  a sword; further clothing and equipment lie in chests (every second one) and on the floor (about one room in six).
+  Open the chest with its number key in the Here list, take things, then wear them from the Inventory tab (select, Enter).
+- Try it quickly: `debug item shirt`, `debug item jacket` in the console.
 
 ## Whole world, stairs, barriers
 - `UniverseBuilder` builds Dungeon, Woods, Hotel, Mansion, School and the Predicament world and
@@ -204,9 +239,21 @@ invariants. From the project folder:
     godot --headless --path . -s res://tests/run_tests.gd   # exit code 0 = everything passed
 
 `tests/run.sh` and `tests/run.bat` do both steps (set `GODOT` to the executable if it is not in PATH).
-Failed checks are printed as `FAIL [section] message`. Reference result (run by the project owner in real Godot):
-71165 checks passed, 0 failed. Not covered by the runner: the UI scene (`main.gd`), input handling and
+Failed checks are printed as `FAIL [section] message`. Reference result (run by the project owner in Godot 4.5.1):
+154445 checks passed, 0 failed. Not covered by the runner: the UI scene (`main.gd`), input handling and
 rendering, i.e. the buttons, region selector and the log/map display.
+
+### UI tests
+The section "ui logic" of `tests/run_tests.gd` tests the pure UI logic (`UiActions`: key map, rows in the Here list,
+item actions, portal choices, status effects), the icon data (every catalog kind gets a known shape) and the paper
+doll layout (all slots inside the area, no overlaps, slot counts match the wardrobe capacity).
+`tests/ui_smoke.gd` loads the real scene, plays it with key presses and buttons (start in the capsule, walk,
+wear a shirt and a jacket, layering block, tabs, save/load, console, 300 random key presses) and lets the drawing
+code run for a few frames:
+
+    godot --headless --path . -s res://tests/ui_smoke.gd
+
+It backs up and restores your own `quicksave`. Errors in drawing code show up as SCRIPT ERROR lines.
 
 ### Balance bot (headless)
 `tests/balance_bot.gd` plays many complete games with a simple bot and reports how long the player
@@ -240,5 +287,5 @@ observations; raw results go to `user://balance_report.json`. Compare runs with 
 - `tools/sim_monsters.py`: the monster turn loop on the real Dungeon map (wanderers never leave
   the region; chasers need on average 1.25 times the path length, expected 1.33).
 
-The game logic passes the headless Godot test runner (including the item catalog tests since the last update; re-run it to confirm) (see above). The Python mirrors remain as an
+The game logic passes the headless Godot test runner, including the item catalog and wardrobe tests (see above). The Python mirrors remain as an
 independent cross-check of the generator, traps and monsters.

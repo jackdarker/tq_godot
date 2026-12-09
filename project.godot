@@ -12,10 +12,11 @@ config_version=5
 
 config/name="TQ Engine (neutral port base)"
 run/main_scene="res://main.tscn"
-run/main_loop_type="TestSceneTree"
 config/features=PackedStringArray("4.5")
 
 [display]
 
-window/size/viewport_width=1180
-window/size/viewport_height=720
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"

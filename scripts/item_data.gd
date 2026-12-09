@@ -24,4 +24,10 @@ func name_words() -> Array[String]:
 		out.append(w)
 	for a in aliases:
 		out.append(a.to_lower())
+	# Catalog items can also be addressed by the words of their kind name, e.g. "ribbon dress" for a
+	# thing whose short name is "red ribbons".
+	if kind != "":
+		for w in kind.to_lower().replace("-", " ").split(" ", false):
+			if not out.has(w):
+				out.append(w)
 	return out

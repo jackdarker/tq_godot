@@ -14,11 +14,11 @@
     "manly"
    ],
    "flags": {
-    "usually at least partially thigh covering": true,
-    "exercise themed": true
+	"usually at least partially thigh covering": true,
+	"exercise themed": true
    },
    "aliases": [
-    "exercise",
+	"exercise",
     "shorts"
    ],
    "short_name": "pair of exercise shorts"
@@ -35,8 +35,8 @@
     "manly"
    ],
    "flags": {
-    "usually calf covering": true,
-    "blue themed": true
+	"usually calf covering": true,
+	"blue themed": true
    },
    "aliases": [
     "jeans"
@@ -50,12 +50,12 @@
    "parent": "pyjama bottoms",
    "file": "All Trousers",
    "numbers": {
-    "initial cringe": 5
+	"initial cringe": 5
    },
    "flags": {
-    "strut enabling": false,
-    "cat themed": true,
-    "white themed": true
+	"strut enabling": false,
+	"cat themed": true,
+	"white themed": true
    },
    "print_name": "kitty cat pyjama bottoms",
    "shortcut": "kpj",
@@ -71,11 +71,11 @@
     "nylon"
    ],
    "numbers": {
-    "initial armour": 2
+	"initial armour": 2
    },
    "flags": {
-    "usually calf covering": true,
-    "unskirted themed": false
+	"usually calf covering": true,
+	"unskirted themed": false
    },
    "aliases": [
     "leggings"
@@ -87,7 +87,7 @@
    "parent": "yoga pants",
    "file": "All Trousers",
    "flags": {
-    "blue themed": false
+	"blue themed": false
    }
   },
   {
@@ -99,8 +99,8 @@
     "manly"
    ],
    "flags": {
-    "usually calf covering": true,
-    "purple themed": true
+	"usually calf covering": true,
+	"purple themed": true
    },
    "aliases": [
     "pants"
@@ -116,14 +116,14 @@
    "parent": "trousers",
    "file": "All Trousers",
    "numbers": {
-    "initial cringe": 10,
-    "initial armour": 6
+	"initial cringe": 10,
+	"initial armour": 6
    },
    "flags": {
-    "usually ankle covering": true,
-    "end of transformation chain": true,
-    "bear themed": true,
-    "red themed": true
+	"usually ankle covering": true,
+	"end of transformation chain": true,
+	"bear themed": true,
+	"red themed": true
    },
    "print_name": "teddy bear pantyhose",
    "shortcut": "tph",
@@ -136,13 +136,13 @@
    "parent": "trousers",
    "file": "All Trousers",
    "fields": {
-    "yoga-charge": "number"
+	"yoga-charge": "number"
    },
    "flags": {
-    "usually calf covering": true,
-    "unskirted themed": false,
-    "exercise themed": true,
-    "blue themed": true
+	"usually calf covering": true,
+	"unskirted themed": false,
+	"exercise themed": true,
+	"blue themed": true
    },
    "print_name": "yoga pants",
    "shortcut": "yp",
@@ -161,8 +161,8 @@
     "manly"
    ],
    "flags": {
-    "displacable": true,
-    "overshoe": true
+	"displacable": true,
+	"overshoe": true
    },
    "short_name": "pair of trousers"
   }

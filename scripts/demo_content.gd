@@ -167,5 +167,27 @@ static func populate(w: GameWorld) -> void:
 		var host: ItemData = chests[w.rng.randi_range(0, chests.size() - 1)]
 		w.add_item(_item("key", "Brass Key", "A small key.", host.id, ["key", "schlüssel"]))
 
+	# Clothing, equipment and bags from the item catalog: some in chests, some on the floor, plus a
+	# wardrobe chest in the first room so there is something to try on right away.
+	if w.item_catalog != null:
+		var wearable: Array[String] = []
+		for k in w.item_catalog.kinds:
+			if not ["clothing", "equippable", "wearthing"].has(k) and not Wardrobe.zones_for_kind(w.item_catalog, k).is_empty():
+				wearable.append(k)
+		wearable.sort()
+		if not wearable.is_empty():
+			for c in chests:
+				if w.rng.randi_range(0, 1) == 0:
+					w.item_catalog.make_item(w, wearable[w.rng.randi_range(0, wearable.size() - 1)], c.id)
+			for r in others:
+				if w.rng.randi_range(1, 6) == 1:
+					w.item_catalog.make_item(w, wearable[w.rng.randi_range(0, wearable.size() - 1)], r.id)
+			var wardrobe := _item("starter_chest", "Wardrobe Chest", "A sturdy chest holding some clothes and a sword.",
+					lantern_room, ["chest", "wardrobe"], false, true)
+			w.add_item(wardrobe)
+			for kind_name in ["shirt", "jacket", "jeans", "sneakers", "sword"]:
+				if w.item_catalog.has_kind(kind_name):
+					w.item_catalog.make_item(w, kind_name, wardrobe.id)
+
 	# Distribute traps (Deploying, "set up <region> traps rules").
 	TrapSystem.setup_all(w, TrapCatalog.all())

@@ -17,10 +17,10 @@
    "parent": "bag of holding",
    "file": "Backpacks of Holding",
    "numbers": {
-    "initial cringe": 3
+	"initial cringe": 3
    },
    "flags": {
-    "pink themed": true
+	"pink themed": true
    }
   },
   {
@@ -48,19 +48,19 @@
     "leather"
    ],
    "fields": {
-    "hunger": "number",
-    "hunger-declared": "number"
+	"hunger": "number",
+	"hunger-declared": "number"
    },
    "numbers": {
-    "default-soak-limit": 0
+	"default-soak-limit": 0
    },
    "flags": {
-    "discovered varied": false,
-    "magic-enhanceable": false,
-    "transformation-theme-blockable": false,
-    "never-in-bag": true,
-    "destructible": false,
-    "stealable": false
+	"discovered varied": false,
+	"magic-enhanceable": false,
+	"transformation-theme-blockable": false,
+	"never-in-bag": true,
+	"destructible": false,
+	"stealable": false
    },
    "print_name": "bag of holding",
    "shortcut": "boh"
@@ -71,11 +71,11 @@
    "parent": "bag of holding",
    "file": "Handbags of Holding",
    "numbers": {
-    "initial outrage": 0,
-    "original price": 9
+	"initial outrage": 0,
+	"original price": 9
    },
    "flags": {
-    "pink themed": true
+	"pink themed": true
    }
   },
   {
@@ -87,7 +87,7 @@
     "cotton"
    ],
    "numbers": {
-    "initial outrage": 3
+	"initial outrage": 3
    },
    "aliases": [
     "bag"
@@ -102,10 +102,10 @@
     "cotton"
    ],
    "numbers": {
-    "initial outrage": 4
+	"initial outrage": 4
    },
    "flags": {
-    "pink themed": true
+	"pink themed": true
    },
    "aliases": [
     "bag"
@@ -120,7 +120,7 @@
     "manly"
    ],
    "flags": {
-    "brown themed": true
+	"brown themed": true
    },
    "count": 1,
    "aliases": [
@@ -161,11 +161,11 @@
    "parent": "bag of holding",
    "file": "Satchels of Holding",
    "numbers": {
-    "initial outrage": 1,
-    "initial cringe": 2
+	"initial outrage": 1,
+	"initial cringe": 2
    },
    "flags": {
-    "pink themed": true
+	"pink themed": true
    }
   }
  ]

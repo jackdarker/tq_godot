@@ -1,0 +1,1 @@
+python tools\convert_items.py "D:/Projects/Inform/TrapQuest/Trap Quest.inform/Inform/Extensions" "D:/Projects/Inform/TrapQuest/Trap Quest.inform/export"
